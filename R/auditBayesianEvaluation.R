@@ -18,7 +18,7 @@
 # When making changes to this file always mention @koenderks as a
 # reviewer in the pull Request.
 
-auditBayesianEvaluation <- function(jaspResults, dataset, options, ...) {
+auditBayesianEvaluationInternal <- function(jaspResults, dataset, options, ...) {
   set.seed(options[["mcmc.seed"]])
   options(
     mc.iterations = options[["iter"]],

@@ -7,7 +7,7 @@ Description
 	description			: qsTr("Statistical methods for auditing")
 	preloadData			: false
 	icon				: "audit-module.svg"
-	hasWrappers			: false
+	hasWrappers			: true
 	
 	GroupTitle
 	{
