@@ -64,7 +64,7 @@ auditClassicalNumberBunching <- function(
           numberBunchingSimulationPlots = FALSE,
           plotHeight = 320,
           plotWidth = 480,
-          seed = 374,
+          seed = 923,
           shuffle = "lasttwo",
           summaryTable = FALSE,
           values = list(types = list(), value = ""),
