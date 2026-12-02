@@ -18,7 +18,7 @@
 # When making changes to this file always mention @koenderks as a
 # reviewer in the pull Request.
 
-auditClassicalWorkflow <- function(jaspResults, dataset, options, ...) {
+auditClassicalWorkflowInternal <- function(jaspResults, dataset, options, ...) {
   # For the workflow constituents, see auditCommonFunctions.R
   .jfaWorkflowAnalysis(options, jaspResults)
   .jfaCreatedByText(jaspResults)

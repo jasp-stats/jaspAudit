@@ -18,7 +18,7 @@
 # When making changes to this file always mention @koenderks as a
 # reviewer in the pull Request.
 
-auditBayesianEstimation <- function(jaspResults, dataset, options, ...) {
+auditBayesianEstimationInternal <- function(jaspResults, dataset, options, ...) {
   # Read in the data
   dataset <- .jfaEstimationReadData(dataset, options)
 

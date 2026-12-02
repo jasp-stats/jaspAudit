@@ -21,7 +21,7 @@
 # This analysis is based on the blog post "Number-Bunching: A New Tool for Forensic Data Analysis"
 # by Uri Simonsohn which is available at: http://datacolada.org/77.
 
-auditClassicalNumberBunching <- function(jaspResults, dataset, options, ...) {
+auditClassicalNumberBunchingInternal <- function(jaspResults, dataset, options, ...) {
   # Create the procedure paragraph
   .jfaNumberBunchingAddProcedure(options, jaspResults, position = 1)
 
