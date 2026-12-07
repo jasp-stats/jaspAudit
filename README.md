@@ -47,6 +47,7 @@ The organization of the analyses within the Audit module in JASP is as follows:
        - Evaluation
        - Bayesian Evaluation
        - True Value Estimation
+       - Bayesian True Value Estimation
     -- Data Auditing
        - Benford's Law
        - Repeated Values
