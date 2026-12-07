@@ -18,7 +18,7 @@
 # When making changes to this file always mention @koenderks as a
 # reviewer in the pull Request.
 
-auditClassicalFairnessWorkflow <- function(jaspResults, dataset, options, ...) {
+auditClassicalFairnessWorkflowInternal <- function(jaspResults, dataset, options, ...) {
   # Create the procedure paragraph
   .jfaFairnessWorkflowContainer("procedure", options, jaspResults, position = 1)
 

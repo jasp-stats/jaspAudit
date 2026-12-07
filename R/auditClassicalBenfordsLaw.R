@@ -18,7 +18,7 @@
 # When making changes to this file always mention @koenderks as a
 # reviewer in the pull Request.
 
-auditClassicalBenfordsLaw <- function(jaspResults, dataset, options, ...) {
+auditClassicalBenfordsLawInternal <- function(jaspResults, dataset, options, ...) {
   # Create the procedure paragraph
   .jfaBenfordsLawAddProcedure(options, jaspResults, position = 1)
 
