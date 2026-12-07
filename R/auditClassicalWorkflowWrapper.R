@@ -241,7 +241,7 @@ auditClassicalWorkflow <- function(
           rank = list(types = list(), value = ""),
           samplingChecked = FALSE,
           sampling_method = "interval",
-          seed = 2,
+          seed = 92,
           separateMisstatement = FALSE,
           start = 1,
           startMethod = "randomStart",

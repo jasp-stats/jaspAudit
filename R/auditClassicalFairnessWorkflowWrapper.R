@@ -115,7 +115,7 @@ auditClassicalFairnessWorkflow <- function(
           protected = list(types = list(), value = ""),
           robustnessPlot = FALSE,
           secondquestion = "secondquestion_both",
-          seed = 154,
+          seed = 588,
           sequentialPlot = FALSE,
           target = list(types = list(), value = ""),
           thirdquestion = "thirdquestion_negative",
