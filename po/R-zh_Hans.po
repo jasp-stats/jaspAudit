@@ -710,8 +710,8 @@ msgstr "无法进行分析：期望误差等于或高于总体中的单位数。
 msgid "Analysis not possible: The expected errors are higher than the performance materiality."
 msgstr "无法进行分析：期望误差高于绩效重要性水平。"
 
-msgid "The detection risk is equal to or higher than 100%%. Please re-specify the custom values for the Inherent risk and/or Control risk and/or Analytical risk, or the confidence."
-msgstr "检测风险等于或高于 100%%。请重新指定固有风险和/或控制风险和/或分析风险的自定义值，或置信度。"
+msgid "The sampling risk is equal to or higher than 100%%. Please re-specify the custom values for the Inherent risk and/or Control risk and/or Analytical risk, or the confidence."
+msgstr "抽样风险等于或高于 100%%。请重新指定固有风险和/或控制风险和/或分析风险的自定义值，或置信度。"
 
 msgid "You cannot incorporate this prior information into your analysis because you are not testing against a performance materiality."
 msgstr "您无法将此先验信息纳入分析，因为您并非针对绩效重要性水平进行检验。"
@@ -734,8 +734,8 @@ msgstr "超几何上界要求您指定总体中的单位数。"
 msgid "The direct, difference, ratio, and regression bounds require that you specify the number of items and the number of units in the population."
 msgstr "直接、差异、比率和回归上界要求您指定总体中的条目数和单位数。"
 
-msgid "The detection risk is equal to or higher than 100%%. Please re-specify your values for the Inherent risk and/or Control risk and/or Analytical risk, or the confidence."
-msgstr "检测风险等于或高于 100%%。请重新指定固有风险和/或控制风险和/或分析风险的值，或置信度。"
+msgid "The sampling risk is equal to or higher than 100%%. Please re-specify your values for the Inherent risk and/or Control risk and/or Analytical risk, or the confidence."
+msgstr "抽样风险等于或高于 100%%。请重新指定固有风险和/或控制风险和/或分析风险的值，或置信度。"
 
 msgid "Analysis not possible: The materiality (%1$s) is higher than, or equal to the total value of the population (%2$s)."
 msgstr "无法进行分析：重要性水平（%1$s）高于或等于总体总价值（%2$s）。"
@@ -968,11 +968,17 @@ msgstr "低"
 msgid "<u>Audit Risk Model</u>"
 msgstr "<u>审计风险模型</u>"
 
-msgid "The Audit Risk Model is a method to reduce the required information from the sample on the basis of earlier assessments of inherent risk, control risk and analytical risk, while maintaining the desired audit risk.\n\nPrior to the sampling procedure, the inherent risk was determined to be %1$s, the control risk was determined to be %2$s and the analytical risk was determined to be %3$s. According to the Audit Risk Model, the required detection risk to maintain an audit risk of %4$s should be %5$s."
-msgstr "审计风险模型是一种基于对固有风险、控制风险和分析风险的先前评估来减少所需样本信息的方法，同时保持所需的审计风险。\n\n在抽样过程之前，固有风险被确定为 %1$s，控制风险被确定为 %2$s，分析风险被确定为 %3$s。根据审计风险模型，在审计风险 %4$s 下保持所需的检测风险应为 %5$s。"
+msgid ""
+"The Audit Risk Model is a method to reduce the required information from the sample on the basis of earlier assessments of inherent risk, control risk and analytical risk, while maintaining the desired audit risk.\n"
+"\n"
+"Prior to the sampling procedure, the inherent risk was determined to be %1$s, the control risk was determined to be %2$s and the analytical risk was determined to be %3$s. According to the Audit Risk Model, the required sampling risk to maintain an audit risk of %4$s should be %5$s."
+msgstr ""
+"审计风险模型是一种基于对固有风险、控制风险和分析风险的先前评估来减少所需样本信息的方法，同时保持所需的审计风险。\n"
+"\n"
+"在抽样过程之前，固有风险被确定为 %1$s，控制风险被确定为 %2$s，分析风险被确定为 %3$s。根据审计风险模型，在审计风险 %4$s 下保持所需的抽样风险应为 %5$s。"
 
-msgid "Audit risk (%1$s%%) = Inherent risk (%2$s%%) x Control risk (%3$s%%) x Analytical Risk (%4$s%%) x Detection risk (%5$s%%)"
-msgstr "审计风险（%1$s%%）= 固有风险（%2$s%%）x 控制风险（%3$s%%）x 分析风险（%4$s%%）x 检测风险（%5$s%%）"
+msgid "Audit risk (%1$s%%) = Inherent risk (%2$s%%) x Control risk (%3$s%%) x Analytical Risk (%4$s%%) x Sampling risk (%5$s%%)"
+msgstr "审计风险（%1$s%%）= 固有风险（%2$s%%）x 控制风险（%3$s%%）x 分析风险（%4$s%%）x 抽样风险（%5$s%%）"
 
 msgid "At least one translation of the categories High, Medium and Low to probabilities is done according custom settings."
 msgstr "至少有一种“高、中、低”类别到概率的换算按自定义设置进行。"
@@ -995,8 +1001,8 @@ msgstr "分析风险"
 msgid "= Selected"
 msgstr "= 已选择"
 
-msgid "The detection risk is equal to or higher than 100%%. Please re-specify the percentages for the Inherent risk and/or Control risk and/or Analytical risk."
-msgstr "检测风险等于或高于 100%%。请重新指定固有风险和/或控制风险和/或分析风险的百分比。"
+msgid "The sampling risk is equal to or higher than 100%%. Please re-specify the percentages for the Inherent risk and/or Control risk and/or Analytical risk."
+msgstr "抽样风险等于或高于 100%%。请重新指定固有风险和/或控制风险和/或分析风险的百分比。"
 
 msgid "You cannot achieve your current sampling objectives with this population. The resulting sample size exceeds the maximum of %1$s. Adjust the maximum option accordingly."
 msgstr "您无法通过该总体实现当前的抽样目标。所得样本规模超过 %1$s 的上限。请相应调整上限选项。"
@@ -1013,8 +1019,8 @@ msgstr "绩效重要性水平"
 msgid "Min. precision"
 msgstr "最小精密度"
 
-msgid "Detection risk"
-msgstr "检测风险"
+msgid "Sampling risk"
+msgstr "抽样风险"
 
 msgid "Audit risk"
 msgstr "审计风险"
@@ -1124,8 +1130,8 @@ msgstr "<b>图 %1$i。</b>第一个面板比较了不同概率分布下的最小
 msgid "Presumed %1$s Distribution"
 msgstr "假设的 %1$s 分布"
 
-msgid "<b>Figure %1$i.</b> The assumed %2$s distribution. The number of expected errors in the selection is colored in red. The total probability of the errors does not exceed the detection risk as specified through the audit risk model."
-msgstr "<b>图 %1$i。</b>假定的 %2$s 分布。选择中期望误差的数量以红色着色。误差的总概率不超过审计风险模型指定的检测风险。"
+msgid "<b>Figure %1$i.</b> The assumed %2$s distribution. The number of expected errors in the selection is colored in red. The total probability of the errors does not exceed the sampling risk as specified through the audit risk model."
+msgstr "<b>图 %1$i。</b>假定的 %2$s 分布。选择中期望误差的数量以红色着色。误差的总概率不超过审计风险模型指定的抽样风险。"
 
 msgid "You cannot use an interval-based selection method because the sample size exceeds the population size of %1$s. Please change the selection method to random sampling."
 msgstr "您无法使用基于区间的选择方法，因为样本规模超过 %1$s 的总体规模。请将选择方法改为随机抽样。"

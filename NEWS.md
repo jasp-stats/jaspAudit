@@ -16,7 +16,7 @@
 
 # jaspAudit (development version)
 
-
+- Use the term sampling risk instead of detection risk since the audit risk model includes the substantive analysis risk as well.
 
 ---
 

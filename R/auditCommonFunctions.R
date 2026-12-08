@@ -828,8 +828,8 @@
         }
       }
       if (.jfaAuditRiskModelCalculation(options)[["dr"]] >= 1) {
-        # Error if the detection risk of the analysis is higher than one
-        parentContainer$setError(gettextf("The detection risk is equal to or higher than 100%%. Please re-specify the custom values for the Inherent risk and/or Control risk and/or Analytical risk, or the confidence."))
+        # Error if the sampling risk of the analysis is higher than one
+        parentContainer$setError(gettextf("The sampling risk is equal to or higher than 100%%. Please re-specify the custom values for the Inherent risk and/or Control risk and/or Analytical risk, or the confidence."))
         return(TRUE)
       }
       if (options[["bayesian"]] && !options[["materiality_test"]] && options[["prior_method"]] %in% c("impartial", "arm")) {
@@ -872,9 +872,9 @@
       parentContainer$setError(gettext("You must specify unique item ID's. The row numbers of the data set are sufficient."))
       return(TRUE)
     } else if (.jfaAuditRiskModelCalculation(options)[["dr"]] >= 1) {
-      # Error if the detection risk of the analysis is higher than one
+      # Error if the sampling risk of the analysis is higher than one
       parentContainer[["errorMessage"]] <- createJaspTable(gettext("Evaluation Summary"))
-      parentContainer$setError(gettextf("The detection risk is equal to or higher than 100%%. Please re-specify your values for the Inherent risk and/or Control risk and/or Analytical risk, or the confidence."))
+      parentContainer$setError(gettextf("The sampling risk is equal to or higher than 100%%. Please re-specify your values for the Inherent risk and/or Control risk and/or Analytical risk, or the confidence."))
       return(TRUE)
     } else if (options[["dataType"]] != "pdata" && options[["materiality_type"]] == "materiality_abs" && options[["materiality_abs_val"]] >= options[["n_units"]]) {
       # Error if the value of the performance materiality exceeds the total population value
@@ -1419,8 +1419,8 @@
     "low" = tb[3, 4],
     "custom" = options[["carCustom"]]
   )
-  # Audit risk 		= Inherent risk x Control risk x Analytical risk x Detection risk
-  # Detection risk 	= Audit risk / (Inherent risk x Control risk x Analytical risk)
+  # Audit risk 		= Inherent risk x Control risk x Analytical risk x Sampling risk
+  # Sampling risk 	= Audit risk / (Inherent risk x Control risk x Analytical risk)
   dr <- ar / (ir * cr * car)
   return(list(ar = ar, ir = ir, cr = cr, car = car, dr = dr, tb = tb))
 }
@@ -1457,7 +1457,7 @@
   # Create and set the first paragraph of explanatory text
   if (options[["explanatoryText"]]) {
     message <- gettextf(
-      "The Audit Risk Model is a method to reduce the required information from the sample on the basis of earlier assessments of inherent risk, control risk and analytical risk, while maintaining the desired audit risk.\n\nPrior to the sampling procedure, the inherent risk was determined to be %1$s, the control risk was determined to be %2$s and the analytical risk was determined to be %3$s. According to the Audit Risk Model, the required detection risk to maintain an audit risk of %4$s should be %5$s.",
+      "The Audit Risk Model is a method to reduce the required information from the sample on the basis of earlier assessments of inherent risk, control risk and analytical risk, while maintaining the desired audit risk.\n\nPrior to the sampling procedure, the inherent risk was determined to be %1$s, the control risk was determined to be %2$s and the analytical risk was determined to be %3$s. According to the Audit Risk Model, the required sampling risk to maintain an audit risk of %4$s should be %5$s.",
       paste0(options[["ir"]], " (", round(risks[["ir"]] * 100, 2), "%)"),
       paste0(options[["cr"]], " (", round(risks[["cr"]] * 100, 2), "%)"),
       paste0(options[["car"]], " (", round(risks[["car"]] * 100, 2), "%)"),
@@ -1469,7 +1469,7 @@
   }
   # Create and set the formula
   textARM <- gettextf(
-    "Audit risk (%1$s%%) = Inherent risk (%2$s%%) x Control risk (%3$s%%) x Analytical Risk (%4$s%%) x Detection risk (%5$s%%)",
+    "Audit risk (%1$s%%) = Inherent risk (%2$s%%) x Control risk (%3$s%%) x Analytical Risk (%4$s%%) x Sampling risk (%5$s%%)",
     round(risks[["ar"]] * 100, 2),
     paste0(options[["ir"]], " = ", round(risks[["ir"]] * 100, 2)),
     paste0(options[["cr"]], " = ", round(risks[["cr"]] * 100, 2)),
@@ -1540,7 +1540,7 @@
     if (options[["prior_method"]] == "arm") {
       risks <- .jfaAuditRiskModelCalculation(options)
       if (risks[["dr"]] >= 1) {
-        parentContainer$setError(gettextf("The detection risk is equal to or higher than 100%%. Please re-specify the percentages for the Inherent risk and/or Control risk and/or Analytical risk."))
+        parentContainer$setError(gettextf("The sampling risk is equal to or higher than 100%%. Please re-specify the percentages for the Inherent risk and/or Control risk and/or Analytical risk."))
         return()
       }
       confidence <- 1 - risks[["dr"]]
@@ -1642,7 +1642,7 @@
     table$addColumnInfo(name = "ir", title = gettext("Inherent risk"), type = "number", format = columnFormat)
     table$addColumnInfo(name = "cr", title = gettext("Control risk"), type = "number", format = columnFormat)
     table$addColumnInfo(name = "car", title = gettext("Analytical risk"), type = "number", format = columnFormat)
-    table$addColumnInfo(name = "dr", title = gettext("Detection risk"), type = "number", format = columnFormat)
+    table$addColumnInfo(name = "dr", title = gettext("Sampling risk"), type = "number", format = columnFormat)
   } else {
     table$addColumnInfo(name = "ar", title = gettext("Audit risk"), type = "number", format = columnFormat)
   }
@@ -2048,7 +2048,7 @@
 
   if (options[["explanatoryText"]] && ready) {
     caption <- createJaspHtml(gettextf(
-      "<b>Figure %1$i.</b> The assumed %2$s distribution. The number of expected errors in the selection is colored in red. The total probability of the errors does not exceed the detection risk as specified through the audit risk model.",
+      "<b>Figure %1$i.</b> The assumed %2$s distribution. The number of expected errors in the selection is colored in red. The total probability of the errors does not exceed the sampling risk as specified through the audit risk model.",
       jaspResults[["figNumber"]]$object,
       options[["likelihood"]]
     ), "p")
