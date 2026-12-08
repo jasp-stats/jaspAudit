@@ -71,7 +71,7 @@ auditClassicalWorkflow(
   rank = list(types = list(), value = ""),
   samplingChecked = FALSE,
   sampling_method = "interval",
-  seed = 92,
+  seed = 685,
   separateMisstatement = FALSE,
   start = 1,
   startMethod = "randomStart",

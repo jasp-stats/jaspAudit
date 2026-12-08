@@ -42,6 +42,7 @@
 #' @param requiredUncertainty, The value of the precision.
 #' @param ... options that are not an argument of this function: the options of an older version of the
 #'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 auditClassicalEstimation <- function(
           data = NULL,
           version = "1",

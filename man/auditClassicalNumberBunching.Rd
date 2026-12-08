@@ -18,7 +18,7 @@ auditClassicalNumberBunching(
   numberBunchingSimulationPlots = FALSE,
   plotHeight = 320,
   plotWidth = 480,
-  seed = 210,
+  seed = 392,
   shuffle = "lasttwo",
   summaryTable = FALSE,
   values = list(types = list(), value = ""),

@@ -141,6 +141,7 @@
 #' @param x_prior, The number of misstatements found through an earlier sample.
 #' @param ... options that are not an argument of this function: the options of an older version of the
 #'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 auditBayesianEvaluation <- function(
           data = NULL,
           version = "1",
@@ -173,7 +174,7 @@ auditBayesianEvaluation <- function(
           materiality_test = TRUE,
           materiality_type = "materiality_rel",
           max = 5000,
-          mcmc.seed = 729,
+          mcmc.seed = 956,
           method = "binomial",
           min_precision_rel_val = 0.02,
           min_precision_test = FALSE,

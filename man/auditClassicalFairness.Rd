@@ -27,7 +27,7 @@ auditClassicalFairness(
   privileged = "",
   protected = list(types = list(), value = ""),
   robustnessPlot = FALSE,
-  seed = 844,
+  seed = 720,
   sequentialPlot = FALSE,
   target = list(types = list(), value = ""),
   workflow = FALSE,

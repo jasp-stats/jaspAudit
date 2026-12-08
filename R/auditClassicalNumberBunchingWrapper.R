@@ -50,6 +50,7 @@
 #' @param values, In this box the variable is selected whose digits should be analyzed for repeated values.
 #' @param ... options that are not an argument of this function: the options of an older version of the
 #'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 auditClassicalNumberBunching <- function(
           data = NULL,
           version = "1",
@@ -64,7 +65,7 @@ auditClassicalNumberBunching <- function(
           numberBunchingSimulationPlots = FALSE,
           plotHeight = 320,
           plotWidth = 480,
-          seed = 210,
+          seed = 392,
           shuffle = "lasttwo",
           summaryTable = FALSE,
           values = list(types = list(), value = ""),

@@ -65,6 +65,7 @@
 #' @param variables, Any other variables that should be included in the sample.
 #' @param ... options that are not an argument of this function: the options of an older version of the
 #'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 auditSelection <- function(
           data = NULL,
           version = "1",
@@ -79,7 +80,7 @@ auditSelection <- function(
           randomize = FALSE,
           rank = list(types = list(), value = ""),
           sampling_method = "interval",
-          seed = 102,
+          seed = 426,
           start = 1,
           startMethod = "randomStart",
           tableDescriptives = FALSE,

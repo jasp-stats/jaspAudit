@@ -64,6 +64,7 @@
 #' @param target, In this column, the ground truth information (i.e., the target to be predicted) variable should be entered.
 #' @param ... options that are not an argument of this function: the options of an older version of the
 #'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 auditClassicalFairness <- function(
           data = NULL,
           version = "1",
@@ -87,7 +88,7 @@ auditClassicalFairness <- function(
           privileged = "",
           protected = list(types = list(), value = ""),
           robustnessPlot = FALSE,
-          seed = 844,
+          seed = 720,
           sequentialPlot = FALSE,
           target = list(types = list(), value = ""),
           workflow = FALSE,

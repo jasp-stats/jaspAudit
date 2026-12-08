@@ -87,6 +87,7 @@
 #'    Defaults to \code{FALSE}.
 #' @param ... options that are not an argument of this function: the options of an older version of the
 #'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 auditClassicalFairnessWorkflow <- function(
           data = NULL,
           version = "1",
@@ -115,7 +116,7 @@ auditClassicalFairnessWorkflow <- function(
           protected = list(types = list(), value = ""),
           robustnessPlot = FALSE,
           secondquestion = "secondquestion_both",
-          seed = 588,
+          seed = 175,
           sequentialPlot = FALSE,
           target = list(types = list(), value = ""),
           thirdquestion = "thirdquestion_negative",

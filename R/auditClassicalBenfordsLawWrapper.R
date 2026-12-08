@@ -60,6 +60,7 @@
 #' @param values, In this box the variable is selected whose digits should be tested against the reference distribution. The value zero (0) will be omitted from the data.
 #' @param ... options that are not an argument of this function: the options of an older version of the
 #'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 auditClassicalBenfordsLaw <- function(
           data = NULL,
           version = "1",
