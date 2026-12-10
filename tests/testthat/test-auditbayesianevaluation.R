@@ -228,7 +228,7 @@ options$plotEstimates <- FALSE
 options$plotScatter <- FALSE
 options$tableCorrections <- FALSE
 set.seed(1)
-results <- jaspTools::runAnalysis("auditBayesianEvaluation", "test-auditClassicalWorkflow.csv", options)
+results <- jaspTools::runAnalysis("auditBayesianEvaluation", testthat::test_path("test-auditClassicalWorkflow.csv"), options)
 
 
 test_that("<b>Table 1.</b> Evaluation Summary results match", {
