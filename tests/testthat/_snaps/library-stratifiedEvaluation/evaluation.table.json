@@ -1,0 +1,77 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "min_precision": 0.04,
+      "mle": 0.2463,
+      "n": 447,
+      "null": "Value",
+      "precision": 0.023897418182004443,
+      "t": 197.5112937795853,
+      "ub": 0.27019741818200443,
+      "x": 242
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The results are computed using the beta distribution."
+    }
+  ],
+  "name": "evaluationContainer_evaluationTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "null",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "number",
+        "name": "min_precision",
+        "title": "Min. precision",
+        "type": "number"
+      },
+      {
+        "name": "n",
+        "title": "Sample size",
+        "type": "integer"
+      },
+      {
+        "name": "x",
+        "title": "Misstatements",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "Taint",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "mle",
+        "title": "Most likely misstatement",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "ub",
+        "title": "95% Upper bound",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "precision",
+        "title": "Precision",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 1.<\/b> Evaluation Summary"
+}

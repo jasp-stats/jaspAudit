@@ -1,0 +1,75 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "ar": 0.050000000000000044,
+      "n": 20,
+      "null": "Value",
+      "precision": 0.02,
+      "x": "0 - 20"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The minimum sample size is based on the beta distribution (α = 1, β = 1)."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "⚠",
+      "text": "The value 2488 is automatically used as a starting point for the fixed interval selection."
+    },
+    {
+      "cols": [
+        "n"
+      ],
+      "myOrder": 14,
+      "rows": null,
+      "symbol": 0,
+      "text": "Based on this sample size, the selection interval spans 5113.51 units."
+    }
+  ],
+  "name": "planningContainer_summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "null",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "pc",
+        "name": "precision",
+        "title": "Min. precision",
+        "type": "number"
+      },
+      {
+        "format": "pc",
+        "name": "ar",
+        "title": "Audit risk",
+        "type": "number"
+      },
+      {
+        "name": "x",
+        "title": "Tolerable misstatements",
+        "type": "string"
+      },
+      {
+        ".footnotes": [
+          2
+        ],
+        "name": "n",
+        "title": "Minimum sample size",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 1.<\/b> Planning Summary"
+}

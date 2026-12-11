@@ -1,0 +1,1235 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "ID": "82884",
+      "Row": 1,
+      "Selected": 1,
+      "bookValue": 242.61
+    },
+    {
+      "ID": "46163",
+      "Row": 17,
+      "Selected": 1,
+      "bookValue": 511.62
+    },
+    {
+      "ID": "57172",
+      "Row": 38,
+      "Selected": 1,
+      "bookValue": 329.3
+    },
+    {
+      "ID": "86073",
+      "Row": 55,
+      "Selected": 1,
+      "bookValue": 874.46
+    },
+    {
+      "ID": "90160",
+      "Row": 73,
+      "Selected": 1,
+      "bookValue": 205.69
+    },
+    {
+      "ID": "31740",
+      "Row": 89,
+      "Selected": 1,
+      "bookValue": 735.45
+    },
+    {
+      "ID": "4756",
+      "Row": 110,
+      "Selected": 1,
+      "bookValue": 295.96
+    },
+    {
+      "ID": "13081",
+      "Row": 128,
+      "Selected": 1,
+      "bookValue": 734.93
+    },
+    {
+      "ID": "90183",
+      "Row": 146,
+      "Selected": 1,
+      "bookValue": 333.28
+    },
+    {
+      "ID": "76263",
+      "Row": 162,
+      "Selected": 1,
+      "bookValue": 701.99
+    },
+    {
+      "ID": "96080",
+      "Row": 183,
+      "Selected": 1,
+      "bookValue": 449.07
+    },
+    {
+      "ID": "96029",
+      "Row": 201,
+      "Selected": 1,
+      "bookValue": 465.35
+    },
+    {
+      "ID": "11890",
+      "Row": 218,
+      "Selected": 1,
+      "bookValue": 296.31
+    },
+    {
+      "ID": "98624",
+      "Row": 235,
+      "Selected": 1,
+      "bookValue": 340.6
+    },
+    {
+      "ID": "78992",
+      "Row": 252,
+      "Selected": 1,
+      "bookValue": 686.1
+    },
+    {
+      "ID": "96292",
+      "Row": 269,
+      "Selected": 1,
+      "bookValue": 179.32
+    },
+    {
+      "ID": "22629",
+      "Row": 289,
+      "Selected": 1,
+      "bookValue": 488.41
+    },
+    {
+      "ID": "11569",
+      "Row": 306,
+      "Selected": 1,
+      "bookValue": 1025.03
+    },
+    {
+      "ID": "57791",
+      "Row": 325,
+      "Selected": 1,
+      "bookValue": 376
+    },
+    {
+      "ID": "15197",
+      "Row": 344,
+      "Selected": 1,
+      "bookValue": 536.77
+    },
+    {
+      "ID": "20711",
+      "Row": 358,
+      "Selected": 1,
+      "bookValue": 610.88
+    },
+    {
+      "ID": "58735",
+      "Row": 377,
+      "Selected": 1,
+      "bookValue": 620.96
+    },
+    {
+      "ID": "75887",
+      "Row": 392,
+      "Selected": 1,
+      "bookValue": 739
+    },
+    {
+      "ID": "497",
+      "Row": 411,
+      "Selected": 1,
+      "bookValue": 640.18
+    },
+    {
+      "ID": "24835",
+      "Row": 430,
+      "Selected": 1,
+      "bookValue": 237
+    },
+    {
+      "ID": "52055",
+      "Row": 449,
+      "Selected": 1,
+      "bookValue": 879.91
+    },
+    {
+      "ID": "26364",
+      "Row": 462,
+      "Selected": 1,
+      "bookValue": 740.25
+    },
+    {
+      "ID": "71824",
+      "Row": 479,
+      "Selected": 1,
+      "bookValue": 305.14
+    },
+    {
+      "ID": "8847",
+      "Row": 497,
+      "Selected": 1,
+      "bookValue": 397.11
+    },
+    {
+      "ID": "56756",
+      "Row": 514,
+      "Selected": 1,
+      "bookValue": 348.08
+    },
+    {
+      "ID": "61005",
+      "Row": 536,
+      "Selected": 1,
+      "bookValue": 233.97
+    },
+    {
+      "ID": "44391",
+      "Row": 554,
+      "Selected": 1,
+      "bookValue": 374.93
+    },
+    {
+      "ID": "88214",
+      "Row": 574,
+      "Selected": 1,
+      "bookValue": 214.61
+    },
+    {
+      "ID": "16689",
+      "Row": 589,
+      "Selected": 1,
+      "bookValue": 630.99
+    },
+    {
+      "ID": "27905",
+      "Row": 606,
+      "Selected": 1,
+      "bookValue": 868.59
+    },
+    {
+      "ID": "51619",
+      "Row": 625,
+      "Selected": 1,
+      "bookValue": 274.09
+    },
+    {
+      "ID": "58370",
+      "Row": 641,
+      "Selected": 1,
+      "bookValue": 182.14
+    },
+    {
+      "ID": "47485",
+      "Row": 660,
+      "Selected": 1,
+      "bookValue": 773.14
+    },
+    {
+      "ID": "20237",
+      "Row": 679,
+      "Selected": 1,
+      "bookValue": 669.75
+    },
+    {
+      "ID": "64305",
+      "Row": 699,
+      "Selected": 1,
+      "bookValue": 319.68
+    },
+    {
+      "ID": "99012",
+      "Row": 715,
+      "Selected": 1,
+      "bookValue": 313.75
+    },
+    {
+      "ID": "78676",
+      "Row": 735,
+      "Selected": 1,
+      "bookValue": 346.28
+    },
+    {
+      "ID": "4261",
+      "Row": 752,
+      "Selected": 1,
+      "bookValue": 214.07
+    },
+    {
+      "ID": "47596",
+      "Row": 771,
+      "Selected": 1,
+      "bookValue": 256.13
+    },
+    {
+      "ID": "72660",
+      "Row": 795,
+      "Selected": 1,
+      "bookValue": 366.19
+    },
+    {
+      "ID": "82711",
+      "Row": 813,
+      "Selected": 1,
+      "bookValue": 288.93
+    },
+    {
+      "ID": "80057",
+      "Row": 828,
+      "Selected": 1,
+      "bookValue": 762.64
+    },
+    {
+      "ID": "35269",
+      "Row": 850,
+      "Selected": 1,
+      "bookValue": 281.84
+    },
+    {
+      "ID": "83339",
+      "Row": 867,
+      "Selected": 1,
+      "bookValue": 614.68
+    },
+    {
+      "ID": "93477",
+      "Row": 887,
+      "Selected": 1,
+      "bookValue": 692.36
+    },
+    {
+      "ID": "98110",
+      "Row": 902,
+      "Selected": 1,
+      "bookValue": 617.6
+    },
+    {
+      "ID": "73208",
+      "Row": 921,
+      "Selected": 1,
+      "bookValue": 370.28
+    },
+    {
+      "ID": "68039",
+      "Row": 939,
+      "Selected": 1,
+      "bookValue": 684.79
+    },
+    {
+      "ID": "99419",
+      "Row": 956,
+      "Selected": 1,
+      "bookValue": 668.93
+    },
+    {
+      "ID": "64369",
+      "Row": 972,
+      "Selected": 1,
+      "bookValue": 382.49
+    },
+    {
+      "ID": "47424",
+      "Row": 992,
+      "Selected": 1,
+      "bookValue": 469.18
+    },
+    {
+      "ID": "92166",
+      "Row": 1010,
+      "Selected": 1,
+      "bookValue": 566.01
+    },
+    {
+      "ID": "83189",
+      "Row": 1031,
+      "Selected": 1,
+      "bookValue": 199.8
+    },
+    {
+      "ID": "59197",
+      "Row": 1050,
+      "Selected": 1,
+      "bookValue": 796.94
+    },
+    {
+      "ID": "37569",
+      "Row": 1068,
+      "Selected": 1,
+      "bookValue": 633.59
+    },
+    {
+      "ID": "65319",
+      "Row": 1081,
+      "Selected": 1,
+      "bookValue": 502.54
+    },
+    {
+      "ID": "85233",
+      "Row": 1098,
+      "Selected": 1,
+      "bookValue": 686.1
+    },
+    {
+      "ID": "28178",
+      "Row": 1113,
+      "Selected": 1,
+      "bookValue": 367.64
+    },
+    {
+      "ID": "38019",
+      "Row": 1132,
+      "Selected": 1,
+      "bookValue": 537.14
+    },
+    {
+      "ID": "37412",
+      "Row": 1150,
+      "Selected": 1,
+      "bookValue": 306.66
+    },
+    {
+      "ID": "59189",
+      "Row": 1165,
+      "Selected": 1,
+      "bookValue": 186.49
+    },
+    {
+      "ID": "10345",
+      "Row": 1182,
+      "Selected": 1,
+      "bookValue": 294.04
+    },
+    {
+      "ID": "90284",
+      "Row": 1198,
+      "Selected": 1,
+      "bookValue": 550.7
+    },
+    {
+      "ID": "12827",
+      "Row": 1214,
+      "Selected": 1,
+      "bookValue": 688.28
+    },
+    {
+      "ID": "5324",
+      "Row": 1233,
+      "Selected": 1,
+      "bookValue": 503.95
+    },
+    {
+      "ID": "57764",
+      "Row": 1249,
+      "Selected": 1,
+      "bookValue": 696.32
+    },
+    {
+      "ID": "6771",
+      "Row": 1267,
+      "Selected": 1,
+      "bookValue": 351.53
+    },
+    {
+      "ID": "45561",
+      "Row": 1286,
+      "Selected": 1,
+      "bookValue": 702.76
+    },
+    {
+      "ID": "60970",
+      "Row": 1301,
+      "Selected": 1,
+      "bookValue": 348.48
+    },
+    {
+      "ID": "28529",
+      "Row": 1317,
+      "Selected": 1,
+      "bookValue": 471.97
+    },
+    {
+      "ID": "77871",
+      "Row": 1335,
+      "Selected": 1,
+      "bookValue": 812.13
+    },
+    {
+      "ID": "19517",
+      "Row": 1354,
+      "Selected": 1,
+      "bookValue": 340.07
+    },
+    {
+      "ID": "8070",
+      "Row": 1368,
+      "Selected": 1,
+      "bookValue": 938.12
+    },
+    {
+      "ID": "83336",
+      "Row": 1383,
+      "Selected": 1,
+      "bookValue": 656.34
+    },
+    {
+      "ID": "55381",
+      "Row": 1402,
+      "Selected": 1,
+      "bookValue": 900.38
+    },
+    {
+      "ID": "88454",
+      "Row": 1421,
+      "Selected": 1,
+      "bookValue": 856.28
+    },
+    {
+      "ID": "13214",
+      "Row": 1437,
+      "Selected": 1,
+      "bookValue": 994.44
+    },
+    {
+      "ID": "60630",
+      "Row": 1455,
+      "Selected": 1,
+      "bookValue": 681.91
+    },
+    {
+      "ID": "83225",
+      "Row": 1474,
+      "Selected": 1,
+      "bookValue": 221.15
+    },
+    {
+      "ID": "81443",
+      "Row": 1492,
+      "Selected": 1,
+      "bookValue": 543.8
+    },
+    {
+      "ID": "48139",
+      "Row": 1505,
+      "Selected": 1,
+      "bookValue": 718.58
+    },
+    {
+      "ID": "7652",
+      "Row": 1518,
+      "Selected": 1,
+      "bookValue": 846.99
+    },
+    {
+      "ID": "36945",
+      "Row": 1534,
+      "Selected": 1,
+      "bookValue": 714.02
+    },
+    {
+      "ID": "4120",
+      "Row": 1552,
+      "Selected": 1,
+      "bookValue": 233.88
+    },
+    {
+      "ID": "26525",
+      "Row": 1572,
+      "Selected": 1,
+      "bookValue": 941.47
+    },
+    {
+      "ID": "97834",
+      "Row": 1590,
+      "Selected": 1,
+      "bookValue": 294.9
+    },
+    {
+      "ID": "60760",
+      "Row": 1606,
+      "Selected": 1,
+      "bookValue": 715.14
+    },
+    {
+      "ID": "98301",
+      "Row": 1627,
+      "Selected": 1,
+      "bookValue": 429.07
+    },
+    {
+      "ID": "6686",
+      "Row": 1646,
+      "Selected": 1,
+      "bookValue": 343.83
+    },
+    {
+      "ID": "39990",
+      "Row": 1668,
+      "Selected": 1,
+      "bookValue": 788
+    },
+    {
+      "ID": "20736",
+      "Row": 1685,
+      "Selected": 1,
+      "bookValue": 407.24
+    },
+    {
+      "ID": "83784",
+      "Row": 1702,
+      "Selected": 1,
+      "bookValue": 389.55
+    },
+    {
+      "ID": "35982",
+      "Row": 1721,
+      "Selected": 1,
+      "bookValue": 829.17
+    },
+    {
+      "ID": "24275",
+      "Row": 1738,
+      "Selected": 1,
+      "bookValue": 721.75
+    },
+    {
+      "ID": "10054",
+      "Row": 1754,
+      "Selected": 1,
+      "bookValue": 369.34
+    },
+    {
+      "ID": "87258",
+      "Row": 1774,
+      "Selected": 1,
+      "bookValue": 157.68
+    },
+    {
+      "ID": "6154",
+      "Row": 1791,
+      "Selected": 1,
+      "bookValue": 285.42
+    },
+    {
+      "ID": "40471",
+      "Row": 1808,
+      "Selected": 1,
+      "bookValue": 438.74
+    },
+    {
+      "ID": "65326",
+      "Row": 1822,
+      "Selected": 1,
+      "bookValue": 484.13
+    },
+    {
+      "ID": "37044",
+      "Row": 1839,
+      "Selected": 1,
+      "bookValue": 654.61
+    },
+    {
+      "ID": "78043",
+      "Row": 1858,
+      "Selected": 1,
+      "bookValue": 664.6
+    },
+    {
+      "ID": "78011",
+      "Row": 1877,
+      "Selected": 1,
+      "bookValue": 583.89
+    },
+    {
+      "ID": "2885",
+      "Row": 1895,
+      "Selected": 1,
+      "bookValue": 285
+    },
+    {
+      "ID": "94914",
+      "Row": 1912,
+      "Selected": 1,
+      "bookValue": 646.29
+    },
+    {
+      "ID": "27340",
+      "Row": 1927,
+      "Selected": 1,
+      "bookValue": 659.18
+    },
+    {
+      "ID": "98561",
+      "Row": 1942,
+      "Selected": 1,
+      "bookValue": 294.24
+    },
+    {
+      "ID": "27256",
+      "Row": 1958,
+      "Selected": 1,
+      "bookValue": 314.22
+    },
+    {
+      "ID": "85588",
+      "Row": 1976,
+      "Selected": 1,
+      "bookValue": 535.51
+    },
+    {
+      "ID": "2740",
+      "Row": 1995,
+      "Selected": 1,
+      "bookValue": 714.23
+    },
+    {
+      "ID": "5590",
+      "Row": 2010,
+      "Selected": 1,
+      "bookValue": 676.34
+    },
+    {
+      "ID": "21217",
+      "Row": 2026,
+      "Selected": 1,
+      "bookValue": 172.91
+    },
+    {
+      "ID": "13683",
+      "Row": 2041,
+      "Selected": 1,
+      "bookValue": 381.64
+    },
+    {
+      "ID": "35189",
+      "Row": 2058,
+      "Selected": 1,
+      "bookValue": 337.29
+    },
+    {
+      "ID": "29742",
+      "Row": 2075,
+      "Selected": 1,
+      "bookValue": 554.85
+    },
+    {
+      "ID": "89961",
+      "Row": 2089,
+      "Selected": 1,
+      "bookValue": 337.64
+    },
+    {
+      "ID": "48652",
+      "Row": 2103,
+      "Selected": 1,
+      "bookValue": 497.21
+    },
+    {
+      "ID": "99274",
+      "Row": 2118,
+      "Selected": 1,
+      "bookValue": 816.62
+    },
+    {
+      "ID": "72040",
+      "Row": 2135,
+      "Selected": 1,
+      "bookValue": 509.04
+    },
+    {
+      "ID": "25056",
+      "Row": 2149,
+      "Selected": 1,
+      "bookValue": 344.4
+    },
+    {
+      "ID": "16092",
+      "Row": 2168,
+      "Selected": 1,
+      "bookValue": 595.35
+    },
+    {
+      "ID": "39429",
+      "Row": 2183,
+      "Selected": 1,
+      "bookValue": 338.23
+    },
+    {
+      "ID": "87666",
+      "Row": 2199,
+      "Selected": 1,
+      "bookValue": 544.79
+    },
+    {
+      "ID": "53398",
+      "Row": 2220,
+      "Selected": 1,
+      "bookValue": 448.74
+    },
+    {
+      "ID": "60413",
+      "Row": 2238,
+      "Selected": 1,
+      "bookValue": 418.78
+    },
+    {
+      "ID": "80386",
+      "Row": 2257,
+      "Selected": 1,
+      "bookValue": 553.69
+    },
+    {
+      "ID": "60271",
+      "Row": 2275,
+      "Selected": 1,
+      "bookValue": 502.81
+    },
+    {
+      "ID": "34881",
+      "Row": 2289,
+      "Selected": 1,
+      "bookValue": 1041.99
+    },
+    {
+      "ID": "93548",
+      "Row": 2306,
+      "Selected": 1,
+      "bookValue": 439.82
+    },
+    {
+      "ID": "432",
+      "Row": 2324,
+      "Selected": 1,
+      "bookValue": 593.65
+    },
+    {
+      "ID": "9063",
+      "Row": 2340,
+      "Selected": 1,
+      "bookValue": 700.38
+    },
+    {
+      "ID": "1692",
+      "Row": 2354,
+      "Selected": 1,
+      "bookValue": 607.25
+    },
+    {
+      "ID": "49157",
+      "Row": 2369,
+      "Selected": 1,
+      "bookValue": 911.21
+    },
+    {
+      "ID": "23549",
+      "Row": 2389,
+      "Selected": 1,
+      "bookValue": 718.86
+    },
+    {
+      "ID": "65112",
+      "Row": 2403,
+      "Selected": 1,
+      "bookValue": 408.75
+    },
+    {
+      "ID": "58501",
+      "Row": 2420,
+      "Selected": 1,
+      "bookValue": 386.36
+    },
+    {
+      "ID": "37248",
+      "Row": 2435,
+      "Selected": 1,
+      "bookValue": 1041.44
+    },
+    {
+      "ID": "53304",
+      "Row": 2452,
+      "Selected": 1,
+      "bookValue": 346.7
+    },
+    {
+      "ID": "68187",
+      "Row": 2470,
+      "Selected": 1,
+      "bookValue": 289.23
+    },
+    {
+      "ID": "72681",
+      "Row": 2486,
+      "Selected": 1,
+      "bookValue": 651.26
+    },
+    {
+      "ID": "78346",
+      "Row": 2505,
+      "Selected": 1,
+      "bookValue": 478.69
+    },
+    {
+      "ID": "37458",
+      "Row": 2522,
+      "Selected": 1,
+      "bookValue": 554.27
+    },
+    {
+      "ID": "64553",
+      "Row": 2540,
+      "Selected": 1,
+      "bookValue": 432.18
+    },
+    {
+      "ID": "16188",
+      "Row": 2558,
+      "Selected": 1,
+      "bookValue": 649.78
+    },
+    {
+      "ID": "23322",
+      "Row": 2575,
+      "Selected": 1,
+      "bookValue": 378.66
+    },
+    {
+      "ID": "76001",
+      "Row": 2590,
+      "Selected": 1,
+      "bookValue": 1230.94
+    },
+    {
+      "ID": "97083",
+      "Row": 2605,
+      "Selected": 1,
+      "bookValue": 849.02
+    },
+    {
+      "ID": "95414",
+      "Row": 2618,
+      "Selected": 1,
+      "bookValue": 337.08
+    },
+    {
+      "ID": "32760",
+      "Row": 2636,
+      "Selected": 1,
+      "bookValue": 599.3
+    },
+    {
+      "ID": "39805",
+      "Row": 2656,
+      "Selected": 1,
+      "bookValue": 617.63
+    },
+    {
+      "ID": "35420",
+      "Row": 2679,
+      "Selected": 1,
+      "bookValue": 320.63
+    },
+    {
+      "ID": "225",
+      "Row": 2698,
+      "Selected": 1,
+      "bookValue": 507.18
+    },
+    {
+      "ID": "46509",
+      "Row": 2719,
+      "Selected": 1,
+      "bookValue": 353.72
+    },
+    {
+      "ID": "73254",
+      "Row": 2736,
+      "Selected": 1,
+      "bookValue": 343.81
+    },
+    {
+      "ID": "11585",
+      "Row": 2755,
+      "Selected": 1,
+      "bookValue": 157.51
+    },
+    {
+      "ID": "98790",
+      "Row": 2768,
+      "Selected": 1,
+      "bookValue": 558.36
+    },
+    {
+      "ID": "10925",
+      "Row": 2787,
+      "Selected": 1,
+      "bookValue": 377.1
+    },
+    {
+      "ID": "67454",
+      "Row": 2806,
+      "Selected": 1,
+      "bookValue": 218.2
+    },
+    {
+      "ID": "66041",
+      "Row": 2824,
+      "Selected": 1,
+      "bookValue": 684.86
+    },
+    {
+      "ID": "51035",
+      "Row": 2843,
+      "Selected": 1,
+      "bookValue": 337.96
+    },
+    {
+      "ID": "58155",
+      "Row": 2860,
+      "Selected": 1,
+      "bookValue": 229.59
+    },
+    {
+      "ID": "76649",
+      "Row": 2880,
+      "Selected": 1,
+      "bookValue": 465.22
+    },
+    {
+      "ID": "71135",
+      "Row": 2900,
+      "Selected": 1,
+      "bookValue": 334.26
+    },
+    {
+      "ID": "41792",
+      "Row": 2920,
+      "Selected": 1,
+      "bookValue": 202.58
+    },
+    {
+      "ID": "21214",
+      "Row": 2941,
+      "Selected": 1,
+      "bookValue": 430.11
+    },
+    {
+      "ID": "81544",
+      "Row": 2961,
+      "Selected": 1,
+      "bookValue": 427.78
+    },
+    {
+      "ID": "99150",
+      "Row": 2982,
+      "Selected": 1,
+      "bookValue": 514.03
+    },
+    {
+      "ID": "74281",
+      "Row": 2998,
+      "Selected": 1,
+      "bookValue": 215.46
+    },
+    {
+      "ID": "75272",
+      "Row": 3014,
+      "Selected": 1,
+      "bookValue": 510.93
+    },
+    {
+      "ID": "52121",
+      "Row": 3029,
+      "Selected": 1,
+      "bookValue": 993.57
+    },
+    {
+      "ID": "13359",
+      "Row": 3047,
+      "Selected": 1,
+      "bookValue": 1262.85
+    },
+    {
+      "ID": "6080",
+      "Row": 3064,
+      "Selected": 1,
+      "bookValue": 722.45
+    },
+    {
+      "ID": "20335",
+      "Row": 3082,
+      "Selected": 1,
+      "bookValue": 564.01
+    },
+    {
+      "ID": "78336",
+      "Row": 3100,
+      "Selected": 1,
+      "bookValue": 359.43
+    },
+    {
+      "ID": "31532",
+      "Row": 3120,
+      "Selected": 1,
+      "bookValue": 469
+    },
+    {
+      "ID": "72035",
+      "Row": 3137,
+      "Selected": 1,
+      "bookValue": 322.92
+    },
+    {
+      "ID": "71832",
+      "Row": 3152,
+      "Selected": 1,
+      "bookValue": 1001.82
+    },
+    {
+      "ID": "77405",
+      "Row": 3169,
+      "Selected": 1,
+      "bookValue": 907.06
+    },
+    {
+      "ID": "67180",
+      "Row": 3187,
+      "Selected": 1,
+      "bookValue": 254.39
+    },
+    {
+      "ID": "14754",
+      "Row": 3205,
+      "Selected": 1,
+      "bookValue": 212.81
+    },
+    {
+      "ID": "90783",
+      "Row": 3222,
+      "Selected": 1,
+      "bookValue": 543.95
+    },
+    {
+      "ID": "17096",
+      "Row": 3237,
+      "Selected": 1,
+      "bookValue": 606.61
+    },
+    {
+      "ID": "89779",
+      "Row": 3255,
+      "Selected": 1,
+      "bookValue": 295.77
+    },
+    {
+      "ID": "61391",
+      "Row": 3273,
+      "Selected": 1,
+      "bookValue": 136.1
+    },
+    {
+      "ID": "2111",
+      "Row": 3292,
+      "Selected": 1,
+      "bookValue": 215.07
+    },
+    {
+      "ID": "79729",
+      "Row": 3313,
+      "Selected": 1,
+      "bookValue": 882.54
+    },
+    {
+      "ID": "47872",
+      "Row": 3330,
+      "Selected": 1,
+      "bookValue": 444.67
+    },
+    {
+      "ID": "85306",
+      "Row": 3349,
+      "Selected": 1,
+      "bookValue": 674.63
+    },
+    {
+      "ID": "15",
+      "Row": 3368,
+      "Selected": 1,
+      "bookValue": 475.92
+    },
+    {
+      "ID": "26052",
+      "Row": 3383,
+      "Selected": 1,
+      "bookValue": 681.73
+    },
+    {
+      "ID": "99612",
+      "Row": 3394,
+      "Selected": 1,
+      "bookValue": 2244.4
+    },
+    {
+      "ID": "18796",
+      "Row": 3409,
+      "Selected": 1,
+      "bookValue": 414.75
+    },
+    {
+      "ID": "70852",
+      "Row": 3428,
+      "Selected": 1,
+      "bookValue": 606.14
+    },
+    {
+      "ID": "54606",
+      "Row": 3444,
+      "Selected": 1,
+      "bookValue": 377.4
+    },
+    {
+      "ID": "53902",
+      "Row": 3465,
+      "Selected": 1,
+      "bookValue": 400.3
+    },
+    {
+      "ID": "89394",
+      "Row": 3483,
+      "Selected": 1,
+      "bookValue": 698.2
+    }
+  ],
+  "footnotes": [],
+  "name": "selectionContainer_tableSample",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Row",
+        "title": "Row",
+        "type": "integer"
+      },
+      {
+        "name": "Selected",
+        "title": "Selected",
+        "type": "integer"
+      },
+      {
+        "name": "ID",
+        "title": "ID",
+        "type": "string"
+      },
+      {
+        "format": "monetary",
+        "name": "bookValue",
+        "title": "bookValue",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 3.<\/b> Selected Items"
+}

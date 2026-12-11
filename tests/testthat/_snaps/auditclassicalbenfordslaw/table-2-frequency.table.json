@@ -1,0 +1,199 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "bf": 0.04152294249024667,
+      "count": 231,
+      "digit": 1,
+      "exp": 0.3010299956639812,
+      "exp_count": 232.39515665259347,
+      "lb": 0.2670922276004009,
+      "obs": 0.29922279792746115,
+      "pval": 0.9374801943779354,
+      "ub": 0.33289554559222667
+    },
+    {
+      "bf": 0.06354586908026642,
+      "count": 124,
+      "digit": 2,
+      "exp": 0.17609125905568124,
+      "exp_count": 135.94245199098592,
+      "lb": 0.13540881393509868,
+      "obs": 0.16062176165803108,
+      "pval": 0.2771512073562969,
+      "ub": 0.18845770768903092
+    },
+    {
+      "bf": 0.029942548851142475,
+      "count": 97,
+      "digit": 3,
+      "exp": 0.12493873660829995,
+      "exp_count": 96.45270466160756,
+      "lb": 0.10308473343261443,
+      "obs": 0.12564766839378239,
+      "pval": 0.9565791694006742,
+      "ub": 0.15111358935913188
+    },
+    {
+      "bf": 0.030854185130593955,
+      "count": 70,
+      "digit": 4,
+      "exp": 0.09691001300805642,
+      "exp_count": 74.81453004221956,
+      "lb": 0.07136570119794877,
+      "obs": 0.09067357512953368,
+      "pval": 0.6262679704441321,
+      "ub": 0.11317233894190004
+    },
+    {
+      "bf": 0.026739636123203996,
+      "count": 64,
+      "digit": 5,
+      "exp": 0.07918124604762482,
+      "exp_count": 61.12792194876636,
+      "lb": 0.06442747718266728,
+      "obs": 0.08290155440414508,
+      "pval": 0.6891015400772296,
+      "ub": 0.10463234963398726
+    },
+    {
+      "bf": 0.0243154602394908,
+      "count": 54,
+      "digit": 6,
+      "exp": 0.06694678963061322,
+      "exp_count": 51.68292159483341,
+      "lb": 0.052980679554940596,
+      "obs": 0.06994818652849741,
+      "pval": 0.7187088634814351,
+      "ub": 0.09028453820334936
+    },
+    {
+      "bf": 0.026458404201431928,
+      "count": 40,
+      "digit": 7,
+      "exp": 0.05799194697768673,
+      "exp_count": 44.76978306677416,
+      "lb": 0.037270803950088735,
+      "obs": 0.05181347150259067,
+      "pval": 0.5373582730154547,
+      "ub": 0.06988990200821033
+    },
+    {
+      "bf": 0.28990205872858077,
+      "count": 54,
+      "digit": 8,
+      "exp": 0.051152522447381284,
+      "exp_count": 39.48974732937835,
+      "lb": 0.052980679554940596,
+      "obs": 0.06994818652849741,
+      "pval": 0.021868296690659414,
+      "ub": 0.09028453820334936
+    },
+    {
+      "bf": 0.02166866535630059,
+      "count": 38,
+      "digit": 9,
+      "exp": 0.04575749056067514,
+      "exp_count": 35.32478271284121,
+      "lb": 0.03506505194759531,
+      "obs": 0.04922279792746114,
+      "pval": 0.605512438676766,
+      "ub": 0.06693902295701504
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The null hypothesis specifies that the relative frequency of a digit is equal to its expected relative frequency under Benford's law."
+    },
+    {
+      "cols": [
+        "pval"
+      ],
+      "myOrder": 25,
+      "rows": null,
+      "symbol": 0,
+      "text": "Confidence intervals and <i>p<\/i>-values are based on independent binomial distributions."
+    },
+    {
+      "cols": [
+        "bf"
+      ],
+      "myOrder": 26,
+      "rows": null,
+      "symbol": 1,
+      "text": "Bayes factors are computed using a beta(1, 1) prior."
+    }
+  ],
+  "name": "benfordsLawContainer_benfordsLawTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "digit",
+        "title": "Leading digit",
+        "type": "integer"
+      },
+      {
+        "name": "count",
+        "title": "Count",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "obs",
+        "title": "Relative frequency",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lb",
+        "overTitle": "95% Confidence Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ub",
+        "overTitle": "95% Confidence Interval",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "exp_count",
+        "title": "Expected count",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "exp",
+        "title": "Benford's law",
+        "type": "number"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "dp:3;p:.001",
+        "name": "pval",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        ".footnotes": [
+          2
+        ],
+        "format": "sf:4;dp:3",
+        "name": "bf",
+        "title": "BF₁₀",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 2.<\/b> Frequency Table"
+}

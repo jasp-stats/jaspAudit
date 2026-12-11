@@ -1,0 +1,96 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "diff": 233.07,
+      "id": "7353",
+      "taint": 0.6,
+      "times": "x1",
+      "values": 388.45,
+      "values.audit": 155.38
+    },
+    {
+      "diff": 413.23,
+      "id": "71371",
+      "taint": 0.600005807959809,
+      "times": "x1",
+      "values": 688.71,
+      "values.audit": 275.48
+    },
+    {
+      "diff": 228.98,
+      "id": "13683",
+      "taint": 0.5999895189183524,
+      "times": "x1",
+      "values": 381.64,
+      "values.audit": 152.66
+    },
+    {
+      "diff": 259.17999999999995,
+      "id": "32535",
+      "taint": 0.6000092601166774,
+      "times": "x1",
+      "values": 431.96,
+      "values.audit": 172.78
+    },
+    {
+      "diff": 409.04,
+      "id": "26052",
+      "taint": 0.6000029337127601,
+      "times": "x1",
+      "values": 681.73,
+      "values.audit": 272.69
+    },
+    {
+      "diff": 1543.5,
+      "id": "Total",
+      "taint": 3.000007520707599,
+      "times": "",
+      "values": "",
+      "values.audit": ""
+    }
+  ],
+  "footnotes": [],
+  "name": "evaluationContainer_tableTaints",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "id",
+        "title": "ID",
+        "type": "string"
+      },
+      {
+        "format": "monetary",
+        "name": "values",
+        "title": "Book value",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "values.audit",
+        "title": "Audit value",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "diff",
+        "title": "Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "taint",
+        "title": "Taint",
+        "type": "number"
+      },
+      {
+        "name": "times",
+        "title": "Counted",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 7.<\/b> Misstated Items"
+}

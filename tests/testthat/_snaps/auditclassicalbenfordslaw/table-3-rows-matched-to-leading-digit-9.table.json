@@ -1,0 +1,185 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "row": 12,
+      "value": 9691
+    },
+    {
+      "row": 30,
+      "value": 97030
+    },
+    {
+      "row": 67,
+      "value": 925466
+    },
+    {
+      "row": 156,
+      "value": 9200
+    },
+    {
+      "row": 163,
+      "value": 9458
+    },
+    {
+      "row": 179,
+      "value": 9714
+    },
+    {
+      "row": 185,
+      "value": 9699
+    },
+    {
+      "row": 242,
+      "value": 9000
+    },
+    {
+      "row": 300,
+      "value": 966000
+    },
+    {
+      "row": 337,
+      "value": 9135000
+    },
+    {
+      "row": 342,
+      "value": 91107000
+    },
+    {
+      "row": 348,
+      "value": 939
+    },
+    {
+      "row": 351,
+      "value": 97077922
+    },
+    {
+      "row": 353,
+      "value": 939000
+    },
+    {
+      "row": 390,
+      "value": 9209102
+    },
+    {
+      "row": 452,
+      "value": 90764
+    },
+    {
+      "row": 459,
+      "value": 97030000
+    },
+    {
+      "row": 485,
+      "value": 924
+    },
+    {
+      "row": 487,
+      "value": 924
+    },
+    {
+      "row": 492,
+      "value": 99711
+    },
+    {
+      "row": 503,
+      "value": 98863000
+    },
+    {
+      "row": 504,
+      "value": 96605000
+    },
+    {
+      "row": 549,
+      "value": 90432000
+    },
+    {
+      "row": 551,
+      "value": 92054000
+    },
+    {
+      "row": 588,
+      "value": 9351000
+    },
+    {
+      "row": 621,
+      "value": 9684
+    },
+    {
+      "row": 631,
+      "value": 927
+    },
+    {
+      "row": 637,
+      "value": 9858
+    },
+    {
+      "row": 645,
+      "value": 954194
+    },
+    {
+      "row": 657,
+      "value": 960
+    },
+    {
+      "row": 684,
+      "value": 9454000
+    },
+    {
+      "row": 686,
+      "value": 96454000
+    },
+    {
+      "row": 699,
+      "value": 9140
+    },
+    {
+      "row": 703,
+      "value": 913480
+    },
+    {
+      "row": 708,
+      "value": 926507000
+    },
+    {
+      "row": 711,
+      "value": 925929000
+    },
+    {
+      "row": 737,
+      "value": 96
+    },
+    {
+      "row": 758,
+      "value": 9336
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Displayed values are rounded to the number of decimals set in the global preferences."
+    }
+  ],
+  "name": "benfordsLawContainer_matchTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "row",
+        "title": "Row",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value",
+        "title": "Value",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 3.<\/b> Rows Matched to Leading Digit 9"
+}

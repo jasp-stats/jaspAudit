@@ -1,0 +1,82 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "N": 772,
+      "bf": 1.4493429670675996e-07,
+      "df": 8,
+      "mad": 0.00659813521950867,
+      "pvalue": 0.4682063813003677,
+      "test": "value",
+      "value": 7.651742698949984
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The null hypothesis specifies that the first digits (1 - 9) in the data set are distributed according to Benford's law."
+    },
+    {
+      "cols": [
+        "bf"
+      ],
+      "myOrder": 20,
+      "rows": null,
+      "symbol": 0,
+      "text": "The Bayes factor is computed using a Dirichlet(α₁,...,α₉) prior with α = 1."
+    }
+  ],
+  "name": "benfordsLawContainer_benfordsLawTestTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "test",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "n",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mad",
+        "title": "MAD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value",
+        "title": "X²",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pvalue",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "sf:4;dp:3",
+        "name": "bf",
+        "title": "BF₁₀",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 1.<\/b> Omnibus Test - Benford's Law"
+}

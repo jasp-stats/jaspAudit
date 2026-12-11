@@ -1,0 +1,85 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "car": 1,
+      "cr": 1,
+      "dr": 0.050000000000000044,
+      "ir": 1,
+      "materiality": 0.05,
+      "n": 93,
+      "null": "Value",
+      "x": 0.93
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "⚠",
+      "text": "The minimum sample size (93) is larger than the number of units in the population (0)."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The minimum sample size is based on the Poisson distribution (λ = 4.65)."
+    }
+  ],
+  "name": "planningContainer_summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "null",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "number",
+        "name": "materiality",
+        "title": "Performance materiality",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "ir",
+        "title": "Inherent risk",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "cr",
+        "title": "Control risk",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "car",
+        "title": "Analytical risk",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "dr",
+        "title": "Sampling risk",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "x",
+        "title": "Tolerable misstatements",
+        "type": "number"
+      },
+      {
+        "name": "n",
+        "title": "Minimum sample size",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 2.<\/b> Planning Summary"
+}

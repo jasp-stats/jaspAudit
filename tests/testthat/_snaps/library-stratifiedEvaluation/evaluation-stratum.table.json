@@ -1,0 +1,88 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "k": 6,
+      "mle": 0.01469160170641343,
+      "n": 87,
+      "precision": 0.042975002099517046,
+      "stratum": "Distribution center",
+      "t": 1.2781693484579686,
+      "ub": 0.05766660380593047
+    },
+    {
+      "k": 233,
+      "mle": 0.6335512276430404,
+      "n": 305,
+      "precision": 0.04382505178122509,
+      "stratum": "Store Amsterdam",
+      "t": 193.23312443112732,
+      "ub": 0.6773762794242655
+    },
+    {
+      "k": 3,
+      "mle": 0.05454545454545454,
+      "n": 55,
+      "precision": 0.07813286675667666,
+      "stratum": "Store Rotterdam",
+      "t": 3,
+      "ub": 0.1326783213021312
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The strata in the population are assumed to be independent."
+    }
+  ],
+  "name": "evaluationContainer_tableStratum",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "stratum",
+        "title": "Stratum",
+        "type": "string"
+      },
+      {
+        "name": "n",
+        "title": "Sample size",
+        "type": "integer"
+      },
+      {
+        "name": "k",
+        "title": "Misstatements",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "Taint",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mle",
+        "title": "Most likely misstatement",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ub",
+        "title": "95% Upper bound",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "precision",
+        "title": "Precision",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 2.<\/b> Stratum Evaluation Summary"
+}
