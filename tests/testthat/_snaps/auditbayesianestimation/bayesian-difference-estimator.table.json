@@ -1,0 +1,46 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "estimate": 748370.9,
+      "lower": 738574.2903207046,
+      "uncertainty": 9796.609679295449,
+      "upper": 758167.5096792955
+    }
+  ],
+  "footnotes": [],
+  "name": "summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "monetary",
+        "name": "estimate",
+        "title": "Posterior mode",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "uncertainty",
+        "title": "Precision",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "lower",
+        "overTitle": "95% Credible interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "upper",
+        "overTitle": "95% Credible interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayesian Difference Estimator"
+}
