@@ -3873,9 +3873,10 @@ msgid ""
 "<br><br> <i>Data set used in R package jfa</i>"
 msgstr ""
 
+#, fuzzy
 msgctxt "DataLibrary|"
 msgid "Fairness Evaluation"
-msgstr ""
+msgstr "Fairness-Bewertung"
 
 msgctxt "DataLibrary|"
 msgid ""

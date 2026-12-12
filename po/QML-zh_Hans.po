@@ -3443,9 +3443,10 @@ msgstr ""
 "BuildIt 的审计群体包含 3500 笔交易。 <br><br> 示例 JASP 文件演示了贝叶斯审计"
 "工作流程的使用。<br><br> <i>数据来自 R package jfa</i>"
 
+#, fuzzy
 msgctxt "DataLibrary|"
 msgid "Fairness Evaluation"
-msgstr ""
+msgstr "公平性评估"
 
 msgctxt "DataLibrary|"
 msgid ""
