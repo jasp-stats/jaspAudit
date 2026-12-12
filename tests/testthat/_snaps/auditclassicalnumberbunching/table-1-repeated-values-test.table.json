@@ -1,0 +1,68 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "N": 1600,
+      "avgFreq": 1.5225,
+      "entropy": 7.065769173683116,
+      "name": "Variable",
+      "pvalue1": 0.003,
+      "pvalue2": 0.001
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The displayed <i>p<\/i>-value is one-sided and is computed on the basis of 1000 samples."
+    }
+  ],
+  "name": "numberBunchingContainer_numberBunchingTestTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "n",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "avgFreq",
+        "overTitle": "Frequency",
+        "title": "Average",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pvalue1",
+        "overTitle": "Frequency",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "entropy",
+        "overTitle": "Entropy",
+        "title": "S",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pvalue2",
+        "overTitle": "Entropy",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 1.<\/b> Repeated Values Test"
+}

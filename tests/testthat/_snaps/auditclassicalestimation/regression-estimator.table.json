@@ -1,0 +1,54 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "estimate": 757392.5916411749,
+      "lower": 745561.6073946577,
+      "uncertainty": 11830.98424651718,
+      "upper": 769223.575887692
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The displayed numbers are exact and may differ slightly from the rounded numbers in the explanatory text."
+    }
+  ],
+  "name": "regressionTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "monetary",
+        "name": "estimate",
+        "title": "Point estimate",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "uncertainty",
+        "title": "Precision",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "lower",
+        "overTitle": "95% Confidence interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "upper",
+        "overTitle": "95% Confidence interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Regression Estimator"
+}

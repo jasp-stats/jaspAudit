@@ -39,14 +39,8 @@ results <- jaspTools::runAnalysis("auditClassicalEvaluation", dataset, options)
 
 
 test_that("<b>Table 1.</b> Evaluation Summary results match", {
-  table <- results[["results"]][["evaluationContainer"]][["collection"]][["evaluationContainer_evaluationTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(
-      0.05, 0.010752688172043, 93, "Value", 0.0499757952426165, 0.0309381127535062,
-      1, 0.0416908009255492, 1
-    )
-  )
+  table <- results[["results"]][["evaluationContainer"]][["collection"]][["evaluationContainer_evaluationTable"]]
+  jaspTools::expect_snapshot_table(table, "table-1-evaluation-summary")
 })
 
 test_that("Evaluation of Sampling Objectives plot matches", {
@@ -96,14 +90,8 @@ results <- jaspTools::runAnalysis("auditClassicalEvaluation", "auditRattle.csv",
 
 
 test_that("<b>Table 1.</b> Evaluation Summary results match", {
-  table <- results[["results"]][["evaluationContainer"]][["collection"]][["evaluationContainer_evaluationTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(
-      0.393979377546691, 0.2, 0.506024096385542, 83, "Value", 5.1324011977083e-10,
-      0.111602364625586, 42, 0.617626461011128, 42
-    )
-  )
+  table <- results[["results"]][["evaluationContainer"]][["collection"]][["evaluationContainer_evaluationTable"]]
+  jaspTools::expect_snapshot_table(table, "table-1-evaluation-summary-2")
 })
 
 test_that("Evaluation of Sampling Objectives plot matches", {
@@ -155,14 +143,8 @@ results <- jaspTools::runAnalysis("auditClassicalEvaluation", "test-auditClassic
 
 
 test_that("<b>Table 1.</b> Evaluation Summary results match", {
-  table <- results[["results"]][["evaluationContainer"]][["collection"]][["evaluationContainer_evaluationTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(
-      0.050115, 0.0128205272476822, 234, "Value", 0.00237577675705908,
-      0.0157681172942989, 3.00000337595764, 0.0285886445419811, 5
-    )
-  )
+  table <- results[["results"]][["evaluationContainer"]][["collection"]][["evaluationContainer_evaluationTable"]]
+  jaspTools::expect_snapshot_table(table, "table-1-evaluation-summary-3")
 })
 
 test_that("Evaluation of Sampling Objectives plot matches", {

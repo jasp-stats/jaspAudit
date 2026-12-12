@@ -1,0 +1,84 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "lb": 0,
+      "min_precision": 0.02,
+      "mle": 0.17645460480028674,
+      "n": 130,
+      "null": "Value",
+      "precision": 0.01630928198640459,
+      "t": 0.18037221741692278,
+      "ub": 0.19276388678669132,
+      "x": 68
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The results are computed using the beta distribution and require the assumption that the population taints are homogeneous."
+    }
+  ],
+  "name": "evaluationContainer_evaluationTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "null",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "pc",
+        "name": "min_precision",
+        "title": "Min. precision",
+        "type": "number"
+      },
+      {
+        "name": "n",
+        "title": "Sample size",
+        "type": "integer"
+      },
+      {
+        "name": "x",
+        "title": "Misstatements",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "Taint",
+        "type": "number"
+      },
+      {
+        "format": "pc",
+        "name": "mle",
+        "title": "Most likely misstatement",
+        "type": "number"
+      },
+      {
+        "format": "pc",
+        "name": "lb",
+        "title": "2.5% Lower bound",
+        "type": "number"
+      },
+      {
+        "format": "pc",
+        "name": "ub",
+        "title": "97.5% Upper bound",
+        "type": "number"
+      },
+      {
+        "format": "pc",
+        "name": "precision",
+        "title": "Precision",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 5.<\/b> Evaluation Summary"
+}

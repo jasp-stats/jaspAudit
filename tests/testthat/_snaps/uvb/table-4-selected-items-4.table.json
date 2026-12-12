@@ -1,0 +1,341 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Ist": 20172.4425,
+      "Row": 5,
+      "Selected": 2,
+      "TransactionID": "5"
+    },
+    {
+      "Ist": 12601.5505,
+      "Row": 6,
+      "Selected": 2,
+      "TransactionID": "6"
+    },
+    {
+      "Ist": 15091.9755,
+      "Row": 7,
+      "Selected": 1,
+      "TransactionID": "7"
+    },
+    {
+      "Ist": 2091.957,
+      "Row": 9,
+      "Selected": 1,
+      "TransactionID": "9"
+    },
+    {
+      "Ist": 2061.6596,
+      "Row": 12,
+      "Selected": 1,
+      "TransactionID": "12"
+    },
+    {
+      "Ist": 19325.698,
+      "Row": 15,
+      "Selected": 2,
+      "TransactionID": "15"
+    },
+    {
+      "Ist": 8437.4668,
+      "Row": 16,
+      "Selected": 1,
+      "TransactionID": "16"
+    },
+    {
+      "Ist": 7670.509,
+      "Row": 17,
+      "Selected": 1,
+      "TransactionID": "17"
+    },
+    {
+      "Ist": 6375.488,
+      "Row": 19,
+      "Selected": 1,
+      "TransactionID": "19"
+    },
+    {
+      "Ist": 1686.8124,
+      "Row": 23,
+      "Selected": 1,
+      "TransactionID": "23"
+    },
+    {
+      "Ist": 11622.34161,
+      "Row": 26,
+      "Selected": 1,
+      "TransactionID": "26"
+    },
+    {
+      "Ist": 10279.7695,
+      "Row": 27,
+      "Selected": 1,
+      "TransactionID": "27"
+    },
+    {
+      "Ist": 3320.208395,
+      "Row": 29,
+      "Selected": 1,
+      "TransactionID": "29"
+    },
+    {
+      "Ist": 9563.232,
+      "Row": 33,
+      "Selected": 1,
+      "TransactionID": "33"
+    },
+    {
+      "Ist": 9563.232,
+      "Row": 34,
+      "Selected": 1,
+      "TransactionID": "34"
+    },
+    {
+      "Ist": 7136.913,
+      "Row": 36,
+      "Selected": 1,
+      "TransactionID": "36"
+    },
+    {
+      "Ist": 6425.2965,
+      "Row": 37,
+      "Selected": 1,
+      "TransactionID": "37"
+    },
+    {
+      "Ist": 5977.02,
+      "Row": 39,
+      "Selected": 1,
+      "TransactionID": "39"
+    },
+    {
+      "Ist": 4041.072,
+      "Row": 41,
+      "Selected": 1,
+      "TransactionID": "41"
+    },
+    {
+      "Ist": 13031.5395,
+      "Row": 43,
+      "Selected": 1,
+      "TransactionID": "43"
+    },
+    {
+      "Ist": 13099.46925,
+      "Row": 45,
+      "Selected": 2,
+      "TransactionID": "45"
+    },
+    {
+      "Ist": 11661.02438,
+      "Row": 46,
+      "Selected": 1,
+      "TransactionID": "46"
+    },
+    {
+      "Ist": 12337.9578,
+      "Row": 48,
+      "Selected": 1,
+      "TransactionID": "48"
+    },
+    {
+      "Ist": 5362.26075,
+      "Row": 49,
+      "Selected": 1,
+      "TransactionID": "49"
+    },
+    {
+      "Ist": 15989.2866,
+      "Row": 50,
+      "Selected": 1,
+      "TransactionID": "50"
+    },
+    {
+      "Ist": 10888.66013,
+      "Row": 51,
+      "Selected": 1,
+      "TransactionID": "51"
+    },
+    {
+      "Ist": 4003.66575,
+      "Row": 52,
+      "Selected": 1,
+      "TransactionID": "52"
+    },
+    {
+      "Ist": 11258.2638,
+      "Row": 53,
+      "Selected": 1,
+      "TransactionID": "53"
+    },
+    {
+      "Ist": 7291.1265,
+      "Row": 55,
+      "Selected": 1,
+      "TransactionID": "55"
+    },
+    {
+      "Ist": 3236.38875,
+      "Row": 58,
+      "Selected": 1,
+      "TransactionID": "58"
+    },
+    {
+      "Ist": 5769.988875,
+      "Row": 60,
+      "Selected": 1,
+      "TransactionID": "60"
+    },
+    {
+      "Ist": 11394.80018,
+      "Row": 64,
+      "Selected": 1,
+      "TransactionID": "64"
+    },
+    {
+      "Ist": 2890.853665,
+      "Row": 65,
+      "Selected": 1,
+      "TransactionID": "65"
+    },
+    {
+      "Ist": 15166.68825,
+      "Row": 66,
+      "Selected": 1,
+      "TransactionID": "66"
+    },
+    {
+      "Ist": 14216.28581,
+      "Row": 67,
+      "Selected": 1,
+      "TransactionID": "67"
+    },
+    {
+      "Ist": 1417.78,
+      "Row": 68,
+      "Selected": 1,
+      "TransactionID": "68"
+    },
+    {
+      "Ist": 5424.804,
+      "Row": 71,
+      "Selected": 1,
+      "TransactionID": "71"
+    },
+    {
+      "Ist": 10858.74643,
+      "Row": 73,
+      "Selected": 1,
+      "TransactionID": "73"
+    },
+    {
+      "Ist": 7187.450655,
+      "Row": 74,
+      "Selected": 1,
+      "TransactionID": "74"
+    },
+    {
+      "Ist": 5321.042055,
+      "Row": 75,
+      "Selected": 1,
+      "TransactionID": "75"
+    },
+    {
+      "Ist": 10396.84275,
+      "Row": 80,
+      "Selected": 1,
+      "TransactionID": "80"
+    },
+    {
+      "Ist": 17110.5165,
+      "Row": 81,
+      "Selected": 2,
+      "TransactionID": "81"
+    },
+    {
+      "Ist": 4867.2015,
+      "Row": 83,
+      "Selected": 1,
+      "TransactionID": "83"
+    },
+    {
+      "Ist": 14406.43365,
+      "Row": 85,
+      "Selected": 1,
+      "TransactionID": "85"
+    },
+    {
+      "Ist": 17570.763,
+      "Row": 86,
+      "Selected": 2,
+      "TransactionID": "86"
+    },
+    {
+      "Ist": 9861.5244,
+      "Row": 87,
+      "Selected": 1,
+      "TransactionID": "87"
+    },
+    {
+      "Ist": 19404.4872,
+      "Row": 88,
+      "Selected": 2,
+      "TransactionID": "88"
+    },
+    {
+      "Ist": 21902.40675,
+      "Row": 89,
+      "Selected": 2,
+      "TransactionID": "89"
+    },
+    {
+      "Ist": 7614.81525,
+      "Row": 91,
+      "Selected": 1,
+      "TransactionID": "91"
+    },
+    {
+      "Ist": 14320.2696,
+      "Row": 92,
+      "Selected": 1,
+      "TransactionID": "92"
+    },
+    {
+      "Ist": 13496.0553,
+      "Row": 93,
+      "Selected": 2,
+      "TransactionID": "93"
+    }
+  ],
+  "footnotes": [],
+  "name": "selectionContainer_tableSample",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Row",
+        "title": "Row",
+        "type": "integer"
+      },
+      {
+        "name": "Selected",
+        "title": "Selected",
+        "type": "integer"
+      },
+      {
+        "name": "TransactionID",
+        "title": "TransactionID",
+        "type": "string"
+      },
+      {
+        "format": "monetary",
+        "name": "Ist",
+        "title": "Ist",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 4.<\/b> Selected Items"
+}

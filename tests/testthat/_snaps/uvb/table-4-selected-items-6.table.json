@@ -1,0 +1,179 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Ist": 9561.12,
+      "Row": 1,
+      "Selected": 3,
+      "Transaction.ID": "1"
+    },
+    {
+      "Ist": 11100.38,
+      "Row": 2,
+      "Selected": 3,
+      "Transaction.ID": "2"
+    },
+    {
+      "Ist": 1700.2,
+      "Row": 3,
+      "Selected": 1,
+      "Transaction.ID": "3"
+    },
+    {
+      "Ist": 1581.54,
+      "Row": 4,
+      "Selected": 1,
+      "Transaction.ID": "4"
+    },
+    {
+      "Ist": 1587,
+      "Row": 6,
+      "Selected": 1,
+      "Transaction.ID": "6"
+    },
+    {
+      "Ist": 1633.8,
+      "Row": 8,
+      "Selected": 1,
+      "Transaction.ID": "8"
+    },
+    {
+      "Ist": 4260.33,
+      "Row": 10,
+      "Selected": 1,
+      "Transaction.ID": "10"
+    },
+    {
+      "Ist": 1587,
+      "Row": 11,
+      "Selected": 1,
+      "Transaction.ID": "11"
+    },
+    {
+      "Ist": 1658.04,
+      "Row": 12,
+      "Selected": 1,
+      "Transaction.ID": "12"
+    },
+    {
+      "Ist": 1784.4,
+      "Row": 14,
+      "Selected": 1,
+      "Transaction.ID": "14"
+    },
+    {
+      "Ist": 1587,
+      "Row": 16,
+      "Selected": 1,
+      "Transaction.ID": "16"
+    },
+    {
+      "Ist": 1581.54,
+      "Row": 18,
+      "Selected": 1,
+      "Transaction.ID": "18"
+    },
+    {
+      "Ist": 1503.8,
+      "Row": 20,
+      "Selected": 1,
+      "Transaction.ID": "20"
+    },
+    {
+      "Ist": 1609.02,
+      "Row": 22,
+      "Selected": 1,
+      "Transaction.ID": "22"
+    },
+    {
+      "Ist": 1596.72,
+      "Row": 24,
+      "Selected": 1,
+      "Transaction.ID": "24"
+    },
+    {
+      "Ist": 1672.2,
+      "Row": 26,
+      "Selected": 1,
+      "Transaction.ID": "26"
+    },
+    {
+      "Ist": 1488.4,
+      "Row": 28,
+      "Selected": 1,
+      "Transaction.ID": "28"
+    },
+    {
+      "Ist": 1478.84,
+      "Row": 30,
+      "Selected": 1,
+      "Transaction.ID": "30"
+    },
+    {
+      "Ist": 5155,
+      "Row": 32,
+      "Selected": 2,
+      "Transaction.ID": "32"
+    },
+    {
+      "Ist": 17413.46,
+      "Row": 33,
+      "Selected": 5,
+      "Transaction.ID": "33"
+    },
+    {
+      "Ist": 25257.39,
+      "Row": 34,
+      "Selected": 8,
+      "Transaction.ID": "34"
+    },
+    {
+      "Ist": 24876.93,
+      "Row": 35,
+      "Selected": 8,
+      "Transaction.ID": "35"
+    },
+    {
+      "Ist": 9918.1,
+      "Row": 36,
+      "Selected": 4,
+      "Transaction.ID": "36"
+    },
+    {
+      "Ist": 2401,
+      "Row": 38,
+      "Selected": 1,
+      "Transaction.ID": "38"
+    }
+  ],
+  "footnotes": [],
+  "name": "selectionContainer_tableSample",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Row",
+        "title": "Row",
+        "type": "integer"
+      },
+      {
+        "name": "Selected",
+        "title": "Selected",
+        "type": "integer"
+      },
+      {
+        "name": "Transaction.ID",
+        "title": "Transaction.ID",
+        "type": "string"
+      },
+      {
+        "format": "monetary",
+        "name": "Ist",
+        "title": "Ist",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 4.<\/b> Selected Items"
+}

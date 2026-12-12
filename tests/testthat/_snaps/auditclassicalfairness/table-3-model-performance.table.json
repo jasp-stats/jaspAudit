@@ -1,0 +1,96 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "accuracy": 0.6724409448818898,
+      "f1": 0.7062146892655368,
+      "group": "African_American",
+      "precision": 0.6652474720596062,
+      "recall": 0.7525586995785671,
+      "support": 3175
+    },
+    {
+      "accuracy": 0.7419354838709677,
+      "f1": 0.3333333333333333,
+      "group": "Asian",
+      "precision": 0.5,
+      "recall": 0.25,
+      "support": 31
+    },
+    {
+      "accuracy": 0.6585829766999525,
+      "f1": 0.5194109772423026,
+      "group": "Caucasian",
+      "precision": 0.5773809523809523,
+      "recall": 0.4720194647201946,
+      "support": 2103
+    },
+    {
+      "accuracy": 0.6817288801571709,
+      "f1": 0.5207100591715976,
+      "group": "Hispanic",
+      "precision": 0.5906040268456376,
+      "recall": 0.4656084656084656,
+      "support": 509
+    },
+    {
+      "accuracy": 0.6363636363636364,
+      "f1": 0.6,
+      "group": "Native_American",
+      "precision": 0.6,
+      "recall": 0.6,
+      "support": 11
+    },
+    {
+      "accuracy": 0.6938775510204082,
+      "f1": 0.4976076555023924,
+      "group": "Other",
+      "precision": 0.611764705882353,
+      "recall": 0.41935483870967744,
+      "support": 343
+    }
+  ],
+  "footnotes": [],
+  "name": "fairnessContainer_performanceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "group",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "support",
+        "title": "Support",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "accuracy",
+        "title": "Accuracy",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "precision",
+        "title": "Precision",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "recall",
+        "title": "Recall",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "f1",
+        "title": "F1 Score",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 3.<\/b> Model Performance"
+}

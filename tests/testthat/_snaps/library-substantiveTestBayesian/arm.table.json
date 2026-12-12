@@ -1,0 +1,80 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".footnotes": {
+        "car": [
+          0
+        ],
+        "ir": [
+          0
+        ]
+      },
+      "car": 1,
+      "category": "High",
+      "cr": 1,
+      "ir": 1
+    },
+    {
+      ".footnotes": {
+        "cr": [
+          0
+        ]
+      },
+      "car": 0.5,
+      "category": "Medium",
+      "cr": 0.52,
+      "ir": 0.63
+    },
+    {
+      "car": 0.25,
+      "category": "Low",
+      "cr": 0.34,
+      "ir": 0.4
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "ir"
+      ],
+      "myOrder": 9,
+      "rows": [
+        "1"
+      ],
+      "symbol": "<b>✓<\/b>",
+      "text": "= Selected"
+    }
+  ],
+  "name": "ARMcontainer_table",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "category",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "pc:0",
+        "name": "ir",
+        "title": "Inherent risk",
+        "type": "number"
+      },
+      {
+        "format": "pc:0",
+        "name": "cr",
+        "title": "Control risk",
+        "type": "number"
+      },
+      {
+        "format": "pc:0",
+        "name": "car",
+        "title": "Analytical risk",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 1.<\/b> Default Settings Audit Risk Model"
+}

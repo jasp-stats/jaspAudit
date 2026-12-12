@@ -1,0 +1,88 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "cases": 32,
+      "maximum": null,
+      "mean": null,
+      "median": null,
+      "minimum": null,
+      "name": "Items",
+      "range": null,
+      "sd": null,
+      "var": null
+    },
+    {
+      "cases": 32,
+      "maximum": 2904,
+      "mean": 1704.104166666667,
+      "median": 1708,
+      "minimum": 893.333333333333,
+      "name": "Deductions",
+      "range": 2010.666666666667,
+      "sd": 495.75774114301566,
+      "var": 245775.73790322532
+    }
+  ],
+  "footnotes": [],
+  "name": "selectionContainer_tableDescriptives",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "cases",
+        "title": "Valid cases",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "Std. deviation",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "var",
+        "title": "Variance",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "range",
+        "title": "Range",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "minimum",
+        "title": "Minimum",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "maximum",
+        "title": "Maximum",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 2.<\/b> Descriptive Statistics for Sample"
+}

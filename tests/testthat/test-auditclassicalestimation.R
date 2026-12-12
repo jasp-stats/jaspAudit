@@ -17,19 +17,13 @@ set.seed(1)
 results <- jaspTools::runAnalysis("auditClassicalEstimation", "estimation.csv", options)
 
 test_that("Direct Estimator table results match", {
-  table <- results[["results"]][["regressionTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(815398.066666667, 715394.33617263, 100003.730494036, 915401.797160703)
-  )
+  table <- results[["results"]][["regressionTable"]]
+  jaspTools::expect_snapshot_table(table, "direct-estimator")
 })
 
 test_that("Required Sample Size table results match", {
-  table <- results[["results"]][["requiredSampleSizeTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(936, 150, 786, 100003.730494036, 11000)
-  )
+  table <- results[["results"]][["requiredSampleSizeTable"]]
+  jaspTools::expect_snapshot_table(table, "required-sample-size")
 })
 
 # Difference estimator
@@ -49,19 +43,13 @@ set.seed(1)
 results <- jaspTools::runAnalysis("auditClassicalEstimation", "estimation.csv", options)
 
 test_that("Difference Estimator table results match", {
-  table <- results[["results"]][["regressionTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(757283.8, 745451.349914362, 11832.4500856379, 769116.250085638)
-  )
+  table <- results[["results"]][["regressionTable"]]
+  jaspTools::expect_snapshot_table(table, "difference-estimator")
 })
 
 test_that("Required Sample Size table results match", {
-  table <- results[["results"]][["requiredSampleSizeTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(170, 150, 20, 11832.4500856379, 11000)
-  )
+  table <- results[["results"]][["requiredSampleSizeTable"]]
+  jaspTools::expect_snapshot_table(table, "required-sample-size-2")
 })
 
 # Ratio estimator
@@ -81,19 +69,13 @@ set.seed(1)
 results <- jaspTools::runAnalysis("auditClassicalEstimation", "estimation.csv", options)
 
 test_that("Ratio Estimator table results match", {
-  table <- results[["results"]][["regressionTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(758138.703835895, 746238.969950351, 11899.7338855431, 770038.437721438)
-  )
+  table <- results[["results"]][["regressionTable"]]
+  jaspTools::expect_snapshot_table(table, "ratio-estimator")
 })
 
 test_that("Required Sample Size table results match", {
-  table <- results[["results"]][["requiredSampleSizeTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(172, 150, 22, 11899.7338855431, 11000)
-  )
+  table <- results[["results"]][["requiredSampleSizeTable"]]
+  jaspTools::expect_snapshot_table(table, "required-sample-size-3")
 })
 
 # Regression estimator
@@ -113,17 +95,11 @@ set.seed(1)
 results <- jaspTools::runAnalysis("auditClassicalEstimation", "estimation.csv", options)
 
 test_that("Regression Estimator table results match", {
-  table <- results[["results"]][["regressionTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(757392.591641175, 745561.607394658, 11830.9842465169, 769223.575887692)
-  )
+  table <- results[["results"]][["regressionTable"]]
+  jaspTools::expect_snapshot_table(table, "regression-estimator")
 })
 
 test_that("Required Sample Size table results match", {
-  table <- results[["results"]][["requiredSampleSizeTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(170, 150, 20, 11830.9842465169, 11000)
-  )
+  table <- results[["results"]][["requiredSampleSizeTable"]]
+  jaspTools::expect_snapshot_table(table, "required-sample-size-4")
 })

@@ -1,0 +1,43 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "items": 92,
+      "percentage": 0.92,
+      "size": 92
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "From each of the intervals of size 1.09, unit 1 is selected using seed 1."
+    }
+  ],
+  "name": "selectionContainer_tableSelection",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "size",
+        "title": "No. units",
+        "type": "integer"
+      },
+      {
+        "name": "items",
+        "title": "No. items",
+        "type": "integer"
+      },
+      {
+        "format": "pc",
+        "name": "percentage",
+        "title": "% of population size",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 3.<\/b> Selection Summary"
+}
