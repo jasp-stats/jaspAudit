@@ -80,7 +80,7 @@ auditSelection <- function(
           randomize = FALSE,
           rank = list(types = list(), value = ""),
           sampling_method = "interval",
-          seed = 426,
+          seed = 993,
           start = 1,
           startMethod = "randomStart",
           tableDescriptives = FALSE,

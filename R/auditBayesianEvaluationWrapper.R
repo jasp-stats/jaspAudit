@@ -174,7 +174,7 @@ auditBayesianEvaluation <- function(
           materiality_test = TRUE,
           materiality_type = "materiality_rel",
           max = 5000,
-          mcmc.seed = 956,
+          mcmc.seed = 439,
           method = "binomial",
           min_precision_rel_val = 0.02,
           min_precision_test = FALSE,
