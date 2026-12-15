@@ -293,7 +293,12 @@
     selectionState <- .jfaSelectionState(options, dataset, jaspResults[["planningState"]], jaspResults[["selectionContainer"]])
     sample <- selectionState[["sample"]]
     dataset <- .readDataSetToEnd(columns.as.numeric = options[["id"]])
-    sampleFilter <- numeric(selectionState[["N.items"]])
+    # jfa removes rows with negative book values before selecting, so the selection state's
+    # N.items is smaller than the number of rows while the sample keeps the original row
+    # numbers: allocating numeric(N.items) made R extend the vector with NAs, which wrote
+    # missing values into the column. Size the indicator over the full data instead and
+    # default unsampled rows to 0 ("not selected").
+    sampleFilter <- numeric(nrow(dataset))
     rowNumber <- as.numeric(sample[["row"]])
     sampleFilter[rowNumber] <- as.numeric(sample[["times"]])
     jaspResults[["indicator_col"]]$setOrdinal(sampleFilter)
@@ -2089,10 +2094,13 @@
   sample <- parentState[["sample"]]
 
   if (is.null(jaspResults[["name_indicator"]])) {
-    indicator <- numeric(length = parentState[["N.items"]])
-    rows <- sample[["row"]]
-    times <- sample[["times"]]
-    indicator[rows] <- times
+    # jfa removes rows with negative book values before selecting, so N.items can be smaller
+    # than the row numbers the sample reports: allocating numeric(N.items) made R extend the
+    # vector with NAs, which wrote missing values into the column. Size the indicator over
+    # every row the sample can refer to and default unsampled rows to 0 ("not selected").
+    rows <- as.numeric(sample[["row"]])
+    indicator <- numeric(length = max(parentState[["N.items"]], max(c(rows, 0))))
+    indicator[rows] <- as.numeric(sample[["times"]])
     jaspResults[["name_indicator"]] <- createJaspColumn(columnName = options[["name_indicator"]], computed = FALSE)
     jaspResults[["name_indicator"]]$dependOn(options = c(
       "id", "values", "variables", "rank", "sampling_method", "units",
