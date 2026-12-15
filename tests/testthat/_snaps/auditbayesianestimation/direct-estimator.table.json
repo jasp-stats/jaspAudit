@@ -1,0 +1,46 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "estimate": 815398.0666666667,
+      "lower": 699135.9026143795,
+      "uncertainty": 116262.16405228712,
+      "upper": 931660.2307189538
+    }
+  ],
+  "footnotes": [],
+  "name": "summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "monetary",
+        "name": "estimate",
+        "title": "Posterior mode",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "uncertainty",
+        "title": "Precision",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "lower",
+        "overTitle": "95% Credible interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "upper",
+        "overTitle": "95% Credible interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayesian Direct Estimator"
+}

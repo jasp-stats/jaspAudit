@@ -1,0 +1,56 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df": 1,
+      "group": "Gender",
+      "n": 6172,
+      "p": 0.1346583536614464,
+      "value": 2.237962055156522
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The null hypothesis specifies that the precision is equal across protected groups."
+    }
+  ],
+  "name": "evaluationContainer_summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "group",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "n",
+        "title": "n",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value",
+        "title": "X²",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 1.<\/b> Omnibus Test - Predictive rate parity"
+}

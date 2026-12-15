@@ -1,0 +1,37 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "correction": 0.17276388678669133,
+      "name": "No misstatements with 2% precision"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The correction to achieve no misstatements is the upper bound minus the minimum precision."
+    }
+  ],
+  "name": "conclusionContainer_tableCorrections",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "pc",
+        "name": "correction",
+        "title": "Correction",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 7.<\/b> Corrections to Population"
+}

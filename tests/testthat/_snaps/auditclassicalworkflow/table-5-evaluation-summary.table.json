@@ -1,0 +1,84 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "materiality": 0.049999970781505365,
+      "mle": 0.01298704554418874,
+      "n": 231,
+      "null": "Value",
+      "p": 0.003238250667548677,
+      "precision": 0.02057861352376323,
+      "t": 3.000007520707599,
+      "ub": 0.03356565906795197,
+      "x": 5
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The results are computed using the Poisson distribution."
+    }
+  ],
+  "name": "evaluationContainer_evaluationTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "null",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "number",
+        "name": "materiality",
+        "title": "Performance materiality",
+        "type": "number"
+      },
+      {
+        "name": "n",
+        "title": "Sample size",
+        "type": "integer"
+      },
+      {
+        "name": "x",
+        "title": "Misstatements",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "Taint",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "mle",
+        "title": "Most likely misstatement",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "ub",
+        "title": "95% Upper bound",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "precision",
+        "title": "Precision",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p-value",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 6.<\/b> Evaluation Summary"
+}

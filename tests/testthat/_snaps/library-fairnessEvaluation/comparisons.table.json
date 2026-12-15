@@ -1,0 +1,145 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "group": "Caucasian (P)",
+      "metric": 0.5773809523809523,
+      "metric_lb": 0.5390169941451882,
+      "metric_ub": 0.6150623971428175,
+      "p": "",
+      "parity": 1,
+      "parity_lb": "",
+      "parity_ub": ""
+    },
+    {
+      "group": "African_American",
+      "metric": 0.6652474720596062,
+      "metric_lb": 0.6433988551005955,
+      "metric_ub": 0.6865790423049798,
+      "p": 5.452342289456235e-05,
+      "parity": 1.1521811887217923,
+      "parity_lb": 1.114340285122681,
+      "parity_ub": 1.189126588734398
+    },
+    {
+      "group": "Asian",
+      "metric": 0.5,
+      "metric_lb": 0.067585986488543,
+      "metric_ub": 0.932414013511457,
+      "p": 1,
+      "parity": 0.865979381443299,
+      "parity_lb": 0.11705614154716727,
+      "parity_ub": 1.6149026213394309
+    },
+    {
+      "group": "Hispanic",
+      "metric": 0.5906040268456376,
+      "metric_lb": 0.5071466440574343,
+      "metric_ub": 0.6703843163362542,
+      "p": 0.7839256691272548,
+      "parity": 1.0229018196914137,
+      "parity_lb": 0.8783570742438037,
+      "parity_ub": 1.1610779911803166
+    },
+    {
+      "group": "Native_American",
+      "metric": 0.6,
+      "metric_lb": 0.1466327996346732,
+      "metric_ub": 0.9472550494736831,
+      "p": 1,
+      "parity": 1.0391752577319588,
+      "parity_lb": 0.253961962253867,
+      "parity_ub": 1.6406066836245234
+    },
+    {
+      "group": "Other",
+      "metric": 0.611764705882353,
+      "metric_lb": 0.4998837430589913,
+      "metric_ub": 0.7156215511725443,
+      "p": 0.5620950291625498,
+      "parity": 1.0595512431776837,
+      "parity_lb": 0.8657780292155727,
+      "parity_ub": 1.2394270164637882
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The null hypothesis specifies that the precision of an unprivileged group is equal to that of the privileged (P) group."
+    },
+    {
+      "cols": [
+        "p"
+      ],
+      "myOrder": 23,
+      "rows": null,
+      "symbol": 0,
+      "text": "<i>p<\/i>-values are uncorrected for multiple comparisons and are based on Fisher's exact test."
+    }
+  ],
+  "name": "fairnessContainer_comparisonsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "group",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "metric",
+        "title": "Precision",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "metric_lb",
+        "overTitle": "95% Confidence Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "metric_ub",
+        "overTitle": "95% Confidence Interval",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "parity",
+        "title": "Parity",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "parity_lb",
+        "overTitle": "95% Confidence Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "parity_ub",
+        "overTitle": "95% Confidence Interval",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 2.<\/b> Comparisons to Privileged (P) Group"
+}

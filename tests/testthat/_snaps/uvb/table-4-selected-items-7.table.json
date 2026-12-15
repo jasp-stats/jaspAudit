@@ -1,0 +1,110 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Ist": 4600,
+      "Row": 1,
+      "Selected": 1,
+      "Transaction.ID": "1",
+      "steek": 1
+    },
+    {
+      "Ist": 77900,
+      "Row": 2,
+      "Selected": 13,
+      "Transaction.ID": "2",
+      "steek": 13
+    },
+    {
+      "Ist": 15000,
+      "Row": 3,
+      "Selected": 3,
+      "Transaction.ID": "3",
+      "steek": 2
+    },
+    {
+      "Ist": 5838.66,
+      "Row": 4,
+      "Selected": 1,
+      "Transaction.ID": "4",
+      "steek": 1
+    },
+    {
+      "Ist": 1880.44,
+      "Row": 7,
+      "Selected": 1,
+      "Transaction.ID": "7",
+      "steek": 1
+    },
+    {
+      "Ist": 1642.75,
+      "Row": 11,
+      "Selected": 1,
+      "Transaction.ID": "11",
+      "steek": 1
+    },
+    {
+      "Ist": 1072.19,
+      "Row": 13,
+      "Selected": 1,
+      "Transaction.ID": "13",
+      "steek": 0
+    },
+    {
+      "Ist": 15000,
+      "Row": 14,
+      "Selected": 2,
+      "Transaction.ID": "14",
+      "steek": 3
+    },
+    {
+      "Ist": 3600,
+      "Row": 16,
+      "Selected": 1,
+      "Transaction.ID": "16",
+      "steek": 1
+    },
+    {
+      "Ist": 5184,
+      "Row": 19,
+      "Selected": 1,
+      "Transaction.ID": "19",
+      "steek": 1
+    }
+  ],
+  "footnotes": [],
+  "name": "selectionContainer_tableSample",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Row",
+        "title": "Row",
+        "type": "integer"
+      },
+      {
+        "name": "Selected",
+        "title": "Selected",
+        "type": "integer"
+      },
+      {
+        "name": "Transaction.ID",
+        "title": "Transaction.ID",
+        "type": "string"
+      },
+      {
+        "format": "monetary",
+        "name": "Ist",
+        "title": "Ist",
+        "type": "number"
+      },
+      {
+        "name": "steek",
+        "title": "steek",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 4.<\/b> Selected Items"
+}

@@ -1,0 +1,87 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "N.items": 3500,
+      "N.units": 1403220.82,
+      "n.items": 231,
+      "n.units": 231,
+      "percentage": 0.08201899398841588,
+      "stratum": "Total",
+      "value": 115090.76
+    },
+    {
+      "N.items": 0,
+      "N.units": 0,
+      "n.items": 0,
+      "n.units": 0,
+      "percentage": 0,
+      "stratum": "Top stratum",
+      "value": 0
+    },
+    {
+      "N.items": 3500,
+      "N.units": 1403220.82,
+      "n.items": 231,
+      "n.units": 231,
+      "percentage": 0.08201899398841588,
+      "stratum": "Bottom stratum",
+      "value": 115090.76
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The top stratum consists of all items with a book value larger than a single interval."
+    }
+  ],
+  "name": "selectionContainer_tableInterval",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "stratum",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "N.items",
+        "title": "Items",
+        "type": "integer"
+      },
+      {
+        "format": "monetary",
+        "name": "N.units",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "name": "n.items",
+        "title": "Selected items",
+        "type": "integer"
+      },
+      {
+        "name": "n.units",
+        "title": "Selected units",
+        "type": "integer"
+      },
+      {
+        "format": "monetary",
+        "name": "value",
+        "title": "Selection value",
+        "type": "number"
+      },
+      {
+        "format": "pc",
+        "name": "percentage",
+        "title": "% of total value",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 5.<\/b> Information about Monetary Interval Selection"
+}

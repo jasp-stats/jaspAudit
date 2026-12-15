@@ -1,0 +1,64 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "bayesfactor": 0.05132476359198068,
+      "correlation": 0.24933323439593266,
+      "n": 68,
+      "pvalue": 0.9798393131929074,
+      "type": "Book values - Taints",
+      "upperCI": 0.4290409769646297
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The null hypotheses H₀: ρ ≥ 0 is tested against the alternative hypothesis H₋: ρ < 0"
+    }
+  ],
+  "name": "evaluationContainer_assumptionTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "type",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "n",
+        "title": "n",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "correlation",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "title": "95% Upper bound",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pvalue",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bayesfactor",
+        "title": "BF₋₀",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 6.<\/b> Assumption Checks"
+}

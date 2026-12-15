@@ -1,0 +1,71 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "ID": "4",
+      "IST": 4098.78975,
+      "Row": 4,
+      "Selected": 1
+    },
+    {
+      "ID": "6",
+      "IST": 2972.52,
+      "Row": 6,
+      "Selected": 1
+    },
+    {
+      "ID": "9",
+      "IST": 3176.665125,
+      "Row": 9,
+      "Selected": 1
+    },
+    {
+      "ID": "10",
+      "IST": 29988.5615,
+      "Row": 10,
+      "Selected": 6
+    },
+    {
+      "ID": "11",
+      "IST": 4047.8275,
+      "Row": 11,
+      "Selected": 1
+    },
+    {
+      "ID": "17",
+      "IST": 49943.58,
+      "Row": 17,
+      "Selected": 10
+    }
+  ],
+  "footnotes": [],
+  "name": "selectionContainer_tableSample",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Row",
+        "title": "Row",
+        "type": "integer"
+      },
+      {
+        "name": "Selected",
+        "title": "Selected",
+        "type": "integer"
+      },
+      {
+        "name": "ID",
+        "title": "ID",
+        "type": "string"
+      },
+      {
+        "format": "monetary",
+        "name": "IST",
+        "title": "IST",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 4.<\/b> Selected Items"
+}

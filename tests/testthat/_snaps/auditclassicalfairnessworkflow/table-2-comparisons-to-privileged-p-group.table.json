@@ -1,0 +1,105 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "group": "Male (P)",
+      "metric": 0.6427161468614291,
+      "metric_lb": 0.623700702880261,
+      "metric_ub": 0.6614010806048671,
+      "p": "",
+      "parity": 1,
+      "parity_lb": "",
+      "parity_ub": ""
+    },
+    {
+      "group": "Female",
+      "metric": 0.5938697318007663,
+      "metric_lb": 0.531585986504689,
+      "metric_ub": 0.6539964865836769,
+      "p": 0.12017531997563713,
+      "parity": 0.9240000188276052,
+      "parity_lb": 0.8270929384621483,
+      "parity_ub": 1.0175510445432763
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The null hypothesis specifies that the precision of an unprivileged group is equal to that of the privileged (P) group."
+    },
+    {
+      "cols": [
+        "p"
+      ],
+      "myOrder": 23,
+      "rows": null,
+      "symbol": 0,
+      "text": "<i>p<\/i>-values are uncorrected for multiple comparisons and are based on Fisher's exact test."
+    }
+  ],
+  "name": "evaluationContainer_comparisonsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "group",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "metric",
+        "title": "Precision",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "metric_lb",
+        "overTitle": "95% Confidence Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "metric_ub",
+        "overTitle": "95% Confidence Interval",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "parity",
+        "title": "Parity",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "parity_lb",
+        "overTitle": "95% Confidence Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "parity_ub",
+        "overTitle": "95% Confidence Interval",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 2.<\/b> Comparisons to Privileged (P) Group"
+}

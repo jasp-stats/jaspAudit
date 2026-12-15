@@ -61,27 +61,13 @@ test_that("Prior and Expected Posterior Distribution plot matches", {
 })
 
 test_that("<b>Table 1.</b> Planning Summary results match", {
-  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_summaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(0.05, 0.05, 58, "Value", 0)
-  )
+  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_summaryTable"]]
+  jaspTools::expect_snapshot_table(table, "table-1-planning-summary")
 })
 
 test_that("<b>Table 2.</b> Descriptive Statistics for Prior and Expected Posterior Distribution results match", {
-  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_tablePriorPosterior"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(
-      0.95, "beta(<unicode> = 1, <unicode> = 1)", 0.05, 0.95, 0.5, 0.5,
-      "NaN", 0.0526315789473684, "NaN", "Prior", 0.0495076098882269,
-      "beta(<unicode> = 1, <unicode> = 59)", 0.951505474750577, 0.0484945252494232,
-      0.0166666666666667, 0.0116795159830869, 0, 19.6208844164712,
-      0.0495076098882269, "Posterior", -0.900492390111773, "", 19.0301094950115,
-      0.0510468686836034, -0.483333333333333, -0.488320484016913,
-      "NaN", 372.796803912953, "", "Shift"
-    )
-  )
+  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_tablePriorPosterior"]]
+  jaspTools::expect_snapshot_table(table, "table-2-descriptive-statistics-for-prior-and-expected-posterior-distribution")
 })
 
 ### Test 2: Plan using the gamma distribution
@@ -125,28 +111,13 @@ test_that("Prior and Expected Posterior Distribution plot matches", {
 })
 
 test_that("<b>Table 2.</b> Planning Summary results match", {
-  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_summaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(1, 0.52, 0.0961538461538462, 1, 0.050115, 47, "Value", 0)
-  )
+  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_summaryTable"]]
+  jaspTools::expect_snapshot_table(table, "table-2-planning-summary")
 })
 
 test_that("<b>Table 3.</b> Descriptive Statistics for Prior and Expected Posterior Distribution results match", {
-  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_tablePriorPosterior"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(
-      0.230440944119538, "gamma(<unicode> = 1, <unicode> = 13)", 0.478734098573176,
-      0.521265901426824, 0.0769230769230769, 0.0533190138892266, 0,
-      0.918406704261244, 0.230440944119538, "Prior", 0.0499288712258998,
-      "gamma(<unicode> = 1, <unicode> = 60)", 0.950555279943933, 0.0494447200560672,
-      0.0166666666666667, 0.0115524530093324, 0, 19.224606365777,
-      0.0499288712258998, "Posterior", -0.180512072893638, "", 1.98556000664456,
-      0.0948550824458798, -0.0602564102564103, -0.0417665608798941,
-      0, 20.9325631842388, "", "Shift"
-    )
-  )
+  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_tablePriorPosterior"]]
+  jaspTools::expect_snapshot_table(table, "table-3-descriptive-statistics-for-prior-and-expected-posterior-distribution")
 })
 
 ### Test 3: Plan using the beta-binomial distribution
@@ -192,25 +163,11 @@ test_that("Prior and Expected Posterior Distribution plot matches", {
 })
 
 test_that("<b>Table 1.</b> Planning Summary results match", {
-  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_summaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(0.05, 0.2, 12, "Value", 0)
-  )
+  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_summaryTable"]]
+  jaspTools::expect_snapshot_table(table, "table-1-planning-summary-2")
 })
 
 test_that("<b>Table 2.</b> Descriptive Statistics for Prior and Expected Posterior Distribution results match", {
-  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_tablePriorPosterior"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(
-      95, "beta-binomial(N = 100, <unicode> = 1, <unicode> = 1)", 0.1980198019802,
-      0.8019801980198, 50, 50, "", 0.246913580246916, "", "Prior",
-      19, "beta-binomial(N = 88, <unicode> = 1, <unicode> = 13)",
-      0.954002621397657, 0.0459973786023425, 6.28571428571429, 4,
-      0, 20.7403693511585, 19, "Posterior", -76, "", 4.81771323805813,
-      0.0573547560350198, -43.7142857142857, -46, "", 83.9984958721908,
-      "", "Shift"
-    )
-  )
+  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_tablePriorPosterior"]]
+  jaspTools::expect_snapshot_table(table, "table-2-descriptive-statistics-for-prior-and-expected-posterior-distribution-2")
 })

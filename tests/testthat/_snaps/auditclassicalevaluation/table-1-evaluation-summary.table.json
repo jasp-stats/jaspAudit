@@ -1,0 +1,84 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "materiality": 0.05,
+      "mle": 0.010752688172043012,
+      "n": 93,
+      "null": "Value",
+      "p": 0.049975795242616486,
+      "precision": 0.03093811275350621,
+      "t": 1,
+      "ub": 0.04169080092554922,
+      "x": 1
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The results are computed using the binomial distribution."
+    }
+  ],
+  "name": "evaluationContainer_evaluationTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "null",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "number",
+        "name": "materiality",
+        "title": "Performance materiality",
+        "type": "number"
+      },
+      {
+        "name": "n",
+        "title": "Sample size",
+        "type": "integer"
+      },
+      {
+        "name": "x",
+        "title": "Misstatements",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "Taint",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "mle",
+        "title": "Most likely misstatement",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "ub",
+        "title": "90.38% Upper bound",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "precision",
+        "title": "Precision",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p-value",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 1.<\/b> Evaluation Summary"
+}

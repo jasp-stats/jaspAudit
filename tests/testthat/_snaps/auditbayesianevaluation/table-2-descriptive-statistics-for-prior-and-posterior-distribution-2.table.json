@@ -1,0 +1,81 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "bound": 0.95,
+      "form": "beta(α = 1, β = 1)",
+      "mean": 0.5,
+      "median": 0.5,
+      "mode": "NaN",
+      "precision": "NaN",
+      "v": "Prior"
+    },
+    {
+      "bound": 0.6111495302584492,
+      "form": "beta(α = 43, β = 42)",
+      "mean": 0.5058823529411764,
+      "median": 0.5059287053884064,
+      "mode": 0.5060240963855421,
+      "precision": 0.10512543387290707,
+      "v": "Posterior"
+    },
+    {
+      "bound": -0.33885046974155075,
+      "form": "",
+      "mean": 0.00588235294117645,
+      "median": 0.005928705388406397,
+      "mode": "NaN",
+      "precision": "",
+      "v": "Shift"
+    }
+  ],
+  "footnotes": [],
+  "name": "evaluationContainer_tablePriorPosterior",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "v",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "form",
+        "title": "Functional form",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mode",
+        "title": "Mode",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bound",
+        "title": "95% Upper bound",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "precision",
+        "title": "Precision",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 2.<\/b> Descriptive Statistics for Prior and Posterior Distribution"
+}

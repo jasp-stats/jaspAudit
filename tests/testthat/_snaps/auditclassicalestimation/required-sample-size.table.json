@@ -1,0 +1,48 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "n": 936,
+      "ncurrent": 150,
+      "nextra": 786,
+      "realUncertainty": 100003.73049403627,
+      "uncertainty": 11000
+    }
+  ],
+  "footnotes": [],
+  "name": "requiredSampleSizeTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "monetary",
+        "name": "realUncertainty",
+        "title": "Achieved precision",
+        "type": "number"
+      },
+      {
+        "name": "ncurrent",
+        "title": "Current <i>n<\/i>",
+        "type": "integer"
+      },
+      {
+        "format": "monetary",
+        "name": "uncertainty",
+        "title": "Required precision",
+        "type": "number"
+      },
+      {
+        "name": "n",
+        "title": "Required <i>n<\/i>",
+        "type": "integer"
+      },
+      {
+        "name": "nextra",
+        "title": "Additional <i>n<\/i>",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Required Sample Size"
+}

@@ -1,0 +1,85 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "cor": -0.1247071571620721,
+      "df": 3233,
+      "n": 3235,
+      "pvalue": 1.0947473528913616e-12,
+      "separator": "-",
+      "t": -7.146572656174455,
+      "var1": "Integer values",
+      "var2": "Decimal values"
+    },
+    {
+      "cor": 0.01153157430862642,
+      "df": 998,
+      "n": 1000,
+      "pvalue": 0.7156964064901234,
+      "separator": "-",
+      "t": 0.3643197792349317,
+      "var1": "Samples frequency",
+      "var2": "Samples entropy"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The displayed <i>p<\/i>-value is for a two-sided test against H₀: <i>r<\/i> = 0."
+    }
+  ],
+  "name": "numberBunchingContainer_correlationTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "var1",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "separator",
+        "title": "",
+        "type": "separator"
+      },
+      {
+        "name": "var2",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "n",
+        "title": "n",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cor",
+        "title": "r",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pvalue",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 2.<\/b> Assumption Checks"
+}

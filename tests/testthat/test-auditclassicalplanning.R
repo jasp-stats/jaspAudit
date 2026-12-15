@@ -46,11 +46,8 @@ test_that("Presumed Binomial Distribution plot matches", {
 })
 
 test_that("<b>Table 2.</b> Planning Summary results match", {
-  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_summaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(1, 1, 0.05, 1, 0.05, 59, "Value", 0)
-  )
+  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_summaryTable"]]
+  jaspTools::expect_snapshot_table(table, "table-2-planning-summary")
 })
 
 ### Test 2: Plan using Poisson distribution
@@ -89,11 +86,8 @@ test_that("Presumed Poisson Distribution plot matches", {
 })
 
 test_that("<b>Table 2.</b> Planning Summary results match", {
-  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_summaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(1, 0.52, 0.0961538461538462, 1, 0.0584675, 41, "Value", 0)
-  )
+  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_summaryTable"]]
+  jaspTools::expect_snapshot_table(table, "table-2-planning-summary-2")
 })
 
 ### Test 3: Plan using hypergeometric distribution
@@ -132,12 +126,6 @@ test_that("Presumed Hypergeometric Distribution plot matches", {
 })
 
 test_that("<b>Table 2.</b> Planning Summary results match", {
-  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_summaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    table,
-    list(
-      1, 0.52, 0.0961538461538462, 1, 0.0584666666666667, 39, "Value",
-      0
-    )
-  )
+  table <- results[["results"]][["planningContainer"]][["collection"]][["planningContainer_summaryTable"]]
+  jaspTools::expect_snapshot_table(table, "table-2-planning-summary-3")
 })

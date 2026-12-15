@@ -1,0 +1,50 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "items": 192,
+      "percentage": 0.0690094307466162,
+      "size": 192,
+      "value": 96835.47
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "From each of the intervals of size 7308.44, unit 1017 is selected using seed 1."
+    }
+  ],
+  "name": "selectionContainer_tableSelection",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "size",
+        "title": "No. units",
+        "type": "integer"
+      },
+      {
+        "name": "items",
+        "title": "No. items",
+        "type": "integer"
+      },
+      {
+        "format": "monetary",
+        "name": "value",
+        "title": "Selection value",
+        "type": "number"
+      },
+      {
+        "format": "pc",
+        "name": "percentage",
+        "title": "% of population value",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 4.<\/b> Selection Summary"
+}

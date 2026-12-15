@@ -1,0 +1,46 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "estimate": 760959.9128286608,
+      "lower": 748133.9230505101,
+      "uncertainty": 12825.989778150688,
+      "upper": 773785.9026068115
+    }
+  ],
+  "footnotes": [],
+  "name": "summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "monetary",
+        "name": "estimate",
+        "title": "Posterior mode",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "uncertainty",
+        "title": "Precision",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "lower",
+        "overTitle": "95% Credible interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "upper",
+        "overTitle": "95% Credible interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayesian Ratio Estimator"
+}

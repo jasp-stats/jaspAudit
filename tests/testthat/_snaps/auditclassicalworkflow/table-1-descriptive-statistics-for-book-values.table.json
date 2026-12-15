@@ -1,0 +1,74 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "N": 3500,
+      "absval": 1403220.82,
+      "mean": 400.9202342857143,
+      "q1": 254.3825,
+      "q2": 364.11,
+      "q3": 513.26,
+      "sigma": 200.78261300114855,
+      "val": 1403220.82
+    }
+  ],
+  "footnotes": [],
+  "name": "procedureContainer_tableBookDist",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "N",
+        "title": "Population size",
+        "type": "integer"
+      },
+      {
+        "format": "monetary",
+        "name": "val",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "absval",
+        "title": "Absolute value",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "sigma",
+        "title": "Std. deviation",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "q1",
+        "overTitle": "Quartile",
+        "title": "1",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "q2",
+        "overTitle": "Quartile",
+        "title": "2",
+        "type": "number"
+      },
+      {
+        "format": "monetary",
+        "name": "q3",
+        "overTitle": "Quartile",
+        "title": "3",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 2.<\/b> Descriptive Statistics for Book Values"
+}

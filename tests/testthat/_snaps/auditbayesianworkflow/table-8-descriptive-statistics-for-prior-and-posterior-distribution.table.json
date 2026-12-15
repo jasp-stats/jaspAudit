@@ -1,0 +1,116 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "bound": 2.99573227355399,
+      "form": "gamma(α = 1, β = 1)",
+      "hMin": 0.04877054770579375,
+      "hPlus": 0.9512294522942063,
+      "mean": 1,
+      "median": 0.6931471805599452,
+      "mode": 0,
+      "odds": 0.0512710656594656,
+      "precision": 2.99573227355399,
+      "v": "Prior"
+    },
+    {
+      "bound": 0.0334209795030039,
+      "form": "gamma(α = 4, β = 232)",
+      "hMin": 0.996883214780812,
+      "hPlus": 0.0031167852191879993,
+      "mean": 0.017241411727187926,
+      "median": 0.015827880424826968,
+      "mode": 0.01293106689960172,
+      "odds": 319.8434106539189,
+      "precision": 0.02048991260340218,
+      "v": "Posterior"
+    },
+    {
+      "bound": -2.962311294050986,
+      "form": "",
+      "hMin": 20.4402710585591,
+      "hPlus": 0.003276586118807439,
+      "mean": -0.982758588272812,
+      "median": -0.6773193001351182,
+      "mode": 0.01293106689960172,
+      "odds": 6238.282870464774,
+      "precision": "",
+      "v": "Shift"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "H₋: θ < 0.05 vs. H₊: θ > 0.05."
+    }
+  ],
+  "name": "evaluationContainer_tablePriorPosterior",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "v",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "form",
+        "title": "Functional form",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "hMin",
+        "title": "Support H₋",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "hPlus",
+        "title": "Support H₊",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "odds",
+        "title": "Ratio <sup>H₋<\/sup>&frasl;<sub>H₊<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mode",
+        "title": "Mode",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bound",
+        "title": "95% Upper bound",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "precision",
+        "title": "Precision",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 8.<\/b> Descriptive Statistics for Prior and Posterior Distribution"
+}

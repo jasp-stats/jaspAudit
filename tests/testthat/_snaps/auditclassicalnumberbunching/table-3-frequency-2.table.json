@@ -1,0 +1,9775 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "counts": 13,
+      "percentage": 0.00401854714064915,
+      "values": 53.29
+    },
+    {
+      "counts": 11,
+      "percentage": 0.0034003091190108192,
+      "values": 48.06
+    },
+    {
+      "counts": 10,
+      "percentage": 0.0030911901081916537,
+      "values": 49.25
+    },
+    {
+      "counts": 10,
+      "percentage": 0.0030911901081916537,
+      "values": 49.26
+    },
+    {
+      "counts": 10,
+      "percentage": 0.0030911901081916537,
+      "values": 53.28
+    },
+    {
+      "counts": 9,
+      "percentage": 0.0027820710973724882,
+      "values": 46.29
+    },
+    {
+      "counts": 9,
+      "percentage": 0.0027820710973724882,
+      "values": 68.35
+    },
+    {
+      "counts": 8,
+      "percentage": 0.002472952086553323,
+      "values": 38.06
+    },
+    {
+      "counts": 8,
+      "percentage": 0.002472952086553323,
+      "values": 58.35
+    },
+    {
+      "counts": 8,
+      "percentage": 0.002472952086553323,
+      "values": 58.36
+    },
+    {
+      "counts": 8,
+      "percentage": 0.002472952086553323,
+      "values": 58.38
+    },
+    {
+      "counts": 8,
+      "percentage": 0.002472952086553323,
+      "values": 69.35
+    },
+    {
+      "counts": 7,
+      "percentage": 0.0021638330757341576,
+      "values": 48.05
+    },
+    {
+      "counts": 7,
+      "percentage": 0.0021638330757341576,
+      "values": 52.17
+    },
+    {
+      "counts": 7,
+      "percentage": 0.0021638330757341576,
+      "values": 52.49
+    },
+    {
+      "counts": 7,
+      "percentage": 0.0021638330757341576,
+      "values": 55.29
+    },
+    {
+      "counts": 7,
+      "percentage": 0.0021638330757341576,
+      "values": 57.35
+    },
+    {
+      "counts": 7,
+      "percentage": 0.0021638330757341576,
+      "values": 58.25
+    },
+    {
+      "counts": 7,
+      "percentage": 0.0021638330757341576,
+      "values": 59.26
+    },
+    {
+      "counts": 7,
+      "percentage": 0.0021638330757341576,
+      "values": 59.27
+    },
+    {
+      "counts": 7,
+      "percentage": 0.0021638330757341576,
+      "values": 64.27
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 33.27
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 35.69
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 42.68
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 43.86
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 44.27
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 44.96
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 46.27
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 48.29
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 48.38
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 53.27
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 55.06
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 55.27
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 55.28
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 55.96
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 58.27
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 59.36
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 62.17
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 63.27
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 66.38
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 68.36
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 69.26
+    },
+    {
+      "counts": 6,
+      "percentage": 0.0018547140649149924,
+      "values": 72.48
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 37.25
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 43.25
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 44.06
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 47.27
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 48.17
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 48.26
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 48.27
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 48.36
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 48.59
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 49.27
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 49.38
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 52.59
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 53.06
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 53.26
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 54.06
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 55.07
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 55.26
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 55.38
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 58.05
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 58.39
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 59.07
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 59.35
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 63.06
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 63.26
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 63.28
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 64.21
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 65.27
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 66.35
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 68.47
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 69.46
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 69.48
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 73.27
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 73.29
+    },
+    {
+      "counts": 5,
+      "percentage": 0.0015455950540958269,
+      "values": 74.21
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 30.57
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 32.64
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 33.58
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 33.69
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 36.49
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 38.26
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 38.27
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 42.07
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 42.59
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 42.85
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 45.06
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 47.05
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 47.28
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 47.49
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 48.18
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 48.24
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 48.25
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 48.4
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 48.47
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 49.28
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 49.45
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 49.69
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 52.05
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 52.38
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 53.68
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 55.08
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 55.37
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 55.95
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 57.21
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 57.27
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 57.37
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 58.26
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 58.32
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 58.47
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 58.49
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 59.2
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 59.22
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 59.24
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 59.25
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 59.32
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 64.28
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 64.29
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 64.36
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 65.97
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 66.02
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 66.08
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 66.27
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 66.29
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 66.48
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 68.26
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 69.27
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 69.36
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 72.17
+    },
+    {
+      "counts": 4,
+      "percentage": 0.0012364760432766616,
+      "values": 76.35
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 26.46
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 26.48
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 28.46
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 32.49
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 32.51
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 33.06
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 33.26
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 35.26
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 36.06
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 36.27
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 36.99
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 37.06
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 37.07
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 37.29
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 37.4
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 37.48
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 37.49
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 38.49
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 38.59
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 38.69
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 39.07
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 40.07
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 40.26
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 40.68
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 42.04
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 42.06
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 42.4
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 42.49
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 43.29
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 43.78
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 43.85
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 44.16
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 44.17
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 44.24
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 44.26
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 44.68
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 46.03
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 46.07
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 46.22
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 46.25
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 46.28
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 46.9
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 47.21
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 47.26
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 47.29
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 48.02
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 48.07
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 48.22
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 48.49
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 48.99
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 49.17
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 49.32
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 49.35
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 49.46
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 49.49
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 49.52
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 49.75
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 50.26
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 50.36
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 50.38
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 50.96
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 51.39
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 52.06
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 52.07
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 52.09
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 52.18
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 52.28
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 52.4
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 52.5
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 52.69
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 52.82
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 52.89
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 53.07
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 53.21
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 53.22
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 53.49
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 53.59
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 53.85
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 53.88
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 53.95
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 53.97
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 54.27
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 54.28
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 55.16
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 55.47
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 55.69
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 55.78
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 55.89
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 55.97
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 56.07
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 56.37
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 57.06
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 57.32
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 57.39
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 58.02
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 58.21
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 58.29
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 58.41
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 58.46
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 58.63
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 58.9
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 59.05
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 59.37
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 59.45
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 59.49
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 59.5
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 59.58
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 59.67
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 59.73
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 60.37
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 60.48
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 62.48
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 62.49
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 63.25
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 63.56
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 63.59
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 63.69
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 63.85
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 63.96
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 64.06
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 64.07
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 64.26
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 64.82
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 64.95
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 64.96
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 65.35
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 65.48
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 66.01
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 66.06
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 66.07
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 66.28
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 66.36
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 66.49
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 67.59
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 68.05
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 68.29
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 68.37
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 68.49
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 69.28
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 69.32
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 69.33
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 69.42
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 69.49
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 72.19
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 72.6
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 73.28
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 73.59
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 73.69
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 73.86
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 74.25
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 74.26
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 74.56
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 75.35
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 75.49
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 77.16
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 77.29
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 77.45
+    },
+    {
+      "counts": 3,
+      "percentage": 0.0009273570324574962,
+      "values": 78.35
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 22.06
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 22.47
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 25.09
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 26.4
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 26.49
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 26.53
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 26.95
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 27.05
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 27.33
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 27.46
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 27.47
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 27.48
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 27.52
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 27.86
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 28.03
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 28.38
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 28.4
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 28.42
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 28.48
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 28.56
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 28.57
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 28.59
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 29.46
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 30.53
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 32.05
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 32.08
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 32.15
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 32.16
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 32.18
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 32.27
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 32.32
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 32.55
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 32.57
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 32.58
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 32.68
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 32.76
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 32.84
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 32.89
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 32.95
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 33.07
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 33.21
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 33.46
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 33.47
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 33.61
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 33.78
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 33.85
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 33.95
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 34.26
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 35.06
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 35.27
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 35.43
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 35.6
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 35.77
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 35.96
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 36.04
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 36.17
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 36.26
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 36.4
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 36.47
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 36.48
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 36.56
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 36.81
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 36.85
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 36.96
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 36.97
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 37.05
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 37.18
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 37.21
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 37.22
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 37.45
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 37.5
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 37.52
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 37.54
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 37.59
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 37.64
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 37.8
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 37.95
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 38.02
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 38.16
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 38.22
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 38.25
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 38.28
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 38.42
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 38.5
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 38.52
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 38.55
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 38.99
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 39.06
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 39.1
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 39.18
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 39.28
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 39.29
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 39.49
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 39.51
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 39.56
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 39.64
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 39.65
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 40.28
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 40.37
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 40.48
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 40.49
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 40.69
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 40.95
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 41.04
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 41.56
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 41.58
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 42.02
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 42.09
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 42.17
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 42.18
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 42.19
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 42.57
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 42.62
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 42.65
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 42.67
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 42.69
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 42.77
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 42.93
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 43.05
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 43.06
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 43.07
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 43.22
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 43.6
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 43.62
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.02
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.07
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.08
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.1
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.18
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.25
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.28
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.29
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.36
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.52
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.58
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.59
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.6
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.61
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.64
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.69
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.7
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.78
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.79
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.8
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.86
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 44.97
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 45.07
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 46.16
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 46.17
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 46.21
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 46.26
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 46.37
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 46.38
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 46.98
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 47.15
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 47.2
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 47.25
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 47.32
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 47.35
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 47.38
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 47.39
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 47.6
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 47.67
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 47.89
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 47.95
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 48.04
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 48.19
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 48.28
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 48.37
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 48.39
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 48.42
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 48.46
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 48.48
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 48.57
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 48.62
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 48.84
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 48.9
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 48.92
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 48.98
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 49.03
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 49.05
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 49.1
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 49.36
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 49.37
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 49.53
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 49.6
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 49.61
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 49.62
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 49.67
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 49.85
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 49.86
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 49.92
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 49.99
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 50.22
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 50.24
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 50.35
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 50.37
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 50.39
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 50.46
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 50.49
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 50.77
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 50.85
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 51.48
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 51.59
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 52.15
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 52.16
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 52.47
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 52.54
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 52.55
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 52.67
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 52.68
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 52.74
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 52.75
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 53.02
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 53.17
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 53.19
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 53.2
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 53.23
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 53.24
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 53.36
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 53.52
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 53.6
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 53.69
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 53.81
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 53.89
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 53.96
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 54.08
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 54.26
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 54.33
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 54.38
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 54.48
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 54.68
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 54.86
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 55
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 55.01
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 55.2
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 55.21
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 55.32
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 55.42
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 55.48
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 55.49
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 55.77
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 55.84
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 55.86
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 55.9
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 55.94
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 55.98
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 56.26
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 56.28
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 56.39
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 57
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 57.23
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 57.26
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 57.28
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 57.38
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 57.42
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 57.48
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 57.49
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 57.74
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 57.86
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 57.88
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 58.06
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 58.17
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 58.2
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 58.22
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 58.24
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 58.34
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 58.37
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 58.4
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 58.42
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 58.59
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 58.62
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 58.94
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 59.06
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 59.14
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 59.21
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 59.3
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 59.31
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 59.33
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 59.38
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 59.4
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 59.46
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 59.47
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 59.6
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 59.62
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 60.03
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 60.24
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 60.45
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 60.59
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 60.68
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 62.05
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 62.07
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 62.1
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 62.18
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 62.45
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 62.79
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 63.07
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 63.11
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 63.17
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 63.18
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 63.19
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 63.29
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 63.4
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 63.44
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 63.47
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 63.49
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 63.75
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 63.76
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 63.78
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 64.16
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 64.35
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 64.39
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 64.42
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 64.59
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 64.76
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 64.78
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 64.86
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 65.07
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 65.19
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 65.26
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 65.28
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 65.49
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 65.68
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 66.05
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 66.15
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 66.16
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 66.23
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 66.26
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 66.3
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 66.39
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 66.59
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 66.8
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 66.84
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 66.9
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 66.94
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 67.05
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 67.29
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 67.38
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 67.49
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 68.08
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 68.21
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 68.24
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 68.25
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 68.27
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 68.28
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 68.3
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 68.32
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 68.39
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 68.42
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 68.45
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 68.59
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 69
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 69.04
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 69.05
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 69.06
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 69.13
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 69.16
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 69.18
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 69.25
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 69.37
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 69.38
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 69.45
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 69.53
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 69.56
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 69.59
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 69.67
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 70.15
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 72.49
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 72.59
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 72.68
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 73.06
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 73.21
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 74.06
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 74.07
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 74.27
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 74.39
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 74.6
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 75.04
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 75.06
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 75.26
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 75.28
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 75.39
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 75.6
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 75.69
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 77.03
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 77.08
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 77.21
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 77.24
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 77.28
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 77.32
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 77.38
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 77.43
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 77.59
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 78.04
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 78.36
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 78.39
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 78.46
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 79.25
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 82
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 82.18
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 82.47
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 83.26
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 84.26
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 84.37
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 84.68
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 85.15
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 85.32
+    },
+    {
+      "counts": 2,
+      "percentage": 0.0006182380216383308,
+      "values": 88.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 14.81
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 15.44
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 15.87
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 16.4
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 16.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 17.32
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 17.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 17.97
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 18.07
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 18.49
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 18.9
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 19.55
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 19.56
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 20.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 20.59
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 20.85
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 21.06
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 21.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 21.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 21.59
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 21.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 22.15
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 22.17
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 22.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 22.51
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 22.54
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 22.56
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 22.59
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 22.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 22.63
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 22.75
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 22.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 22.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 22.97
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 23.07
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 23.17
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 23.55
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 24.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 24.29
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 24.46
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 24.51
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 24.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 25
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 25.11
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 25.3
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 25.35
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 25.36
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 25.38
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 25.4
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 25.41
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 25.49
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 25.68
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 25.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 25.89
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 25.97
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 25.98
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.1
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.13
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.14
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.35
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.41
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.55
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.56
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.63
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.7
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.77
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.83
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.88
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 26.97
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.04
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.06
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.07
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.15
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.3
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.51
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.53
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.54
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.62
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.63
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.81
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.83
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.97
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 27.99
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.04
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.12
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.18
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.29
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.32
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.36
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.44
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.45
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.53
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.54
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.55
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.67
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.68
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.74
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.75
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.85
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.93
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 28.94
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 29.06
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 29.07
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 29.12
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 29.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 29.32
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 29.4
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 29.45
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 29.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 29.49
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 29.51
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 29.54
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 29.56
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 29.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 29.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 29.75
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 30.06
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 30.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 30.45
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 30.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 30.62
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 30.67
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 30.85
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 30.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 30.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 30.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 31.04
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 31.1
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 31.27
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 31.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 31.46
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 31.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 31.56
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 31.68
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 31.94
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 32.17
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 32.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 32.4
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 32.41
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 32.44
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 32.45
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 32.5
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 32.53
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 32.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 32.74
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 32.75
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 32.77
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 32.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 32.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 33.04
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 33.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 33.14
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 33.16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 33.25
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 33.44
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 33.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 33.54
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 33.56
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 33.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 33.62
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 33.67
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 33.71
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 33.8
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 33.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 33.9
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 33.97
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 34.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 34.06
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 34.07
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 34.25
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 34.27
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 34.34
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 34.67
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 34.68
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 34.75
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 34.8
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 34.85
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 34.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 34.87
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 35.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 35.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 35.22
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 35.25
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 35.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 35.29
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 35.34
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 35.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 35.38
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 35.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 35.45
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 35.54
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 35.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 35.64
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 35.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 35.89
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 35.94
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.08
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.14
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.23
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.25
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.29
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.35
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.41
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.42
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.45
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.46
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.5
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.51
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.54
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.59
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.75
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.78
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.88
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.91
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 36.93
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.04
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.11
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.17
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.24
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.27
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.35
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.41
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.51
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.53
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.77
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.81
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.83
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.85
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.91
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 37.97
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.03
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.07
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.09
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.12
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.17
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.29
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.36
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.41
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.45
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.54
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.56
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.62
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.79
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.8
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.85
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.91
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 38.98
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.02
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.08
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.17
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.25
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.26
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.27
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.59
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.66
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.67
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.7
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.74
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.76
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 39.85
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 40.13
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 40.16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 40.18
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 40.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 40.27
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 40.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 40.51
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 40.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 40.62
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 40.74
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 40.76
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 40.78
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 40.81
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 40.82
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 40.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 40.92
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 40.97
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 41.06
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 41.08
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 41.18
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 41.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 41.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 41.32
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 41.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 41.64
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 41.67
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 41.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 41.76
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 41.77
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 41.78
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 41.79
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 41.98
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.08
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.15
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.33
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.5
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.76
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.78
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.88
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.97
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 42.98
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.03
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.18
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.27
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.33
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.66
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.67
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.75
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.77
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.81
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.87
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.88
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.89
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.91
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.92
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 43.97
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 44.03
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 44.11
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 44.15
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 44.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 44.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 44.38
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 44.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 44.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 44.5
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 44.66
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 44.74
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 44.75
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 44.84
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 44.85
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 44.91
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 44.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.1
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.11
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.17
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.23
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.24
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.3
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.4
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.49
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.5
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.82
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.85
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.88
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.92
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.93
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 45.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.01
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.08
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.11
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.12
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.24
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.36
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.67
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.68
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.73
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.74
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.76
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.77
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.78
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.8
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.81
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.82
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.84
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.89
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.91
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.92
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 46.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.02
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.06
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.08
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.18
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.23
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.24
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.3
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.31
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.33
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.42
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.46
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.5
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.56
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.62
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.68
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.81
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.82
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.9
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.94
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.97
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 47.99
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.01
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.03
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.12
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.14
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.15
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.23
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.31
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.33
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.34
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.35
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.43
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.45
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.53
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.56
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.61
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.64
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.66
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.7
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.79
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.89
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 48.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.02
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.12
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.18
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.24
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.29
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.34
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.42
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.5
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.54
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.55
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.59
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.64
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.65
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.68
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.7
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.78
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.89
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.91
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 49.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.01
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.06
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.07
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.12
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.15
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.17
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.27
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.29
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.33
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.4
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.42
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.59
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.62
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.67
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.68
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.72
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.75
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.76
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.79
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.87
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.88
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.93
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.94
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 50.97
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 51.06
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 51.11
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 51.26
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 51.33
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 51.36
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 51.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 51.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 51.62
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 51.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 51.7
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 51.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.01
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.08
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.1
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.12
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.42
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.45
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.56
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.61
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.62
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.63
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.64
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.66
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.7
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.79
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.8
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.85
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.87
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 52.97
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.01
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.1
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.13
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.18
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.25
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.32
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.38
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.5
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.62
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.65
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.67
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.75
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.77
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.78
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.82
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.84
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.9
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.91
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 53.93
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.02
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.04
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.09
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.15
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.18
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.29
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.3
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.32
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.35
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.49
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.67
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.74
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.77
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.78
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.79
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.8
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.83
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.87
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.88
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.93
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.97
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.98
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 54.99
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.03
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.04
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.09
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.15
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.24
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.25
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.31
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.36
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.43
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.44
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.45
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.53
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.54
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.55
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.64
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.66
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.67
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.68
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.73
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.74
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.82
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.83
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.87
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.88
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.91
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 55.92
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.13
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.15
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.25
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.27
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.3
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.33
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.35
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.36
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.42
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.54
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.59
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.63
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.72
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.79
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.82
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.83
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.89
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 56.91
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.07
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.14
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.22
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.24
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.25
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.29
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.31
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.33
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.36
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.4
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.41
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.45
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.63
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.7
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.78
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.92
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.94
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 57.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.01
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.03
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.09
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.11
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.12
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.3
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.33
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.44
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.5
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.51
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.53
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.64
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.66
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.7
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.75
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.77
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.79
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.81
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.85
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 58.89
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.02
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.03
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.04
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.08
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.1
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.12
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.17
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.23
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.42
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.43
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.64
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.66
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.72
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.76
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.84
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.88
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.93
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 59.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.02
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.11
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.15
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.18
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.23
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.27
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.29
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.3
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.33
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.34
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.36
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.38
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.42
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.44
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.46
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.5
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.66
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 60.94
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 61.04
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 61.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 61.09
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 61.12
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 61.16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 61.26
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 61.32
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 61.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 61.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 61.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 61.49
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 61.68
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 61.8
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 61.84
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 61.85
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 61.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.03
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.08
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.15
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.27
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.3
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.53
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.59
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.63
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.65
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.75
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.77
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.78
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.84
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.85
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.88
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.89
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 62.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.01
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.02
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.12
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.15
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.24
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.31
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.43
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.66
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.7
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.71
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.82
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.83
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.87
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 63.97
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.01
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.03
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.12
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.17
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.18
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.25
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.32
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.38
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.54
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.64
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.72
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.79
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.83
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.89
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.9
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 64.93
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.02
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.04
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.06
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.1
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.14
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.18
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.24
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.34
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.38
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.43
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.51
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.65
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.83
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.87
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.92
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 65.99
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.04
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.1
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.12
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.18
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.31
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.32
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.33
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.4
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.41
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.43
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.5
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.53
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.54
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.68
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.79
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.81
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.88
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.89
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.97
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.98
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 66.99
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 67.06
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 67.07
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 67.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 67.24
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 67.25
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 67.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 67.32
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 67.35
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 67.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 67.46
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 67.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 67.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 67.56
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 67.66
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 67.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 67.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.01
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.04
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.09
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.1
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.11
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.14
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.31
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.33
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.41
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.43
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.44
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.46
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.55
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.56
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.68
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.72
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.74
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.79
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.81
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.88
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.89
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.94
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 68.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.07
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.09
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.1
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.11
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.12
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.14
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.24
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.31
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.4
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.43
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.44
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.54
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.68
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.72
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.86
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.87
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.9
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.93
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 69.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 70.18
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 70.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 70.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 70.45
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 70.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 70.49
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 70.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 70.53
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 70.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 70.59
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 70.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 70.72
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 70.84
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 70.87
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 71.06
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 71.07
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 71.32
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 71.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 71.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 71.56
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 71.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.07
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.11
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.32
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.36
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.38
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.41
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.42
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.46
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.5
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.53
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.56
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.82
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.84
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.87
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.89
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.92
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 72.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 73.02
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 73.16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 73.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 73.44
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 73.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 73.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 73.5
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 73.51
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 73.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 73.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 73.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 73.64
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 73.75
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 73.84
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 73.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 73.98
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.08
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.13
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.15
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.18
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.29
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.38
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.4
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.5
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.73
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.78
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.88
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.89
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.95
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 74.98
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 75
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 75.03
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 75.09
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 75.22
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 75.24
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 75.27
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 75.29
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 75.85
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 75.89
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 75.9
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 75.92
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 75.93
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 76.03
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 76.04
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 76.08
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 76.15
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 76.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 76.25
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 76.27
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 76.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 76.29
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 76.32
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 76.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 76.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 76.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 76.49
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 76.89
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.07
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.09
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.17
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.25
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.26
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.3
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.34
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.4
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.42
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.49
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.9
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.96
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 77.98
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 78.15
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 78.17
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 78.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 78.32
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 78.41
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 78.49
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 78.52
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 78.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 78.69
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.1
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.17
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.23
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.24
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.29
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.31
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.32
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.35
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.38
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.45
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.46
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.48
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.54
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.56
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.59
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.62
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.65
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 79.79
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 80.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 80.06
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 80.16
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 80.17
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 80.26
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 80.35
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 80.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 81.38
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 81.49
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 81.57
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 82.13
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 82.14
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 82.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 82.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 82.36
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 82.49
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 82.56
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 82.68
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 82.75
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 83
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 83.14
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 83.17
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 83.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 83.36
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 83.46
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 83.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 84.03
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 84.15
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 84.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 84.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 84.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 84.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 84.84
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 84.92
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 85.03
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 85.18
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 85.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 85.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 85.25
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 85.27
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 85.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 85.33
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 85.38
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 85.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 85.41
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 85.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 85.64
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 85.67
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 86.07
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 86.09
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 86.11
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 86.18
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 86.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 86.23
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 86.26
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 86.27
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 86.28
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 86.29
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 86.36
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 86.39
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 87.31
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 87.42
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 87.45
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 87.59
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 88.01
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 88.05
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 88.08
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 88.09
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 88.1
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 88.27
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 88.29
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 88.36
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 88.41
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 88.46
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 88.5
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 88.72
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 88.89
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 89.25
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 89.33
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 89.36
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 89.37
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 89.42
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 89.47
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 89.6
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 90.26
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 90.35
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 91.46
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 92.15
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 93.21
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 93.74
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 94.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 95.22
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 95.27
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 95.29
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 95.38
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 95.4
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 95.49
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 95.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 95.59
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 96.58
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 98.2
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 98.35
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 99.19
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 99.27
+    },
+    {
+      "counts": 1,
+      "percentage": 0.0003091190108191654,
+      "values": 108.59
+    }
+  ],
+  "footnotes": [],
+  "name": "numberBunchingContainer_numberBunchingTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "values",
+        "title": "Value",
+        "type": "integer"
+      },
+      {
+        "name": "counts",
+        "title": "Count",
+        "type": "integer"
+      },
+      {
+        "format": "pc",
+        "name": "percentage",
+        "title": "Percentage",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 3.<\/b> Frequency Table"
+}

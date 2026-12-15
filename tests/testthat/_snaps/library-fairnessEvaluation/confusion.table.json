@@ -1,0 +1,146 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "group": "African_American",
+      "metric": 0.6652474720596062,
+      "varname_obs": "no",
+      "varname_pred1": 885,
+      "varname_pred2": 629
+    },
+    {
+      "group": "",
+      "metric": "",
+      "varname_obs": "yes",
+      "varname_pred1": 411,
+      "varname_pred2": 1250
+    },
+    {
+      "group": "Asian",
+      "metric": 0.5,
+      "varname_obs": "no",
+      "varname_pred1": 21,
+      "varname_pred2": 2
+    },
+    {
+      "group": "",
+      "metric": "",
+      "varname_obs": "yes",
+      "varname_pred1": 6,
+      "varname_pred2": 2
+    },
+    {
+      "group": "Caucasian",
+      "metric": 0.5773809523809523,
+      "varname_obs": "no",
+      "varname_pred1": 997,
+      "varname_pred2": 284
+    },
+    {
+      "group": "",
+      "metric": "",
+      "varname_obs": "yes",
+      "varname_pred1": 434,
+      "varname_pred2": 388
+    },
+    {
+      "group": "Hispanic",
+      "metric": 0.5906040268456376,
+      "varname_obs": "no",
+      "varname_pred1": 259,
+      "varname_pred2": 61
+    },
+    {
+      "group": "",
+      "metric": "",
+      "varname_obs": "yes",
+      "varname_pred1": 101,
+      "varname_pred2": 88
+    },
+    {
+      "group": "Native_American",
+      "metric": 0.6,
+      "varname_obs": "no",
+      "varname_pred1": 4,
+      "varname_pred2": 2
+    },
+    {
+      "group": "",
+      "metric": "",
+      "varname_obs": "yes",
+      "varname_pred1": 2,
+      "varname_pred2": 3
+    },
+    {
+      "group": "Other",
+      "metric": 0.611764705882353,
+      "varname_obs": "no",
+      "varname_pred1": 186,
+      "varname_pred2": 33
+    },
+    {
+      "group": "",
+      "metric": "",
+      "varname_obs": "yes",
+      "varname_pred1": 72,
+      "varname_pred2": 52
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "True Positives (TP) are cells in which the positive class (<i>yes<\/i>) is correctly predicted, while True Negatives (TN) are cells where the negative class is correctly predicted. False Negatives (FN) are cells in which the positive class is incorrectly predicted, and False Positives (FP) are cells in which the negative class is incorrectly predicted."
+    },
+    {
+      "cols": [
+        "metric"
+      ],
+      "myOrder": 14,
+      "rows": null,
+      "symbol": 0,
+      "text": "Precision = TP / (TP + FP)"
+    }
+  ],
+  "name": "fairnessContainer_confusionTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "group",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "varname_obs",
+        "title": "Observed",
+        "type": "string"
+      },
+      {
+        "name": "varname_pred1",
+        "overTitle": "Predicted",
+        "title": "no",
+        "type": "integer"
+      },
+      {
+        "name": "varname_pred2",
+        "overTitle": "Predicted",
+        "title": "yes",
+        "type": "integer"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "sf:4;dp:3",
+        "name": "metric",
+        "title": "Precision",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 3.<\/b> Confusion Matrix"
+}

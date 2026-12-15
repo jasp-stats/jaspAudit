@@ -1,0 +1,227 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Deductions": 1977,
+      "ID": "29",
+      "Row": 29,
+      "Selected": 2
+    },
+    {
+      "Deductions": 1902,
+      "ID": "60",
+      "Row": 60,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1848,
+      "ID": "59",
+      "Row": 59,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1112.66666666667,
+      "ID": "80",
+      "Row": 80,
+      "Selected": 1
+    },
+    {
+      "Deductions": 2174,
+      "ID": "8",
+      "Row": 8,
+      "Selected": 3
+    },
+    {
+      "Deductions": 1114.66666666667,
+      "ID": "37",
+      "Row": 37,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1060,
+      "ID": "23",
+      "Row": 23,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1564,
+      "ID": "27",
+      "Row": 27,
+      "Selected": 2
+    },
+    {
+      "Deductions": 1568,
+      "ID": "36",
+      "Row": 36,
+      "Selected": 1
+    },
+    {
+      "Deductions": 2415,
+      "ID": "16",
+      "Row": 16,
+      "Selected": 1
+    },
+    {
+      "Deductions": 2246,
+      "ID": "55",
+      "Row": 55,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1511.33333333333,
+      "ID": "26",
+      "Row": 26,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1902,
+      "ID": "73",
+      "Row": 73,
+      "Selected": 4
+    },
+    {
+      "Deductions": 1320,
+      "ID": "56",
+      "Row": 56,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1887,
+      "ID": "61",
+      "Row": 61,
+      "Selected": 2
+    },
+    {
+      "Deductions": 1492,
+      "ID": "69",
+      "Row": 69,
+      "Selected": 1
+    },
+    {
+      "Deductions": 893.333333333333,
+      "ID": "57",
+      "Row": 57,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1320,
+      "ID": "12",
+      "Row": 12,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1068,
+      "ID": "77",
+      "Row": 77,
+      "Selected": 1
+    },
+    {
+      "Deductions": 2392,
+      "ID": "49",
+      "Row": 49,
+      "Selected": 1
+    },
+    {
+      "Deductions": 2904,
+      "ID": "65",
+      "Row": 65,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1114.66666666667,
+      "ID": "52",
+      "Row": 52,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1977,
+      "ID": "32",
+      "Row": 32,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1902,
+      "ID": "4",
+      "Row": 4,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1848,
+      "ID": "75",
+      "Row": 75,
+      "Selected": 1
+    },
+    {
+      "Deductions": 2246,
+      "ID": "1",
+      "Row": 1,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1160.66666666667,
+      "ID": "20",
+      "Row": 20,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1559.33333333333,
+      "ID": "68",
+      "Row": 68,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1250.66666666667,
+      "ID": "62",
+      "Row": 62,
+      "Selected": 1
+    },
+    {
+      "Deductions": 2415,
+      "ID": "48",
+      "Row": 48,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1485,
+      "ID": "51",
+      "Row": 51,
+      "Selected": 1
+    },
+    {
+      "Deductions": 1902,
+      "ID": "38",
+      "Row": 38,
+      "Selected": 1
+    }
+  ],
+  "footnotes": [],
+  "name": "selectionContainer_tableSample",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Row",
+        "title": "Row",
+        "type": "integer"
+      },
+      {
+        "name": "Selected",
+        "title": "Selected",
+        "type": "integer"
+      },
+      {
+        "name": "ID",
+        "title": "ID",
+        "type": "string"
+      },
+      {
+        "format": "monetary",
+        "name": "Deductions",
+        "title": "Deductions",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 3.<\/b> Selected Items"
+}

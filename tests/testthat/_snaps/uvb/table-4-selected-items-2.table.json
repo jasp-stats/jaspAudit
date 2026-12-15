@@ -1,0 +1,431 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "ID": "3",
+      "IST": 17000,
+      "Row": 3,
+      "Selected": 4
+    },
+    {
+      "ID": "5",
+      "IST": 2868.75,
+      "Row": 5,
+      "Selected": 1
+    },
+    {
+      "ID": "6",
+      "IST": 3825,
+      "Row": 6,
+      "Selected": 1
+    },
+    {
+      "ID": "7",
+      "IST": 11060,
+      "Row": 7,
+      "Selected": 2
+    },
+    {
+      "ID": "9",
+      "IST": 5250,
+      "Row": 9,
+      "Selected": 1
+    },
+    {
+      "ID": "11",
+      "IST": 3825,
+      "Row": 11,
+      "Selected": 1
+    },
+    {
+      "ID": "12",
+      "IST": 3825,
+      "Row": 12,
+      "Selected": 1
+    },
+    {
+      "ID": "15",
+      "IST": 3825,
+      "Row": 15,
+      "Selected": 1
+    },
+    {
+      "ID": "16",
+      "IST": 2868.75,
+      "Row": 16,
+      "Selected": 1
+    },
+    {
+      "ID": "17",
+      "IST": 5200,
+      "Row": 17,
+      "Selected": 1
+    },
+    {
+      "ID": "19",
+      "IST": 3060,
+      "Row": 19,
+      "Selected": 1
+    },
+    {
+      "ID": "21",
+      "IST": 15250,
+      "Row": 21,
+      "Selected": 3
+    },
+    {
+      "ID": "23",
+      "IST": 5737.5,
+      "Row": 23,
+      "Selected": 1
+    },
+    {
+      "ID": "24",
+      "IST": 2550,
+      "Row": 24,
+      "Selected": 1
+    },
+    {
+      "ID": "26",
+      "IST": 3825,
+      "Row": 26,
+      "Selected": 1
+    },
+    {
+      "ID": "27",
+      "IST": 3825,
+      "Row": 27,
+      "Selected": 1
+    },
+    {
+      "ID": "30",
+      "IST": 2550,
+      "Row": 30,
+      "Selected": 1
+    },
+    {
+      "ID": "33",
+      "IST": 3825,
+      "Row": 33,
+      "Selected": 1
+    },
+    {
+      "ID": "34",
+      "IST": 9000,
+      "Row": 34,
+      "Selected": 2
+    },
+    {
+      "ID": "36",
+      "IST": 4160,
+      "Row": 36,
+      "Selected": 1
+    },
+    {
+      "ID": "37",
+      "IST": 5250,
+      "Row": 37,
+      "Selected": 1
+    },
+    {
+      "ID": "38",
+      "IST": 4371.428571,
+      "Row": 38,
+      "Selected": 1
+    },
+    {
+      "ID": "39",
+      "IST": 3937.5,
+      "Row": 39,
+      "Selected": 1
+    },
+    {
+      "ID": "41",
+      "IST": 30000,
+      "Row": 41,
+      "Selected": 6
+    },
+    {
+      "ID": "42",
+      "IST": 3818,
+      "Row": 42,
+      "Selected": 1
+    },
+    {
+      "ID": "43",
+      "IST": 6900,
+      "Row": 43,
+      "Selected": 1
+    },
+    {
+      "ID": "47",
+      "IST": 3750,
+      "Row": 47,
+      "Selected": 1
+    },
+    {
+      "ID": "48",
+      "IST": 3150,
+      "Row": 48,
+      "Selected": 1
+    },
+    {
+      "ID": "50",
+      "IST": 3750,
+      "Row": 50,
+      "Selected": 1
+    },
+    {
+      "ID": "52",
+      "IST": 4254.89,
+      "Row": 52,
+      "Selected": 1
+    },
+    {
+      "ID": "53",
+      "IST": 5366.1,
+      "Row": 53,
+      "Selected": 1
+    },
+    {
+      "ID": "54",
+      "IST": 5625,
+      "Row": 54,
+      "Selected": 1
+    },
+    {
+      "ID": "55",
+      "IST": 1766.47,
+      "Row": 55,
+      "Selected": 1
+    },
+    {
+      "ID": "59",
+      "IST": 6161.32,
+      "Row": 59,
+      "Selected": 2
+    },
+    {
+      "ID": "60",
+      "IST": 6161.32,
+      "Row": 60,
+      "Selected": 1
+    },
+    {
+      "ID": "61",
+      "IST": 6485.6,
+      "Row": 61,
+      "Selected": 1
+    },
+    {
+      "ID": "62",
+      "IST": 7782.72,
+      "Row": 62,
+      "Selected": 1
+    },
+    {
+      "ID": "63",
+      "IST": 5188.48,
+      "Row": 63,
+      "Selected": 1
+    },
+    {
+      "ID": "64",
+      "IST": 6485.6,
+      "Row": 64,
+      "Selected": 2
+    },
+    {
+      "ID": "65",
+      "IST": 8611.54,
+      "Row": 65,
+      "Selected": 1
+    },
+    {
+      "ID": "66",
+      "IST": 1295.34,
+      "Row": 66,
+      "Selected": 1
+    },
+    {
+      "ID": "72",
+      "IST": 6161.32,
+      "Row": 72,
+      "Selected": 2
+    },
+    {
+      "ID": "73",
+      "IST": 6809.88,
+      "Row": 73,
+      "Selected": 1
+    },
+    {
+      "ID": "74",
+      "IST": 5837.04,
+      "Row": 74,
+      "Selected": 1
+    },
+    {
+      "ID": "75",
+      "IST": 4605.62,
+      "Row": 75,
+      "Selected": 1
+    },
+    {
+      "ID": "77",
+      "IST": 1633.5,
+      "Row": 77,
+      "Selected": 1
+    },
+    {
+      "ID": "79",
+      "IST": 6485.6,
+      "Row": 79,
+      "Selected": 2
+    },
+    {
+      "ID": "80",
+      "IST": 6485.6,
+      "Row": 80,
+      "Selected": 1
+    },
+    {
+      "ID": "83",
+      "IST": 1942.99,
+      "Row": 83,
+      "Selected": 1
+    },
+    {
+      "ID": "86",
+      "IST": 1633.5,
+      "Row": 86,
+      "Selected": 1
+    },
+    {
+      "ID": "87",
+      "IST": 7134.16,
+      "Row": 87,
+      "Selected": 1
+    },
+    {
+      "ID": "88",
+      "IST": 6391.22,
+      "Row": 88,
+      "Selected": 1
+    },
+    {
+      "ID": "89",
+      "IST": 5706.36,
+      "Row": 89,
+      "Selected": 1
+    },
+    {
+      "ID": "90",
+      "IST": 7925.5,
+      "Row": 90,
+      "Selected": 2
+    },
+    {
+      "ID": "93",
+      "IST": 1703.11,
+      "Row": 93,
+      "Selected": 1
+    },
+    {
+      "ID": "98",
+      "IST": 6974.44,
+      "Row": 98,
+      "Selected": 2
+    },
+    {
+      "ID": "99",
+      "IST": 7291.46,
+      "Row": 99,
+      "Selected": 1
+    },
+    {
+      "ID": "100",
+      "IST": 2756,
+      "Row": 100,
+      "Selected": 1
+    },
+    {
+      "ID": "103",
+      "IST": 2821.72,
+      "Row": 103,
+      "Selected": 1
+    },
+    {
+      "ID": "105",
+      "IST": 2308.68,
+      "Row": 105,
+      "Selected": 1
+    },
+    {
+      "ID": "107",
+      "IST": 6023.38,
+      "Row": 107,
+      "Selected": 1
+    },
+    {
+      "ID": "108",
+      "IST": 7608.48,
+      "Row": 108,
+      "Selected": 2
+    },
+    {
+      "ID": "110",
+      "IST": 1633.5,
+      "Row": 110,
+      "Selected": 1
+    },
+    {
+      "ID": "112",
+      "IST": 5451.05,
+      "Row": 112,
+      "Selected": 1
+    },
+    {
+      "ID": "113",
+      "IST": 4617.36,
+      "Row": 113,
+      "Selected": 1
+    },
+    {
+      "ID": "116",
+      "IST": 2835.75,
+      "Row": 116,
+      "Selected": 1
+    }
+  ],
+  "footnotes": [],
+  "name": "selectionContainer_tableSample",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Row",
+        "title": "Row",
+        "type": "integer"
+      },
+      {
+        "name": "Selected",
+        "title": "Selected",
+        "type": "integer"
+      },
+      {
+        "name": "ID",
+        "title": "ID",
+        "type": "string"
+      },
+      {
+        "format": "monetary",
+        "name": "IST",
+        "title": "IST",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "<b>Table 4.<\/b> Selected Items"
+}
