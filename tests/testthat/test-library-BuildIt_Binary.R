@@ -6,7 +6,7 @@ context("Library: BuildIt_Binary")
 test_that("auditBayesianEvaluation results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "BuildIt_Binary.jasp")
+  jaspFile <- jaspTools::examplePath("BuildIt_Binary.jasp", source = "library")
   opts <- jaspTools::analysisOptions(jaspFile)
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 

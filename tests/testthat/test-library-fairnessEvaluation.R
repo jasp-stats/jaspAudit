@@ -6,7 +6,7 @@ context("Library: fairnessEvaluation")
 test_that("auditClassicalFairness results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "fairnessEvaluation.jasp")
+  jaspFile <- jaspTools::examplePath("fairnessEvaluation.jasp", source = "library")
   opts <- jaspTools::analysisOptions(jaspFile)
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 

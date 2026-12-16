@@ -6,7 +6,7 @@ context("Library: controlTestBayesian")
 test_that("auditBayesianWorkflow results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "controlTestBayesian.jasp")
+  jaspFile <- jaspTools::examplePath("controlTestBayesian.jasp", source = "library")
   opts <- jaspTools::analysisOptions(jaspFile)
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
