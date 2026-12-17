@@ -6,7 +6,7 @@ context("Library: stratifiedEvaluation")
 test_that("auditBayesianEvaluation results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "stratifiedEvaluation.jasp")
+  jaspFile <- jaspTools::examplePath("stratifiedEvaluation.jasp", source = "library")
   opts <- jaspTools::analysisOptions(jaspFile)
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 

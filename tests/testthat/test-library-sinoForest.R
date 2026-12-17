@@ -6,7 +6,7 @@ context("Library: sinoForest")
 test_that("auditClassicalBenfordsLaw results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "sinoForest.jasp")
+  jaspFile <- jaspTools::examplePath("sinoForest.jasp", source = "library")
   opts <- jaspTools::analysisOptions(jaspFile)
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
