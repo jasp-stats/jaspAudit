@@ -662,7 +662,7 @@
     },
     "jaspBase": {
       "Package": "jaspBase",
-      "Version": "0.20.5",
+      "Version": "0.20.9",
       "Source": "GitHub",
       "Requirements": [
         "cli",
@@ -689,7 +689,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspBase",
-      "RemoteSha": "b60a8ea0e8b377bde7f87ef08ba58b21ba54e15e"
+      "RemoteSha": "5892ee6c4add9f3094dc8d2f7f4f4f6d21efabd9"
     },
     "jaspGraphs": {
       "Package": "jaspGraphs",
@@ -714,7 +714,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspGraphs",
-      "RemoteSha": "63f791dabf5e1446a445b42e911c2d5d78e0b06e"
+      "RemoteSha": "dbfed0bee84337a700a10f2fb3277db4722715af"
     },
     "jfa": {
       "Package": "jfa",
@@ -1063,6 +1063,15 @@
       "Source": "Repository",
       "Requirements": [
         "R"
+      ]
+    },
+    "renv": {
+      "Package": "renv",
+      "Version": "1.3.1",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": [
+        "utils"
       ]
     },
     "rlang": {
