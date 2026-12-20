@@ -1,3 +1,10 @@
 ^.*\.Rproj$
 ^\.Rproj\.user$
 ^examples$
+^AGENTS(\.override)?\.md$
+^(CLAUDE|CLAUDE\.local|GEMINI)\.md$
+^\.(claude|codex|agents|gemini|cursor|windsurf)$
+^\.(cursorrules|windsurfrules|mcp\.json)$
+^codex\.toml$
+^\.vscode/mcp\.json$
+^\.github/(copilot-instructions\.md|instructions|agents|skills|prompts|workflows/copilot-setup-steps\.yml)$
