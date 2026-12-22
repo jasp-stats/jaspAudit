@@ -1,18 +1,10 @@
 {
   "R": {
-    "Version": "4.5.2",
+    "Version": "4.6.2",
     "Repositories": [
       {
-        "Name": "RSPM",
-        "URL": "https://packagemanager.posit.co/cran/2026-04-22"
-      },
-      {
-        "Name": "RPSM2",
-        "URL": "https://packagemanager.posit.co/cran/2026-03-18"
-      },
-      {
         "Name": "CRAN",
-        "URL": "https://cran.rstudio.com"
+        "URL": "https://packagemanager.posit.co/cran/2026-12-11"
       }
     ]
   },
@@ -25,20 +17,20 @@
     },
     "MASS": {
       "Package": "MASS",
-      "Version": "7.3-65",
+      "Version": "7.3-66",
       "Source": "Repository",
       "Requirements": [
-        "methods",
         "R",
         "grDevices",
         "graphics",
         "stats",
-        "utils"
+        "utils",
+        "methods"
       ]
     },
     "QuickJSR": {
       "Package": "QuickJSR",
-      "Version": "1.8.1",
+      "Version": "1.11.0",
       "Source": "Repository",
       "Requirements": []
     },
@@ -60,7 +52,7 @@
     },
     "Rcpp": {
       "Package": "Rcpp",
-      "Version": "1.1.1",
+      "Version": "1.1.2",
       "Source": "Repository",
       "Requirements": [
         "methods",
@@ -70,7 +62,7 @@
     },
     "RcppArmadillo": {
       "Package": "RcppArmadillo",
-      "Version": "15.2.3-1",
+      "Version": "15.8.0-1",
       "Source": "Repository",
       "Requirements": [
         "methods",
@@ -82,7 +74,7 @@
     },
     "RcppEigen": {
       "Package": "RcppEigen",
-      "Version": "0.3.4.0.2",
+      "Version": "0.5.0.1-1",
       "Source": "Repository",
       "Requirements": [
         "R",
@@ -101,22 +93,24 @@
     },
     "S7": {
       "Package": "S7",
-      "Version": "0.2.1",
+      "Version": "1.0.1",
       "Source": "Repository",
       "Requirements": [
+        "methods",
         "R",
         "utils"
       ]
     },
     "StanHeaders": {
       "Package": "StanHeaders",
-      "Version": "2.32.10",
+      "Version": "2.39.2",
       "Source": "Repository",
       "Requirements": [
         "R",
         "RcppEigen",
         "RcppParallel"
-      ]
+      ],
+      "Repository": "https://packagemanager.posit.co/cran/2026-12-18"
     },
     "SuppDists": {
       "Package": "SuppDists",
@@ -146,7 +140,7 @@
     },
     "backports": {
       "Package": "backports",
-      "Version": "1.5.0",
+      "Version": "1.5.1",
       "Source": "Repository",
       "Requirements": [
         "R"
@@ -154,7 +148,7 @@
     },
     "base64enc": {
       "Package": "base64enc",
-      "Version": "0.1-3",
+      "Version": "0.1-6",
       "Source": "Repository",
       "Requirements": [
         "R"
@@ -173,7 +167,7 @@
     },
     "bslib": {
       "Package": "bslib",
-      "Version": "0.9.0",
+      "Version": "0.12.0",
       "Source": "Repository",
       "Requirements": [
         "base64enc",
@@ -218,9 +212,10 @@
     },
     "callr": {
       "Package": "callr",
-      "Version": "3.7.6",
+      "Version": "3.8.0",
       "Source": "Repository",
       "Requirements": [
+        "otel",
         "processx",
         "R",
         "R6",
@@ -229,7 +224,7 @@
     },
     "checkmate": {
       "Package": "checkmate",
-      "Version": "2.3.3",
+      "Version": "2.3.4",
       "Source": "Repository",
       "Requirements": [
         "backports",
@@ -239,7 +234,7 @@
     },
     "cli": {
       "Package": "cli",
-      "Version": "3.6.5",
+      "Version": "3.6.6",
       "Source": "Repository",
       "Requirements": [
         "R",
@@ -262,13 +257,15 @@
     },
     "contfrac": {
       "Package": "contfrac",
-      "Version": "1.1-12",
+      "Version": "1.1-13",
       "Source": "Repository",
-      "Requirements": []
+      "Requirements": [
+        "R"
+      ]
     },
     "cpp11": {
       "Package": "cpp11",
-      "Version": "0.5.2",
+      "Version": "0.5.5",
       "Source": "Repository",
       "Requirements": [
         "R"
@@ -287,7 +284,7 @@
     },
     "curl": {
       "Package": "curl",
-      "Version": "7.0.0",
+      "Version": "8.2.0",
       "Source": "Repository",
       "Requirements": [
         "R"
@@ -295,7 +292,7 @@
     },
     "data.table": {
       "Package": "data.table",
-      "Version": "1.18.0",
+      "Version": "1.18.6.1",
       "Source": "Repository",
       "Requirements": [
         "methods",
@@ -304,7 +301,7 @@
     },
     "deSolve": {
       "Package": "deSolve",
-      "Version": "1.40",
+      "Version": "1.42",
       "Source": "Repository",
       "Requirements": [
         "graphics",
@@ -336,7 +333,7 @@
     },
     "distributional": {
       "Package": "distributional",
-      "Version": "0.6.0",
+      "Version": "0.9.0",
       "Source": "Repository",
       "Requirements": [
         "generics",
@@ -352,7 +349,7 @@
     },
     "dplyr": {
       "Package": "dplyr",
-      "Version": "1.1.4",
+      "Version": "1.2.1",
       "Source": "Repository",
       "Requirements": [
         "cli",
@@ -401,7 +398,7 @@
     },
     "extraDistr": {
       "Package": "extraDistr",
-      "Version": "1.10.0.2",
+      "Version": "1.10.0.5",
       "Source": "Repository",
       "Requirements": [
         "R",
@@ -459,7 +456,7 @@
     },
     "fs": {
       "Package": "fs",
-      "Version": "1.6.6",
+      "Version": "2.1.0",
       "Source": "Repository",
       "Requirements": [
         "methods",
@@ -468,7 +465,7 @@
     },
     "gdtools": {
       "Package": "gdtools",
-      "Version": "0.4.4",
+      "Version": "0.6.0",
       "Source": "Repository",
       "Requirements": [
         "fontquiver",
@@ -490,7 +487,7 @@
     },
     "ggplot2": {
       "Package": "ggplot2",
-      "Version": "4.0.1",
+      "Version": "4.0.5",
       "Source": "Repository",
       "Requirements": [
         "cli",
@@ -510,7 +507,7 @@
     },
     "ggrepel": {
       "Package": "ggrepel",
-      "Version": "0.9.6",
+      "Version": "0.9.8",
       "Source": "Repository",
       "Requirements": [
         "ggplot2",
@@ -518,13 +515,14 @@
         "R",
         "Rcpp",
         "rlang",
+        "S7",
         "scales",
         "withr"
       ]
     },
     "glue": {
       "Package": "glue",
-      "Version": "1.8.0",
+      "Version": "1.8.1",
       "Source": "Repository",
       "Requirements": [
         "methods",
@@ -533,7 +531,7 @@
     },
     "gridExtra": {
       "Package": "gridExtra",
-      "Version": "2.3",
+      "Version": "2.3.1",
       "Source": "Repository",
       "Requirements": [
         "graphics",
@@ -569,7 +567,7 @@
     },
     "highr": {
       "Package": "highr",
-      "Version": "0.11",
+      "Version": "0.12",
       "Source": "Repository",
       "Requirements": [
         "R",
@@ -605,7 +603,7 @@
     },
     "httpuv": {
       "Package": "httpuv",
-      "Version": "1.6.16",
+      "Version": "1.6.17",
       "Source": "Repository",
       "Requirements": [
         "later",
@@ -618,7 +616,7 @@
     },
     "httr": {
       "Package": "httr",
-      "Version": "1.4.7",
+      "Version": "1.4.9",
       "Source": "Repository",
       "Requirements": [
         "curl",
@@ -631,13 +629,15 @@
     },
     "hypergeo": {
       "Package": "hypergeo",
-      "Version": "1.2-14",
+      "Version": "1.2-15",
       "Source": "Repository",
       "Requirements": [
         "contfrac",
         "deSolve",
         "elliptic",
-        "R"
+        "R",
+        "Rcpp",
+        "RcppArmadillo"
       ]
     },
     "inline": {
@@ -689,13 +689,14 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspBase",
-      "RemoteSha": "5892ee6c4add9f3094dc8d2f7f4f4f6d21efabd9"
+      "RemoteSha": "24b23ebaa8f0ce1be51d9dee33cbecd07e838ffe"
     },
     "jaspGraphs": {
       "Package": "jaspGraphs",
       "Version": "0.20.0",
       "Source": "GitHub",
       "Requirements": [
+        "R",
         "cli",
         "ggplot2",
         "gridExtra",
@@ -714,7 +715,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspGraphs",
-      "RemoteSha": "dbfed0bee84337a700a10f2fb3277db4722715af"
+      "RemoteSha": "aa54caad3b93bc3190bed633ae8b2b3a7fa17b75"
     },
     "jfa": {
       "Package": "jfa",
@@ -767,7 +768,7 @@
     },
     "knitr": {
       "Package": "knitr",
-      "Version": "1.51",
+      "Version": "1.52",
       "Source": "Repository",
       "Requirements": [
         "evaluate",
@@ -800,10 +801,11 @@
     },
     "lazyeval": {
       "Package": "lazyeval",
-      "Version": "0.2.2",
+      "Version": "0.2.3",
       "Source": "Repository",
       "Requirements": [
-        "R"
+        "R",
+        "rlang"
       ]
     },
     "lifecycle": {
@@ -818,7 +820,7 @@
     },
     "loo": {
       "Package": "loo",
-      "Version": "2.9.0",
+      "Version": "2.10.1",
       "Source": "Repository",
       "Requirements": [
         "checkmate",
@@ -831,7 +833,7 @@
     },
     "magrittr": {
       "Package": "magrittr",
-      "Version": "2.0.4",
+      "Version": "2.0.5",
       "Source": "Repository",
       "Requirements": [
         "R"
@@ -872,13 +874,14 @@
     },
     "officer": {
       "Package": "officer",
-      "Version": "0.7.3",
+      "Version": "0.7.9",
       "Source": "Repository",
       "Requirements": [
         "cli",
         "dplyr",
         "graphics",
         "grDevices",
+        "grid",
         "openssl",
         "R6",
         "ragg",
@@ -892,7 +895,7 @@
     },
     "openssl": {
       "Package": "openssl",
-      "Version": "2.3.4",
+      "Version": "3.0.0",
       "Source": "Repository",
       "Requirements": [
         "askpass"
@@ -900,7 +903,7 @@
     },
     "otel": {
       "Package": "otel",
-      "Version": "0.2.0",
+      "Version": "0.3.0",
       "Source": "Repository",
       "Requirements": [
         "R"
@@ -943,7 +946,7 @@
     },
     "plotly": {
       "Package": "plotly",
-      "Version": "4.11.0",
+      "Version": "4.12.1",
       "Source": "Repository",
       "Requirements": [
         "base64enc",
@@ -956,7 +959,6 @@
         "htmlwidgets",
         "httr",
         "jsonlite",
-        "lazyeval",
         "magrittr",
         "promises",
         "purrr",
@@ -982,7 +984,7 @@
     },
     "posterior": {
       "Package": "posterior",
-      "Version": "1.6.1",
+      "Version": "1.8.1",
       "Source": "Repository",
       "Requirements": [
         "abind",
@@ -1002,7 +1004,7 @@
     },
     "processx": {
       "Package": "processx",
-      "Version": "3.8.6",
+      "Version": "3.10.0",
       "Source": "Repository",
       "Requirements": [
         "ps",
@@ -1028,7 +1030,7 @@
     },
     "ps": {
       "Package": "ps",
-      "Version": "1.9.1",
+      "Version": "1.9.3",
       "Source": "Repository",
       "Requirements": [
         "R",
@@ -1037,7 +1039,7 @@
     },
     "purrr": {
       "Package": "purrr",
-      "Version": "1.2.1",
+      "Version": "1.2.2",
       "Source": "Repository",
       "Requirements": [
         "cli",
@@ -1050,7 +1052,7 @@
     },
     "ragg": {
       "Package": "ragg",
-      "Version": "1.5.0",
+      "Version": "1.6.0",
       "Source": "Repository",
       "Requirements": [
         "systemfonts",
@@ -1065,18 +1067,9 @@
         "R"
       ]
     },
-    "renv": {
-      "Package": "renv",
-      "Version": "1.3.1",
-      "Source": "Repository",
-      "Repository": "CRAN",
-      "Requirements": [
-        "utils"
-      ]
-    },
     "rlang": {
       "Package": "rlang",
-      "Version": "1.1.7",
+      "Version": "1.3.0",
       "Source": "Repository",
       "Requirements": [
         "R",
@@ -1085,7 +1078,7 @@
     },
     "rmarkdown": {
       "Package": "rmarkdown",
-      "Version": "2.30",
+      "Version": "2.32",
       "Source": "Repository",
       "Requirements": [
         "bslib",
@@ -1106,7 +1099,7 @@
     },
     "rstan": {
       "Package": "rstan",
-      "Version": "2.32.7",
+      "Version": "2.39.1",
       "Source": "Repository",
       "Requirements": [
         "BH",
@@ -1123,14 +1116,16 @@
         "RcppParallel",
         "StanHeaders",
         "stats4"
-      ]
+      ],
+      "Repository": "https://packagemanager.posit.co/cran/2026-12-18"
     },
     "rstantools": {
       "Package": "rstantools",
-      "Version": "2.6.0",
+      "Version": "2.7.1",
       "Source": "Repository",
       "Requirements": [
         "desc",
+        "QuickJSR",
         "Rcpp",
         "RcppParallel",
         "stats",
@@ -1139,7 +1134,7 @@
     },
     "rvg": {
       "Package": "rvg",
-      "Version": "0.4.0",
+      "Version": "0.4.2",
       "Source": "Repository",
       "Requirements": [
         "gdtools",
@@ -1154,7 +1149,7 @@
     },
     "sass": {
       "Package": "sass",
-      "Version": "0.4.10",
+      "Version": "0.5.0",
       "Source": "Repository",
       "Requirements": [
         "fs",
@@ -1183,7 +1178,7 @@
     },
     "shiny": {
       "Package": "shiny",
-      "Version": "1.12.1",
+      "Version": "1.16.0",
       "Source": "Repository",
       "Requirements": [
         "bslib",
@@ -1209,13 +1204,14 @@
         "sourcetools",
         "tools",
         "utils",
+        "watcher",
         "withr",
         "xtable"
       ]
     },
     "sourcetools": {
       "Package": "sourcetools",
-      "Version": "0.1.7-1",
+      "Version": "0.1.7-2",
       "Source": "Repository",
       "Requirements": [
         "R"
@@ -1223,7 +1219,7 @@
     },
     "stringi": {
       "Package": "stringi",
-      "Version": "1.8.7",
+      "Version": "1.8.9",
       "Source": "Repository",
       "Requirements": [
         "R",
@@ -1249,7 +1245,7 @@
     },
     "svglite": {
       "Package": "svglite",
-      "Version": "2.2.2",
+      "Version": "2.3.0",
       "Source": "Repository",
       "Requirements": [
         "base64enc",
@@ -1270,7 +1266,7 @@
     },
     "systemfonts": {
       "Package": "systemfonts",
-      "Version": "1.3.1",
+      "Version": "1.3.6",
       "Source": "Repository",
       "Requirements": [
         "base64enc",
@@ -1294,7 +1290,7 @@
     },
     "textshaping": {
       "Package": "textshaping",
-      "Version": "1.0.4",
+      "Version": "1.1.0",
       "Source": "Repository",
       "Requirements": [
         "cpp11",
@@ -1360,7 +1356,7 @@
     },
     "tinytex": {
       "Package": "tinytex",
-      "Version": "0.58",
+      "Version": "0.62",
       "Source": "Repository",
       "Requirements": [
         "xfun"
@@ -1386,7 +1382,7 @@
     },
     "uuid": {
       "Package": "uuid",
-      "Version": "1.2-1",
+      "Version": "1.2-2",
       "Source": "Repository",
       "Requirements": [
         "R"
@@ -1394,7 +1390,7 @@
     },
     "vctrs": {
       "Package": "vctrs",
-      "Version": "0.7.0",
+      "Version": "0.7.4",
       "Source": "Repository",
       "Requirements": [
         "cli",
@@ -1406,15 +1402,26 @@
     },
     "viridisLite": {
       "Package": "viridisLite",
-      "Version": "0.4.2",
+      "Version": "0.4.3",
       "Source": "Repository",
       "Requirements": [
         "R"
       ]
     },
+    "watcher": {
+      "Package": "watcher",
+      "Version": "0.2.3",
+      "Source": "Repository",
+      "Requirements": [
+        "later",
+        "R",
+        "R6",
+        "rlang"
+      ]
+    },
     "withr": {
       "Package": "withr",
-      "Version": "3.0.2",
+      "Version": "3.0.3",
       "Source": "Repository",
       "Requirements": [
         "graphics",
@@ -1424,18 +1431,15 @@
     },
     "xfun": {
       "Package": "xfun",
-      "Version": "0.56",
+      "Version": "0.63",
       "Source": "Repository",
       "Requirements": [
-        "grDevices",
-        "R",
-        "stats",
-        "tools"
+        "R"
       ]
     },
     "xml2": {
       "Package": "xml2",
-      "Version": "1.5.2",
+      "Version": "1.6.0",
       "Source": "Repository",
       "Requirements": [
         "cli",
@@ -1446,9 +1450,10 @@
     },
     "xtable": {
       "Package": "xtable",
-      "Version": "1.8-4",
+      "Version": "1.8-8",
       "Source": "Repository",
       "Requirements": [
+        "methods",
         "R",
         "stats",
         "utils"
@@ -1462,9 +1467,11 @@
     },
     "zip": {
       "Package": "zip",
-      "Version": "2.3.3",
+      "Version": "3.0.2",
       "Source": "Repository",
-      "Requirements": []
+      "Requirements": [
+        "cli"
+      ]
     }
   }
 }
