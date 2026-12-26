@@ -32,7 +32,7 @@ auditClassicalFairnessWorkflow(
   protected = list(types = list(), value = ""),
   robustnessPlot = FALSE,
   secondquestion = "secondquestion_both",
-  seed = 411,
+  seed = 395,
   sequentialPlot = FALSE,
   target = list(types = list(), value = ""),
   thirdquestion = "thirdquestion_negative",
