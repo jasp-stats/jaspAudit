@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspAudit 0.17.2\n"
 "POT-Creation-Date: 2026-04-29 05:22\n"
-"PO-Revision-Date: 2025-05-07 09:01+0000\n"
-"Last-Translator: MikeWinny <winny63@gmail.com>\n"
+"PO-Revision-Date: 2026-12-27 07:51+0000\n"
+"Last-Translator: MikeWinny <mikewinny@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jasp/jaspaudit-r/"
 "ru/>\n"
 "Language: ru\n"
@@ -12,31 +12,26 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.12-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
-#, fuzzy
 msgid "Bayesian Direct Estimator"
-msgstr "Прямой оценщик"
+msgstr "Байесовский прямой оценщик"
 
-#, fuzzy
 msgid "Bayesian Difference Estimator"
-msgstr "Оценщик разности"
+msgstr "Байесовский разностный оценщик"
 
-#, fuzzy
 msgid "Bayesian Ratio Estimator"
-msgstr "Оценщик отношения"
+msgstr "Байесовский оценщик отношения"
 
-#, fuzzy
 msgid "Bayesian Regression Estimator"
-msgstr "Регрессионный оценщик"
+msgstr "Байесовский регрессионный оценщик"
 
 #, fuzzy
 msgid "%1$s%% Credible interval"
 msgstr "%1$s%% доверительный интервал"
 
-#, fuzzy
 msgid "Posterior mode"
-msgstr "Апостериорное распределение"
+msgstr "Мода апостериорного распределения"
 
 msgid "Precision"
 msgstr "Погрешность"
@@ -72,23 +67,21 @@ msgstr ""
 msgid "Prior and Posterior Distribution"
 msgstr "Априорное и апостериорное распределения"
 
-#, fuzzy
 msgid "True population value"
-msgstr "%% от суммы элементов совокупности"
+msgstr "Истинная сумма совокупности"
 
 msgid "Density"
-msgstr ""
+msgstr "Плотность"
 
 msgid "Plotting not possible: %1$s"
-msgstr ""
+msgstr "Невозможно отобразить график: %1$s"
 
-#, fuzzy
 msgid ""
 "<b>Figure %1$i.</b> The prior and posterior distribution for the true "
 "population value."
 msgstr ""
-"<b>Рисунок %1$i.</b> Априорное и апостериорное распределения (%2$s) "
-"искажения в совокупности."
+"<b>Рисунок %1$i.</b> Априорное и апостериорное распределения для истинной "
+"суммы совокупности."
 
 msgid "<u>Procedure</u>"
 msgstr "<u>Процедура</u>"
@@ -664,7 +657,6 @@ msgstr "Балансовая стоимость"
 msgid "Audit value"
 msgstr "Стоимость по данным аудита"
 
-#, fuzzy
 msgid ""
 "<b>Figure %1$i.</b> Scatter plot of the book values in the selection and "
 "their audit values. Red dots indicate observations that did not match their "
@@ -675,8 +667,8 @@ msgid ""
 "indicator of the strength of the linear relationship between the two "
 "variables."
 msgstr ""
-"<b>Рисунок 1.</b> Точечный график балансовых стоимостей в выборке и их "
-"значений по данным аудита. Красными точками отмечены наблюдения, которые не "
+"<b>Рисунок 1.</b> Точечный график балансовых стоимостей и их значений по "
+"данным аудита в выборке. Красными точками отмечены наблюдения, которые не "
 "соответствовали их первоначальной балансовой стоимости. Если эти красные "
 "точки находятся в нижней части графика, балансовая стоимость завышена. Если "
 "эти красные точки находятся в верхней части графика, то она занижена. "
