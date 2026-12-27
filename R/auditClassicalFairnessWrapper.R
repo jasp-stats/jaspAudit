@@ -88,7 +88,7 @@ auditClassicalFairness <- function(
           privileged = "",
           protected = list(types = list(), value = ""),
           robustnessPlot = FALSE,
-          seed = 321,
+          seed = 980,
           sequentialPlot = FALSE,
           target = list(types = list(), value = ""),
           workflow = FALSE,
