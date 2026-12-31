@@ -215,7 +215,11 @@ auditBayesianEstimationInternal <- function(jaspResults, dataset, options, ...) 
           ggplot2::geom_line() +
           ggplot2::scale_x_continuous(name = gettext("True population value"), limits = range(xBreaks), breaks = xBreaks) +
           ggplot2::scale_y_continuous(name = gettext("Density"), limits = range(yBreaks), breaks = yBreaks) +
-          ggplot2::scale_linetype_manual(name = NULL, values = c(1, 2)) +
+          ggplot2::scale_linetype_manual(name = NULL, values = c(1, 2),
+            labels = function(breaks) {
+              translatedLabels <- c(Prior = gettext("Prior"), Posterior = gettext("Posterior"))
+              return(unname(translatedLabels[breaks]))
+            }) +
           jaspGraphs::geom_rangeframe() +
           jaspGraphs::themeJaspRaw(legend.position = c(0.8, 0.9)) +
           ggplot2::theme(

@@ -3303,7 +3303,7 @@
       "<b>Figure %1$i.</b> Most likely estimates (points) and %2$s%% %3$s %4$s intervals for the misstatement in the population and in the individual strata, showing the range of plausible values for the misstatement after seeing the data.",
       jaspResults[["figNumber"]]$object,
       round(options[["conf_level"]] * 100, 2),
-      if (options[["area"]] == "two.sided") gettext("one-sided") else gettext("two-sided"),
+      if (options[["area"]] == "two.sided") gettext("two-sided") else gettext("one-sided"),
       if (options[["bayesian"]]) gettext("credible") else gettext("confidence")
     ), "p")
     caption$position <- positionInContainer + 1
@@ -3422,7 +3422,7 @@
     figureCaption <- createJaspHtml(gettextf(
       "<b>Figure %1$i.</b> Scatter plot of the book values in the selection and their corresponding audit values. Grey dots on the diagonal (dashed line) indicate matching book and audit values. Red dots off the diagonal indicate items whose audit value did not match their original book value. If these red dots lie below the diagonal, the items are overstated. If these red dots lie above the diagonal they are understated. %2$s",
       jaspResults[["figNumber"]]$object,
-      if (options[["plotScatterCorrelation"]]) "The value <i>r</i> is the Pearson correlation coefficient of the book values and the audit values, an indicator of the strength of the linear relationship (solid line) between the two." else ""
+      if (options[["plotScatterCorrelation"]]) gettext("The value <i>r</i> is the Pearson correlation coefficient of the book values and the audit values, an indicator of the strength of the linear relationship (solid line) between the two.") else ""
     ), "p")
 
     figureCaption$position <- positionInContainer + 1
@@ -3463,8 +3463,11 @@
   table$addColumnInfo(name = "name", title = "", type = "string")
   table$addColumnInfo(name = "correction", title = gettext("Correction"), type = "number", format = columnFormat)
 
-  message <- if (!options[["materiality_test"]] && options[["min_precision_test"]]) " minus the minimum precision" else ""
-  table$addFootnote(gettextf("The correction to achieve no misstatements is the upper bound%1$s.", message))
+  correctionMessage <- if (!options[["materiality_test"]] && options[["min_precision_test"]])
+    gettext("The correction to achieve no misstatements is the upper bound minus the minimum precision.")
+  else
+    gettext("The correction to achieve no misstatements is the upper bound.")
+  table$addFootnote(correctionMessage)
 
   parentContainer[["tableCorrections"]] <- table
 

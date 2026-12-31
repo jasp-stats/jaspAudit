@@ -1,3 +1,10 @@
+# jaspAudit (development version)
+
+## Fixed
+
+- Make correlation and correction explanations, posterior-mode/median and credible-interval labels, and prior/posterior legend labels translatable.
+- Match the one-sided/two-sided label in the estimates-plot caption to the selected interval.
+
 # jaspAudit Changelog
 
 > **HOW TO READ AND UPDATE THIS CHANGELOG:**
