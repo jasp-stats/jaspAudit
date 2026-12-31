@@ -107,17 +107,17 @@
 
     if (stage == "evaluation" && options[["plotPosteriorInfo"]]) {
       if (options[["area"]] == "less") {
-        label_mode <- paste0("Mode: ", formatC(parentState[["posterior"]]$statistics$mode, 3, format = "f"))
-        label_ub <- paste0(round(options[["conf_level"]] * 100, 3), "% CI: [0, ", formatC(parentState[["posterior"]]$statistics$ub, 3, format = "f"), "]")
+        label_mode <- gettextf("Mode: %s", formatC(parentState[["posterior"]]$statistics$mode, 3, format = "f"))
+        label_ub <- gettextf("%1$s%% Credible interval: [%2$s, %3$s]", round(options[["conf_level"]] * 100, 3), "0", formatC(parentState[["posterior"]]$statistics$ub, 3, format = "f"))
       } else if (options[["area"]] == "greater") {
-        label_mode <- paste0("Mode: ", formatC(parentState[["posterior"]]$statistics$mode, 3, format = "f"))
-        label_ub <- paste0(round(options[["conf_level"]] * 100, 3), "% CI: [", formatC(parentState[["posterior"]]$statistics$lb, 3, format = "f"), ", 1]")
+        label_mode <- gettextf("Mode: %s", formatC(parentState[["posterior"]]$statistics$mode, 3, format = "f"))
+        label_ub <- gettextf("%1$s%% Credible interval: [%2$s, %3$s]", round(options[["conf_level"]] * 100, 3), formatC(parentState[["posterior"]]$statistics$lb, 3, format = "f"), "1")
       } else {
-        label_mode <- paste0("Median: ", formatC(parentState[["posterior"]]$statistics$median, 3, format = "f"))
+        label_mode <- gettextf("Median: %s", formatC(parentState[["posterior"]]$statistics$median, 3, format = "f"))
         int <- if (options[["separateMisstatement"]]) .jfaCredibleIntervalCalculation(options, parentState) else NULL
         lb <- if (options[["separateMisstatement"]]) int[["lb_unseen"]] else parentState[["lb"]]
         ub <- if (options[["separateMisstatement"]]) int[["ub_unseen"]] else parentState[["ub"]]
-        label_ub <- paste0(round(options[["conf_level"]] * 100, 3), "% CI: [", formatC(lb, 3, format = "f"), ", ", formatC(ub, 3, format = "f"), "]")
+        label_ub <- gettextf("%1$s%% Credible interval: [%2$s, %3$s]", round(options[["conf_level"]] * 100, 3), formatC(lb, 3, format = "f"), formatC(ub, 3, format = "f"))
       }
       text_right <- jaspGraphs:::draw2Lines(c(label_ub, label_mode), x = 1, align = "right")
 
