@@ -1201,11 +1201,11 @@
         ubCrit <- if (evaluationState[["method"]] %in% c("direct", "difference", "quotient", "regression")) evaluationState[["ub"]] / evaluationState[["N.units"]] else evaluationState[["ub"]]
         if (ubCrit < tolerableMisstatement) {
           aboveBelowMateriality <- gettext("below")
-          lowerHigherMateriality <- gettext("lower")
+          lowerHigherMateriality <- gettext("lower than")
           approveMateriality <- TRUE
         } else {
-          aboveBelowMateriality <- gettext("above")
-          lowerHigherMateriality <- gettext("higher")
+          aboveBelowMateriality <- gettext("at or above")
+          lowerHigherMateriality <- gettext("at least as high as")
           approveMateriality <- FALSE
         }
       }
@@ -1214,10 +1214,10 @@
       if (options[["min_precision_test"]]) {
         precisionCrit <- if (evaluationState[["method"]] %in% c("direct", "difference", "quotient", "regression")) evaluationState[["precision"]] / evaluationState[["N.units"]] else evaluationState[["precision"]]
         if (precisionCrit <= options[["min_precision_rel_val"]]) {
-          lowerHigherPrecision <- gettext("lower")
+          lowerHigherPrecision <- if (precisionCrit == options[["min_precision_rel_val"]]) gettext("equal to") else gettext("lower than")
           approvePrecision <- TRUE
         } else {
-          lowerHigherPrecision <- gettext("higher")
+          lowerHigherPrecision <- gettext("higher than")
           approvePrecision <- FALSE
         }
       }
@@ -1226,7 +1226,7 @@
 
       if (options[["materiality_test"]] && !options[["min_precision_test"]]) {
         message <- gettextf(
-          "The objective of this audit sampling procedure was to determine with %1$s confidence whether the misstatement in the population is lower than the specified performance materiality, in this case %2$s. %3$sFor the current data, the %1$s upper bound for the misstatement is %4$s the %5$s. \n\nThe conclusion on the basis of these results is that the misstatement in the population is %6$s than the %5$s. %7$s",
+          "The objective of this audit sampling procedure was to determine with %1$s confidence whether the misstatement in the population is lower than the specified performance materiality, in this case %2$s. %3$sFor the current data, the %1$s upper bound for the misstatement is %4$s the %5$s. \n\nThe conclusion on the basis of these results is that the upper bound for the misstatement in the population is %6$s the %5$s. %7$s",
           planningOptions[["conf_level_label"]],
           planningOptions[["materiality_label"]],
           overallMaterialityMessage,
@@ -1237,7 +1237,7 @@
         )
       } else if (!options[["materiality_test"]] && options[["min_precision_test"]]) {
         message <- gettextf(
-          "The objective of this audit sampling procedure was to determine the misstatement in the population with %1$s confidence and a minimum precision of %2$s. For the current data, the obtained precision is %3$s than the minimum precision. \n\nThe conclusion on the basis of these results is that the misstatement in the population has been determined with at least %1$s confidence and a precision of %4$s. %5$s",
+          "The objective of this audit sampling procedure was to determine the misstatement in the population with %1$s confidence and a minimum precision of %2$s. For the current data, the obtained uncertainty margin is %3$s the required margin. \n\nThe conclusion on the basis of these results is that the misstatement in the population has been determined with at least %1$s confidence and a precision of %4$s. %5$s",
           planningOptions[["conf_level_label"]],
           paste0(options[["min_precision_rel_val"]] * 100, "%"),
           lowerHigherPrecision,
@@ -1246,7 +1246,7 @@
         )
       } else if (options[["materiality_test"]] && options[["min_precision_test"]]) {
         message <- gettextf(
-          "The objective of this audit sampling procedure was to determine with %1$s confidence, and a minimum precision of %2$s, whether the misstatement in the population is lower than the specified performance materiality, in this case %3$s. %4$sFor the current data, the %1$s upper bound for the misstatement is %5$s the %6$s and the obtained precision is %7$s than the minimum precision. \n\nThe conclusion on the basis of these results is that, with a precision of %8$s, the misstatement in the population is %9$s than the %6$s. %10$s",
+          "The objective of this audit sampling procedure was to determine with %1$s confidence, and a minimum precision of %2$s, whether the misstatement in the population is lower than the specified performance materiality, in this case %3$s. %4$sFor the current data, the %1$s upper bound for the misstatement is %5$s the %6$s and the obtained uncertainty margin is %7$s the required margin. \n\nThe conclusion on the basis of these results is that, with a precision of %8$s, the upper bound for the misstatement in the population is %9$s the %6$s. %10$s",
           planningOptions[["conf_level_label"]],
           paste0(options[["min_precision_rel_val"]] * 100, "%"),
           planningOptions[["materiality_label"]],
