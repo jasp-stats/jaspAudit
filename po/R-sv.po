@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspAudit 0.96.5\n"
 "POT-Creation-Date: 2026-04-29 05:22\n"
-"PO-Revision-Date: 2027-01-02 09:15+0000\n"
+"PO-Revision-Date: 2027-01-02 09:18+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspaudit-r/"
@@ -33,7 +33,7 @@ msgid "Posterior mode"
 msgstr "Posteriortypvärde"
 
 msgid "Precision"
-msgstr ""
+msgstr "Precision"
 
 msgid "Lower"
 msgstr "Undre"
@@ -135,7 +135,7 @@ msgid "<u>Assessing the Uniform Distribution</u>"
 msgstr "<u>Bedömning av den likformiga fördelningen</u>"
 
 msgid "Benford's Law"
-msgstr ""
+msgstr "Benfords lag"
 
 msgid "Uniform Distribution"
 msgstr "Likformig fördelning"
@@ -156,7 +156,7 @@ msgid "df"
 msgstr ""
 
 msgid "Benford's law"
-msgstr ""
+msgstr "Benfords lag"
 
 msgid "the uniform distribution"
 msgstr "den likformiga fördelningen"
@@ -198,7 +198,7 @@ msgid "Last digit"
 msgstr "Sista siffra"
 
 msgid "Uniform distribution"
-msgstr ""
+msgstr "Likformig fördelning"
 
 msgid "Count"
 msgstr "Antal"
@@ -511,7 +511,7 @@ msgid "Book value"
 msgstr "Bokfört värde"
 
 msgid "Audit value"
-msgstr ""
+msgstr "Granskat värde"
 
 msgid "<b>Figure %1$i.</b> Scatter plot of the book values in the selection and their audit values. Red dots indicate observations that did not match their original book value. If these red dots lie in the bottom part of the graph, the book values are overstated. If these red dots lie in the upper part of the graph, they are understated. The value <i>r</i> is the Pearson correlation coefficient of the book values and the audit values, an indicator of the strength of the linear relationship between the two variables."
 msgstr ""
@@ -545,31 +545,31 @@ msgid "True positive rate"
 msgstr ""
 
 msgid "Specificity parity"
-msgstr ""
+msgstr "Paritet i specificitet"
 
 msgid "Accuracy parity"
-msgstr ""
+msgstr "Paritet i korrektklassificeringsandel"
 
 msgid "False positive rate parity"
-msgstr ""
+msgstr "Paritet i falskpositiv andel"
 
 msgid "False negative rate parity"
-msgstr ""
+msgstr "Paritet i falsknegativ andel"
 
 msgid "Negative predictive value parity"
-msgstr ""
+msgstr "Paritet i negativt prediktivt värde"
 
 msgid "Disparate impact"
-msgstr ""
+msgstr "Olikartad påverkan"
 
 msgid "Predictive rate parity"
-msgstr ""
+msgstr "Paritet i positivt prediktivt värde"
 
 msgid "Equal opportunity"
-msgstr ""
+msgstr "Lika möjligheter"
 
 msgid "Equalized odds"
-msgstr ""
+msgstr "Utjämnade odds"
 
 msgid "The goal of this procedure is to determine to what extent the predictions of an algorithm are fair towards protected groups on a sensitive attribute, and to test this fairness with a type-I error of %1$s%%. Considering the positive class (<i>%2$s</i>), fairness -or discrimination- can be quantified using so-called fairness measures. Calculating a fairness measure involves determining the value of the model evaluation metric on which the fairness measure is based for both the privileged (<i>%3$s</i>) and unprivileged groups.\n\nIn this specific case, equalized odds is not based on a single model evaluation metric but rather on two: the true positive rate and the false positive rate. Therefore, using equalized odds requires applying two statistical tests to check for any significant differences between the values that the two model evaluation metrics take for each of the two groups. The two tests conducted are Pearson's chi-squared tests. Only if the null hypothesis is rejected for both tests can we conclude that the algorithm is fair."
 msgstr ""
@@ -1014,7 +1014,7 @@ msgid "Frequency"
 msgstr ""
 
 msgid "Entropy"
-msgstr ""
+msgstr "Entropi"
 
 msgid "The displayed <i>p</i>-value is one-sided and is computed on the basis of %1$s samples."
 msgstr ""
@@ -1034,7 +1034,7 @@ msgid "Observed vs. Expected Average Frequency"
 msgstr "Observerad jämfört med förväntad genomsnittlig frekvens"
 
 msgid "Average frequency"
-msgstr ""
+msgstr "Genomsnittlig frekvens"
 
 msgid "Simulated frequency"
 msgstr "Simulerad frekvens"
@@ -1548,13 +1548,13 @@ msgid "<b>Table %1$i.</b> Default Settings Audit Risk Model"
 msgstr "<b>Tabell %1$i.</b> Standardinställningar för revisionsriskmodellen"
 
 msgid "Inherent risk"
-msgstr ""
+msgstr "Inneboende risk"
 
 msgid "Control risk"
-msgstr ""
+msgstr "Kontrollrisk"
 
 msgid "Analytical risk"
-msgstr ""
+msgstr "Analytisk risk"
 
 msgid "= Selected"
 msgstr "= Valt"
@@ -1580,7 +1580,7 @@ msgid "<b>Table %1$i.</b> Planning Summary"
 msgstr "<b>Tabell %1$i.</b> Planeringssammanfattning"
 
 msgid "Performance materiality"
-msgstr ""
+msgstr "Arbetsväsentlighet"
 
 msgid "Min. precision"
 msgstr "Önskad precision"
@@ -1744,10 +1744,10 @@ msgid "<b>Table %1$i.</b> Selection Summary"
 msgstr "<b>Tabell %1$i.</b> Urvalssammanfattning"
 
 msgid "No. units"
-msgstr ""
+msgstr "Antal enheter"
 
 msgid "No. items"
-msgstr ""
+msgstr "Antal poster"
 
 msgid "Selection value"
 msgstr "Urvalets värde"
@@ -1785,7 +1785,7 @@ msgid "Items"
 msgstr ""
 
 msgid "Selected items"
-msgstr ""
+msgstr "Utvalda poster"
 
 msgid "Selected units"
 msgstr "Utvalda enheter"
@@ -1865,10 +1865,10 @@ msgid "Overall materiality"
 msgstr "Övergripande väsentlighet"
 
 msgid "Sample size"
-msgstr ""
+msgstr "Stickprovsstorlek"
 
 msgid "Misstatements"
-msgstr ""
+msgstr "Felaktigheter"
 
 msgid "Taint"
 msgstr "Relativt fel"
@@ -1994,13 +1994,13 @@ msgstr ""
 "värden"
 
 msgid "Upper bound"
-msgstr ""
+msgstr "Övre gräns"
 
 msgid "Most likely error"
 msgstr "Mest sannolika fel"
 
 msgid "Minimum precision"
-msgstr ""
+msgstr "Önskad precision"
 
 msgid "Obtained precision"
 msgstr "Erhållen precision"
@@ -2017,7 +2017,7 @@ msgstr ""
 "gränsen anger felaktighetens övre intervallgräns vid den valda nivån."
 
 msgid "Estimates"
-msgstr ""
+msgstr "Skattningar"
 
 msgid "<b>Figure %1$i.</b> Most likely estimates (points) and %2$s%% %3$s %4$s intervals for the misstatement in the population and in the individual strata, showing the range of plausible values for the misstatement after seeing the data."
 msgstr ""
@@ -2070,7 +2070,7 @@ msgid "Prior and Expected Posterior Distribution"
 msgstr "Prior- och förväntad posteriorfördelning"
 
 msgid "Prior Distribution"
-msgstr ""
+msgstr "Priorfördelning"
 
 msgid "<b>Figure %1$i.</b> The prior and expected posterior distribution (%2$s) on the population misstatement θ. The prior parameters (%3$s = %4$s, %5$s = %6$s) are derived from the prior information. The expected posterior distribution fulfills the conditions set in the sampling objectives."
 msgstr ""
