@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspAudit 0.96.5\n"
 "POT-Creation-Date: 2026-04-29 05:22\n"
-"PO-Revision-Date: 2027-01-02 09:09+0000\n"
+"PO-Revision-Date: 2027-01-02 09:15+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspaudit-r/"
@@ -30,7 +30,7 @@ msgid "%1$s%% Credible interval"
 msgstr "%1$s %% trovärdighetsintervall"
 
 msgid "Posterior mode"
-msgstr ""
+msgstr "Posteriortypvärde"
 
 msgid "Precision"
 msgstr ""
@@ -48,7 +48,7 @@ msgid "Please specify the population size, population value and your sample vari
 msgstr "Ange populationsstorleken, populationsvärdet och stickprovsvariablerna."
 
 msgid "<b>Warning.</b>"
-msgstr ""
+msgstr "<b>Varning.</b>"
 
 msgid "The number of items in the population is lower than the number of items in the sample."
 msgstr ""
@@ -61,7 +61,7 @@ msgid "True population value"
 msgstr "Sant populationsvärde"
 
 msgid "Density"
-msgstr ""
+msgstr "Täthet"
 
 msgid "Plotting not possible: %1$s"
 msgstr ""
@@ -150,7 +150,7 @@ msgid "Log(BF%1$s)"
 msgstr "Log(BF%1$s)"
 
 msgid "MAD"
-msgstr ""
+msgstr "MAD"
 
 msgid "df"
 msgstr ""
@@ -201,7 +201,7 @@ msgid "Uniform distribution"
 msgstr ""
 
 msgid "Count"
-msgstr ""
+msgstr "Antal"
 
 msgid "Relative frequency"
 msgstr "Relativ frekvens"
@@ -210,7 +210,7 @@ msgid "%1$s%% Confidence Interval"
 msgstr "%1$s %% konfidensintervall"
 
 msgid "Expected count"
-msgstr ""
+msgstr "Förväntat antal"
 
 msgid "The null hypothesis specifies that the relative frequency of a digit is equal to its expected relative frequency under %1$s."
 msgstr ""
@@ -241,7 +241,7 @@ msgid "<b>Table %1$i.</b> Rows Matched to %2$s %3$s"
 msgstr "<b>Tabell %1$i.</b> Rader som matchar %2$s %3$s"
 
 msgid "Row"
-msgstr ""
+msgstr "Rad"
 
 msgid "Value"
 msgstr ""
@@ -268,7 +268,7 @@ msgstr ""
 "överkant."
 
 msgid "Bayes Factor Robustness Plot"
-msgstr ""
+msgstr "Robusthetsdiagram för Bayesfaktorn"
 
 msgid "<b>Figure %1$i.</b> The results of a robustness check using the Bayes factor. The figure illustrates the impact of different specifications (i.e., concentration parameters) of the Dirichlet prior on the Bayes factor values, providing insights into the robustness of the statistical evidence to the choice of prior distribution."
 msgstr ""
@@ -335,10 +335,10 @@ msgid "Regression Estimator"
 msgstr "Regressionsskattare"
 
 msgid "Point estimate"
-msgstr ""
+msgstr "Punktskattning"
 
 msgid "%1$s%% Confidence interval"
-msgstr ""
+msgstr "%1$s %% konfidensintervall"
 
 msgid "The displayed numbers are exact and may differ slightly from the rounded numbers in the explanatory text."
 msgstr ""
@@ -364,7 +364,7 @@ msgid "The mean of the sample audit values %1$s"
 msgstr "Medelvärdet av stickprovets granskade värden %1$s"
 
 msgid "%1$s = %2$s"
-msgstr ""
+msgstr "%1$s = %2$s"
 
 msgid "The standard deviation of the sample audit values %1$s"
 msgstr "Standardavvikelsen för stickprovets granskade värden %1$s"
@@ -524,19 +524,19 @@ msgstr ""
 "ett mått på styrkan i det linjära sambandet mellan de två variablerna."
 
 msgid "Specificity"
-msgstr ""
+msgstr "Specificitet"
 
 msgid "Accuracy"
 msgstr ""
 
 msgid "False positive rate"
-msgstr ""
+msgstr "Falskpositiv andel"
 
 msgid "False negative rate"
-msgstr ""
+msgstr "Falsknegativ andel"
 
 msgid "Negative predictive value"
-msgstr ""
+msgstr "Negativt prediktivt värde"
 
 msgid "Positive rate"
 msgstr "Positiv andel"
@@ -690,7 +690,7 @@ msgstr ""
 "falskpositiv andel"
 
 msgid "False Positive Rate"
-msgstr ""
+msgstr "Falskpositiv andel"
 
 msgid "The null hypothesis specifies that the false positive rate of an unprivileged group is equal to that of the privileged (P) group."
 msgstr ""
@@ -711,10 +711,10 @@ msgid "<b>Table %1$i.</b> Model Performance"
 msgstr "<b>Tabell %1$i.</b> Modellprestanda"
 
 msgid "Support"
-msgstr ""
+msgstr "Antal observationer"
 
 msgid "Recall"
-msgstr ""
+msgstr "Sensitivitet"
 
 msgid "F1 Score"
 msgstr ""
@@ -1260,10 +1260,10 @@ msgstr ""
 "relativa fel är homogena."
 
 msgid "gamma"
-msgstr ""
+msgstr "gamma"
 
 msgid "beta"
-msgstr ""
+msgstr "beta"
 
 msgid "beta-binomial"
 msgstr "betabinomial"
@@ -1466,7 +1466,7 @@ msgid "<b>Table %1$i.</b> Descriptive Statistics for Book Values"
 msgstr "<b>Tabell %1$i.</b> Beskrivande statistik för bokförda värden"
 
 msgid "Population size"
-msgstr ""
+msgstr "Populationsstorlek"
 
 msgid "Absolute value"
 msgstr "Absolut värde"
@@ -1487,7 +1487,7 @@ msgid "2"
 msgstr ""
 
 msgid "3"
-msgstr ""
+msgstr "3"
 
 msgid "Distribution of Book Values"
 msgstr "Fördelning av bokförda värden"
@@ -1971,7 +1971,7 @@ msgid "No misstatements were identified in the sample."
 msgstr "Inga felaktigheter identifierades i stickprovet."
 
 msgid "Pearson's r"
-msgstr ""
+msgstr "Pearsons r"
 
 msgid "The null hypotheses H₀: ρ ≥ 0 is tested against the alternative hypothesis H₋: ρ < 0"
 msgstr "Nollhypotesen H₀: ρ ≥ 0 testas mot alternativhypotesen H₋: ρ < 0"
@@ -2089,7 +2089,7 @@ msgid "Prior Predictive Distribution"
 msgstr "Priorprediktiv fördelning"
 
 msgid "Posterior Predictive Distribution"
-msgstr ""
+msgstr "Posterior prediktiv fördelning"
 
 msgid "<b>Figure %1$i.</b> The %2$s predictive distribution is %3$s and displays the predictions of the %2$s distribution for %4$s <i>n</i> = %5$s."
 msgstr ""
@@ -2127,13 +2127,13 @@ msgid "Shift"
 msgstr ""
 
 msgid "Nonparametric"
-msgstr ""
+msgstr "Icke-parametrisk"
 
 msgid "%1$s %2$s vs. %3$s %2$s."
 msgstr "%1$s %2$s jämfört med %3$s %2$s."
 
 msgid "Sequential Analysis"
-msgstr ""
+msgstr "Sekventiell analys"
 
 msgid "Plot not possible: The Bayes factor is infinite."
 msgstr "Kan inte rita diagram: Bayesfaktorn är oändlig."
