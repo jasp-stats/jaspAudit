@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspAudit 0.96.5\n"
 "POT-Creation-Date: 2026-04-29 05:22\n"
-"PO-Revision-Date: 2027-01-02 09:18+0000\n"
+"PO-Revision-Date: 2027-01-02 10:00+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspaudit-r/"
@@ -153,7 +153,7 @@ msgid "MAD"
 msgstr "MAD"
 
 msgid "df"
-msgstr ""
+msgstr "fg"
 
 msgid "Benford's law"
 msgstr "Benfords lag"
@@ -244,7 +244,7 @@ msgid "Row"
 msgstr "Rad"
 
 msgid "Value"
-msgstr ""
+msgstr "Värde"
 
 msgid "The requested digit must be between 1 - 9."
 msgstr "Den begärda siffran måste ligga mellan 1 och 9."
@@ -723,7 +723,7 @@ msgid "<b>Table %1$i.</b> Confusion Matrix"
 msgstr "<b>Tabell %1$i.</b> Förväxlingsmatris"
 
 msgid "Observed"
-msgstr ""
+msgstr "Observerade"
 
 msgid "Predicted"
 msgstr ""
@@ -1337,7 +1337,7 @@ msgstr ""
 "%9$s"
 
 msgid "random"
-msgstr ""
+msgstr "slumpmässig"
 
 msgid "fixed interval"
 msgstr "fast intervall"
@@ -1674,7 +1674,7 @@ msgid "Minimum Sample Sizes"
 msgstr "Minsta stickprovsstorlekar"
 
 msgid "Beta"
-msgstr ""
+msgstr "Beta"
 
 msgid "Gamma"
 msgstr ""
@@ -1805,7 +1805,7 @@ msgstr ""
 "%1$s intervall."
 
 msgid "Total"
-msgstr ""
+msgstr "Totalt"
 
 msgid "Top stratum"
 msgstr "Övre stratum"
@@ -1826,10 +1826,10 @@ msgid "Valid cases"
 msgstr "Giltiga observationer"
 
 msgid "Median"
-msgstr ""
+msgstr "Median"
 
 msgid "Variance"
-msgstr ""
+msgstr "Varians"
 
 msgid "Range"
 msgstr ""
@@ -1962,7 +1962,7 @@ msgid "ID"
 msgstr ""
 
 msgid "Difference"
-msgstr ""
+msgstr "Skillnad"
 
 msgid "Counted"
 msgstr "Räknad"
@@ -2118,10 +2118,10 @@ msgid "Mode"
 msgstr ""
 
 msgid "Prior"
-msgstr ""
+msgstr "Priorfördelning"
 
 msgid "Posterior"
-msgstr ""
+msgstr "Posteriorfördelning"
 
 msgid "Shift"
 msgstr ""
