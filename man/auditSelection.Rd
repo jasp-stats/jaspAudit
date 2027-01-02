@@ -18,7 +18,7 @@ auditSelection(
   randomize = FALSE,
   rank = list(types = list(), value = ""),
   sampling_method = "interval",
-  seed = 239,
+  seed = 720,
   start = 1,
   startMethod = "randomStart",
   tableDescriptives = FALSE,
