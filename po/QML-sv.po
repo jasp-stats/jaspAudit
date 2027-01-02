@@ -10,7 +10,7 @@ msgstr ""
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspaudit-"
 "qml/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2027-01-02 09:20+0000\n"
+"PO-Revision-Date: 2027-01-02 09:48+0000\n"
 "X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgctxt "Description|"
@@ -59,15 +59,15 @@ msgstr "1. Planering"
 
 msgctxt "auditBayesianWorkflow|"
 msgid "Beta"
-msgstr ""
+msgstr "Betafördelning"
 
 msgctxt "auditBayesianWorkflow|"
 msgid "Gamma"
-msgstr ""
+msgstr "Gammafördelning"
 
 msgctxt "auditBayesianWorkflow|"
 msgid "Beta-binomial"
-msgstr ""
+msgstr "Betabinomialfördelning"
 
 msgctxt "auditBayesianWorkflow|"
 msgid "<b>Download Report</b>"
@@ -115,7 +115,7 @@ msgstr "4. Utvärdering"
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid "Variable"
-msgstr ""
+msgstr "Variabel"
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid "Uniform distribution"
@@ -123,23 +123,23 @@ msgstr "Likformig fördelning"
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid "Confidence"
-msgstr ""
+msgstr "Konfidensnivå"
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid "Tables"
-msgstr ""
+msgstr "Tabeller"
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid "Plots"
-msgstr ""
+msgstr "Diagram"
 
 msgctxt "auditClassicalEstimation|"
 msgid "Tables"
-msgstr ""
+msgstr "Tabeller"
 
 msgctxt "auditClassicalEstimation|"
 msgid "Plots"
-msgstr ""
+msgstr "Diagram"
 
 msgctxt "auditClassicalEvaluation|"
 msgid "LTA adjustment"
@@ -163,15 +163,15 @@ msgstr "Regressionsskattare"
 
 msgctxt "auditClassicalEvaluation|"
 msgid "Binomial"
-msgstr ""
+msgstr "Binomialfördelning"
 
 msgctxt "auditClassicalEvaluation|"
 msgid "Poisson"
-msgstr ""
+msgstr "Poissonfördelning"
 
 msgctxt "auditClassicalEvaluation|"
 msgid "Hypergeometric"
-msgstr ""
+msgstr "Hypergeometrisk fördelning"
 
 msgctxt "auditClassicalWorkflow|"
 msgid "<b>1. Planning</b>"
@@ -183,15 +183,15 @@ msgstr "1. Planering"
 
 msgctxt "auditClassicalWorkflow|"
 msgid "Binomial"
-msgstr ""
+msgstr "Binomialfördelning"
 
 msgctxt "auditClassicalWorkflow|"
 msgid "Poisson"
-msgstr ""
+msgstr "Poissonfördelning"
 
 msgctxt "auditClassicalWorkflow|"
 msgid "Hypergeometric"
-msgstr ""
+msgstr "Hypergeometrisk fördelning"
 
 msgctxt "auditClassicalWorkflow|"
 msgid "<b>Download Report</b>"
@@ -271,15 +271,15 @@ msgstr "Skattning av sant värde"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "Confidence"
-msgstr ""
+msgstr "Konfidensnivå"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "Variable"
-msgstr ""
+msgstr "Variabel"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "Tests"
-msgstr ""
+msgstr "Test"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "Average frequency"
@@ -303,11 +303,11 @@ msgstr "Slumpfrö"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "Tables"
-msgstr ""
+msgstr "Tabeller"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "Assumption checks"
-msgstr ""
+msgstr "Kontroller av antaganden"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "Frequency table"
@@ -315,11 +315,11 @@ msgstr "Frekvenstabell"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "Plots"
-msgstr ""
+msgstr "Diagram"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "Label"
-msgstr ""
+msgstr "Etikett"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "with highest occurrence"
@@ -343,15 +343,15 @@ msgstr "Log(BF₁₀)"
 
 msgctxt "auditBayesianEvaluation|"
 msgid "Prior"
-msgstr ""
+msgstr "Priorfördelning"
 
 msgctxt "auditBayesianPlanning|"
 msgid "Prior"
-msgstr ""
+msgstr "Priorfördelning"
 
 msgctxt "auditBayesianWorkflow|"
 msgid "Prior"
-msgstr ""
+msgstr "Priorfördelning"
 
 msgctxt "auditBayesianWorkflow|"
 msgid "<b>Annotate your selected items with their audit (true) values.</b>"
@@ -368,7 +368,7 @@ msgstr "Referens"
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid "Display"
-msgstr ""
+msgstr "Visa"
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid "Explanatory text"
@@ -380,11 +380,11 @@ msgstr "Visa förklarande text i varje steg av analysen"
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid "Digits"
-msgstr ""
+msgstr "Siffror"
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid "First"
-msgstr ""
+msgstr "Första"
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid "First and second"
@@ -392,7 +392,7 @@ msgstr "Första och andra"
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid "Last"
-msgstr ""
+msgstr "Sista"
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid "Frequency table"
@@ -404,7 +404,7 @@ msgstr "Observerat jämfört med förväntat"
 
 msgctxt "auditClassicalEvaluation|"
 msgid "Method"
-msgstr ""
+msgstr "Metod"
 
 msgctxt "auditClassicalEvaluation|"
 msgid "Stringer"
@@ -416,7 +416,7 @@ msgstr "Skattare med medelvärde per enhet"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "Display"
-msgstr ""
+msgstr "Visa"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "Explanatory text"
@@ -428,7 +428,7 @@ msgstr "Visa förklarande text i varje steg av analysen"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "Last"
-msgstr ""
+msgstr "Sista"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "Last two"
@@ -436,7 +436,7 @@ msgstr "Två sista"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "All"
-msgstr ""
+msgstr "Alla"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "Observed vs. expected"
@@ -444,11 +444,11 @@ msgstr "Observerat jämfört med förväntat"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "Histogram"
-msgstr ""
+msgstr "Histogram"
 
 msgctxt "auditClassicalWorkflow|"
 msgid "Method"
-msgstr ""
+msgstr "Metod"
 
 msgctxt "auditClassicalWorkflow|"
 msgid "<b>Annotate your selected items with their audit (true) values.</b>"
@@ -477,7 +477,7 @@ msgstr "Statistiska metoder för revision"
 
 msgctxt "auditBayesianEvaluation|"
 msgid "Report"
-msgstr ""
+msgstr "Rapport"
 
 msgctxt "auditBayesianEvaluation|"
 msgid "Advanced"
@@ -485,7 +485,7 @@ msgstr "Avancerat"
 
 msgctxt "auditBayesianPlanning|"
 msgid "Report"
-msgstr ""
+msgstr "Rapport"
 
 msgctxt "auditBayesianPlanning|"
 msgid "Advanced"
@@ -493,7 +493,7 @@ msgstr "Avancerat"
 
 msgctxt "auditBayesianWorkflow|"
 msgid "Report"
-msgstr ""
+msgstr "Rapport"
 
 msgctxt "auditBayesianWorkflow|"
 msgid "Advanced"
@@ -583,12 +583,16 @@ msgid ""
 "Bayes factor to quantify evidence for the alternative hypothesis relative to "
 "the null hypothesis."
 msgstr ""
+"Bayesfaktor som anger evidensen för alternativhypotesen i förhållande till "
+"nollhypotesen."
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid ""
 "Bayes factor to quantify evidence for the null hypothesis relative to the "
 "alternative hypothesis."
 msgstr ""
+"Bayesfaktor som anger evidensen för nollhypotesen i förhållande till "
+"alternativhypotesen."
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid "Natural logarithm of BF10."
@@ -621,7 +625,7 @@ msgstr ""
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid "Report"
-msgstr ""
+msgstr "Rapport"
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid "Add additional tables about the analysis to the report."
@@ -671,7 +675,7 @@ msgstr ""
 
 msgctxt "auditClassicalEstimation|"
 msgid "Report"
-msgstr ""
+msgstr "Rapport"
 
 msgctxt "auditClassicalEstimation|"
 msgid "Add additional tables about the analysis to the report."
@@ -683,7 +687,7 @@ msgstr "Lägg till fler figurer om analysen i rapporten."
 
 msgctxt "auditClassicalEvaluation|"
 msgid "Report"
-msgstr ""
+msgstr "Rapport"
 
 msgctxt "auditClassicalEvaluation|"
 msgid "Advanced"
@@ -776,7 +780,7 @@ msgstr ""
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "Report"
-msgstr ""
+msgstr "Rapport"
 
 msgctxt "auditClassicalNumberBunching|"
 msgid "Add additional tables about the analysis to the report."
@@ -852,7 +856,7 @@ msgstr ""
 
 msgctxt "auditClassicalPlanning|"
 msgid "Report"
-msgstr ""
+msgstr "Rapport"
 
 msgctxt "auditClassicalPlanning|"
 msgid "Advanced"
@@ -860,7 +864,7 @@ msgstr "Avancerat"
 
 msgctxt "auditClassicalWorkflow|"
 msgid "Report"
-msgstr ""
+msgstr "Rapport"
 
 msgctxt "auditClassicalWorkflow|"
 msgid "Advanced"
@@ -888,7 +892,7 @@ msgstr ""
 
 msgctxt "auditSelection|"
 msgid "Report"
-msgstr ""
+msgstr "Rapport"
 
 msgctxt "Display|"
 msgid "Format Output"
@@ -908,7 +912,7 @@ msgstr "Visa tal som numeriska värden."
 
 msgctxt "Display|"
 msgid "Percentages"
-msgstr ""
+msgstr "Procentandelar"
 
 msgctxt "Display|"
 msgid "Display numbers as percentages."
@@ -944,7 +948,7 @@ msgstr "revisionsresultat"
 
 msgctxt "Annotation|"
 msgid "Annotation"
-msgstr ""
+msgstr "Annotering"
 
 msgctxt "Annotation|"
 msgid "Specify how to annotate your data set."
@@ -1020,7 +1024,7 @@ msgstr "Använd populationen som indata."
 
 msgctxt "DataType|"
 msgid "Sample"
-msgstr ""
+msgstr "Stickprov"
 
 msgctxt "DataType|"
 msgid "Use a sample of the population as input data."
@@ -1028,7 +1032,7 @@ msgstr "Använd ett stickprov från populationen som indata."
 
 msgctxt "DataType|"
 msgid "Summary statistics"
-msgstr ""
+msgstr "Sammanfattningsstatistik"
 
 msgctxt "DataType|"
 msgid "Use summary statistics from a sample as input data."
@@ -1052,7 +1056,7 @@ msgstr "Antal felaktigheter som har hittats i stickprovet."
 
 msgctxt "EvaluationOutput|"
 msgid "Tables"
-msgstr ""
+msgstr "Tabeller"
 
 msgctxt "EvaluationOutput|"
 msgid "Add additional tables about the evaluation to the report."
@@ -1097,7 +1101,7 @@ msgstr ""
 
 msgctxt "EvaluationOutput|"
 msgid "Assumption checks"
-msgstr ""
+msgstr "Kontroller av antaganden"
 
 msgctxt "EvaluationOutput|"
 msgid ""
@@ -1109,7 +1113,7 @@ msgstr ""
 
 msgctxt "EvaluationOutput|"
 msgid "Confidence interval"
-msgstr ""
+msgstr "Konfidensintervall"
 
 msgctxt "EvaluationOutput|"
 msgid ""
@@ -1120,7 +1124,7 @@ msgstr ""
 
 msgctxt "EvaluationOutput|"
 msgid "Plots"
-msgstr ""
+msgstr "Diagram"
 
 msgctxt "EvaluationOutput|"
 msgid "Add additional figures about the evaluation to the report."
@@ -1276,7 +1280,7 @@ msgstr "Tvåsidigt (≠ väsentlighet)"
 
 msgctxt "IntervalType|"
 msgid "Two-sided"
-msgstr ""
+msgstr "Tvåsidig"
 
 msgctxt "IntervalType|"
 msgid "Produces a two-sided interval for the misstatement in the population."
@@ -1297,7 +1301,7 @@ msgstr "Ger en ensidig nedre gräns för felaktigheten i populationen."
 
 msgctxt "ExplanatoryText|"
 msgid "Display"
-msgstr ""
+msgstr "Visa"
 
 msgctxt "ExplanatoryText|"
 msgid ""
@@ -1366,19 +1370,19 @@ msgstr "Inneboende risk"
 
 msgctxt "AuditRiskModel|"
 msgid "High"
-msgstr ""
+msgstr "Hög"
 
 msgctxt "AuditRiskModel|"
 msgid "Medium"
-msgstr ""
+msgstr "Medel"
 
 msgctxt "AuditRiskModel|"
 msgid "Low"
-msgstr ""
+msgstr "Låg"
 
 msgctxt "AuditRiskModel|"
 msgid "Custom"
-msgstr ""
+msgstr "Anpassad"
 
 msgctxt "AuditRiskModel|"
 msgid ""
@@ -1433,7 +1437,7 @@ msgstr "Isolerar negativa bokförda värden från populationen."
 
 msgctxt "CriticalItems|"
 msgid "Column name"
-msgstr ""
+msgstr "Kolumnnamn"
 
 msgctxt "CriticalItems|"
 msgid "critical"
@@ -1484,7 +1488,7 @@ msgstr ""
 
 msgctxt "ExpectedErrors|"
 msgid "Relative"
-msgstr ""
+msgstr "Relativt"
 
 msgctxt "ExpectedErrors|"
 msgid ""
@@ -1543,7 +1547,7 @@ msgstr ""
 
 msgctxt "Iterations|"
 msgid "Maximum"
-msgstr ""
+msgstr "Maximalt"
 
 msgctxt "Iterations|"
 msgid "The maximum sample size after which the algorithm terminates."
@@ -1551,7 +1555,7 @@ msgstr "Den högsta stickprovsstorlek efter vilken algoritmen avslutas."
 
 msgctxt "Likelihood|"
 msgid "Distribution"
-msgstr ""
+msgstr "Fördelning"
 
 msgctxt "Likelihood|"
 msgid "Likelihood"
@@ -1569,11 +1573,11 @@ msgstr ""
 
 msgctxt "Likelihood|"
 msgid "Beta-binomial"
-msgstr ""
+msgstr "Betabinomialfördelning"
 
 msgctxt "Likelihood|"
 msgid "Hypergeometric"
-msgstr ""
+msgstr "Hypergeometrisk fördelning"
 
 msgctxt "Likelihood|"
 msgid ""
@@ -1594,11 +1598,11 @@ msgstr ""
 
 msgctxt "Likelihood|"
 msgid "Beta"
-msgstr ""
+msgstr "Betafördelning"
 
 msgctxt "Likelihood|"
 msgid "Binomial"
-msgstr ""
+msgstr "Binomialfördelning"
 
 msgctxt "Likelihood|"
 msgid ""
@@ -1617,11 +1621,11 @@ msgstr ""
 
 msgctxt "Likelihood|"
 msgid "Gamma"
-msgstr ""
+msgstr "Gammafördelning"
 
 msgctxt "Likelihood|"
 msgid "Poisson"
-msgstr ""
+msgstr "Poissonfördelning"
 
 msgctxt "Likelihood|"
 msgid ""
@@ -1640,7 +1644,7 @@ msgstr ""
 
 msgctxt "PlanningOutput|"
 msgid "Tables"
-msgstr ""
+msgstr "Tabeller"
 
 msgctxt "PlanningOutput|"
 msgid "Add additional tables about the planning to the report."
@@ -1672,7 +1676,7 @@ msgstr ""
 
 msgctxt "PlanningOutput|"
 msgid "Plots"
-msgstr ""
+msgstr "Diagram"
 
 msgctxt "PlanningOutput|"
 msgid "Add additional figures about the planning to the report."
@@ -1785,11 +1789,11 @@ msgstr "Välj hur priorfördelningen ska konstrueras."
 
 msgctxt "PriorMethod|"
 msgid "Method"
-msgstr ""
+msgstr "Metod"
 
 msgctxt "PriorMethod|"
 msgid "Default"
-msgstr ""
+msgstr "Standard"
 
 msgctxt "PriorMethod|"
 msgid "Parameters"
@@ -1908,7 +1912,7 @@ msgstr "Ange hur arbetsväsentligheten definieras."
 
 msgctxt "SamplingObjectives|"
 msgid "Relative"
-msgstr ""
+msgstr "Relativt"
 
 msgctxt "SamplingObjectives|"
 msgid ""
@@ -1978,7 +1982,7 @@ msgstr "Procentandelen för den önskade precisionen."
 
 msgctxt "SamplingObjectives|"
 msgid "Confidence"
-msgstr ""
+msgstr "Konfidensnivå"
 
 msgctxt "SamplingObjectives|"
 msgid ""
@@ -2018,7 +2022,7 @@ msgstr ""
 
 msgctxt "ExportSample|"
 msgid "Export"
-msgstr ""
+msgstr "Exportera"
 
 msgctxt "ExportSample|"
 msgid "Step 1: Column name selection result"
@@ -2107,7 +2111,7 @@ msgstr "Välj vilken typ av enheter som kan väljas ut."
 
 msgctxt "SamplingUnits|"
 msgid "Items"
-msgstr ""
+msgstr "Poster"
 
 msgctxt "SamplingUnits|"
 msgid ""
@@ -2183,7 +2187,7 @@ msgstr "Ange startpunkten med ett eget värde."
 
 msgctxt "SelectionMethod|"
 msgid "Random"
-msgstr ""
+msgstr "Slumpmässig"
 
 msgctxt "SelectionMethod|"
 msgid ""
@@ -2231,7 +2235,7 @@ msgstr "Gör ett modifierat sållurval."
 
 msgctxt "SelectionOutput|"
 msgid "Tables"
-msgstr ""
+msgstr "Tabeller"
 
 msgctxt "SelectionOutput|"
 msgid "Selected items"
@@ -2262,7 +2266,7 @@ msgstr ""
 
 msgctxt "SelectionMethod|"
 msgid "Custom"
-msgstr ""
+msgstr "Anpassat"
 
 msgctxt "AuditRiskModel|"
 msgid "Analytical risk"
@@ -2292,7 +2296,7 @@ msgstr "Datagranskning"
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid "Bayes factor robustness check"
-msgstr ""
+msgstr "Robusthetskontroll av Bayesfaktorn"
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid ""
@@ -2332,7 +2336,7 @@ msgstr "Anger koncentrationsparametern för Dirichlet-priorn."
 
 msgctxt "auditClassicalBenfordsLaw|"
 msgid "Confidence interval"
-msgstr ""
+msgstr "Konfidensintervall"
 
 msgctxt "ExpectedErrors|"
 msgid "Enter the expected misstatements as a percentage."
@@ -2361,7 +2365,7 @@ msgstr ""
 
 msgctxt "ExpectedPopRate|"
 msgid "Relative"
-msgstr ""
+msgstr "Relativt"
 
 msgctxt "ExpectedPopRate|"
 msgid "Enter the a priori most likely misstatement rate as a percentage."
@@ -2427,7 +2431,7 @@ msgstr ""
 
 msgctxt "EvaluationOutput|"
 msgid "Conclusion"
-msgstr ""
+msgstr "Slutsats"
 
 msgctxt "EvaluationOutput|"
 msgid "Use overall materiality"
@@ -2447,7 +2451,7 @@ msgstr "Ange hur den övergripande väsentligheten definieras."
 
 msgctxt "EvaluationOutput|"
 msgid "Relative"
-msgstr ""
+msgstr "Relativt"
 
 msgctxt "EvaluationOutput|"
 msgid ""
@@ -2837,7 +2841,7 @@ msgstr "Paritet i korrektklassificeringsandel"
 
 msgctxt "auditClassicalFairness|"
 msgid "Report"
-msgstr ""
+msgstr "Rapport"
 
 msgctxt "auditClassicalFairness|"
 msgid "Advanced"
@@ -2922,7 +2926,7 @@ msgstr ""
 
 msgctxt "auditClassicalFairnessWorkflow|"
 msgid "Both"
-msgstr ""
+msgstr "Båda"
 
 msgctxt "auditClassicalFairnessWorkflow|"
 msgid ""
@@ -3021,11 +3025,11 @@ msgstr ""
 
 msgctxt "auditClassicalFairnessWorkflow|"
 msgid "Report"
-msgstr ""
+msgstr "Rapport"
 
 msgctxt "auditClassicalFairnessWorkflow|"
 msgid "Plots"
-msgstr ""
+msgstr "Diagram"
 
 msgctxt "auditClassicalFairnessWorkflow|"
 msgid "Add additional figures about the evaluation to the report."
@@ -3104,6 +3108,8 @@ msgid ""
 "Bayes factor to quantify evidence for the alternative hypothesis relative to "
 "the null hypothesis."
 msgstr ""
+"Bayesfaktor som anger evidensen för alternativhypotesen i förhållande till "
+"nollhypotesen."
 
 msgctxt "BayesFactorType|"
 msgid "BF₀₁"
@@ -3114,6 +3120,8 @@ msgid ""
 "Bayes factor to quantify evidence for the null hypothesis relative to the "
 "alternative hypothesis."
 msgstr ""
+"Bayesfaktor som anger evidensen för nollhypotesen i förhållande till "
+"alternativhypotesen."
 
 msgctxt "BayesFactorType|"
 msgid "Log(BF₁₀)"
@@ -3125,7 +3133,7 @@ msgstr "Naturliga logaritmen av BF10."
 
 msgctxt "ConfidenceLevel|"
 msgid "Confidence"
-msgstr ""
+msgstr "Konfidensnivå"
 
 msgctxt "ConfidenceLevel|"
 msgid ""
@@ -3141,7 +3149,7 @@ msgstr ""
 
 msgctxt "FairnessOutput|"
 msgid "Tables"
-msgstr ""
+msgstr "Tabeller"
 
 msgctxt "FairnessOutput|"
 msgid "Add additional tables about the evaluation to the report."
@@ -3173,7 +3181,7 @@ msgstr ""
 
 msgctxt "FairnessOutput|"
 msgid "Confusion matrix"
-msgstr ""
+msgstr "Förväxlingsmatris"
 
 msgctxt "FairnessOutput|"
 msgid "Produces the confusion matrix for each group."
@@ -3197,7 +3205,7 @@ msgstr "Transponerar förväxlingsmatrisen."
 
 msgctxt "FairnessOutput|"
 msgid "Plots"
-msgstr ""
+msgstr "Diagram"
 
 msgctxt "FairnessOutput|"
 msgid "Add additional figures about the evaluation to the report."
@@ -3225,7 +3233,7 @@ msgstr "Skapar en figur som visar priorfördelningen och posteriorfördelningen.
 
 msgctxt "FairnessOutput|"
 msgid "Bayes factor robustness check"
-msgstr ""
+msgstr "Robusthetskontroll av Bayesfaktorn"
 
 msgctxt "FairnessOutput|"
 msgid ""
@@ -3322,7 +3330,7 @@ msgstr ""
 
 msgctxt "Levels|"
 msgid "Levels"
-msgstr ""
+msgstr "Nivåer"
 
 msgctxt "Levels|"
 msgid ""
@@ -3338,7 +3346,7 @@ msgstr "Privilegierad grupp"
 
 msgctxt "Levels|"
 msgid "None"
-msgstr ""
+msgstr "Ingen"
 
 msgctxt "Levels|"
 msgid ""
@@ -3432,7 +3440,7 @@ msgstr ""
 
 msgctxt "auditBayesianEstimation|"
 msgid "Prior"
-msgstr ""
+msgstr "Priorfördelning"
 
 msgctxt "auditBayesianEstimation|"
 msgid "Default parameters"
@@ -3484,11 +3492,11 @@ msgstr "Priorparametern för variansens implicita stickprovsstorlek."
 
 msgctxt "auditBayesianEstimation|"
 msgid "Report"
-msgstr ""
+msgstr "Rapport"
 
 msgctxt "auditBayesianEstimation|"
 msgid "Plots"
-msgstr ""
+msgstr "Diagram"
 
 msgctxt "auditBayesianEstimation|"
 msgid "Add additional figures about the analysis to the report."
@@ -3508,7 +3516,7 @@ msgstr ""
 
 msgctxt "Confidence|"
 msgid "Confidence"
-msgstr ""
+msgstr "Konfidensnivå"
 
 msgctxt "Confidence|"
 msgid ""
@@ -3524,7 +3532,7 @@ msgstr ""
 
 msgctxt "Estimator|"
 msgid "Method"
-msgstr ""
+msgstr "Metod"
 
 msgctxt "Estimator|"
 msgid "The type of method used to estimate the true value of the population."
